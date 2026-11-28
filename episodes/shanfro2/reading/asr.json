@@ -1,0 +1,472 @@
+{
+ "00_op-001": {
+  "sha1": "128e56be73d9eba33913320e6ba3dddec607eaea",
+  "model": "large-v3-turbo",
+  "text": "なあ、なぎ、シャンフロ結構えぐない?"
+ },
+ "00_op-002": {
+  "sha1": "a35828628628cbff0b9deb1c54c98eba9f869ca3",
+  "model": "large-v3-turbo",
+  "text": "あ、ミリの半ばんが4500個のやつね"
+ },
+ "00_op-003": {
+  "sha1": "4c72b70506f56587dfc6d63e985f50748ea1503f",
+  "model": "large-v3-turbo",
+  "text": "そうそう、半分やで半分"
+ },
+ "00_op-004": {
+  "sha1": "51432aa93297232efaa64434428dfef7b3b43e30",
+  "model": "large-v3-turbo",
+  "text": "でも継続率は75%だよ"
+ },
+ "00_op-005": {
+  "sha1": "807fd41d0bf8e7efb141ce021d4f433da7d01f26",
+  "model": "large-v3-turbo",
+  "text": "うちはこういう尖ったスペック好きやけどな"
+ },
+ "00_op-006": {
+  "sha1": "ba34549e6fabdedd85f2c37029580afd2d82478f",
+  "model": "large-v3-turbo",
+  "text": "1500に偏って底打ちする未来が見える"
+ },
+ "00_op-007": {
+  "sha1": "3327d953663671dabd5a4b33ed87dc7caef2b86f",
+  "model": "large-v3-turbo",
+  "text": "信頼解説する前から負けさすなや!"
+ },
+ "01_gensaku-001": {
+  "sha1": "d4f42307d6c26ebae26c5aa321607c301348fa72",
+  "model": "large-v3-turbo",
+  "text": "い?サングリラフロンティア…"
+ },
+ "01_gensaku-002": {
+  "sha1": "02cca40f4b7672864af4f09f94402e845dbea061",
+  "model": "large-v3-turbo",
+  "text": "2026年12月デビューのサミーのスマパチだね"
+ },
+ "01_gensaku-003": {
+  "sha1": "6cb3d8d8ab0a01fa8fd96bf671ac9e85d2126c06",
+  "model": "large-v3-turbo",
+  "text": "鳥のかぶりもんした、半裸の兄ちゃんのやつやろ?"
+ },
+ "01_gensaku-004": {
+  "sha1": "ef1ef4fd88638c139937bca6ecf423adda6e2d5a",
+  "model": "large-v3-turbo",
+  "text": "三楽ね、クソゲ好きの主人公だよ"
+ },
+ "01_gensaku-005": {
+  "sha1": "c32c2470ece3c72f58549c9345baae5cf7c03d7d",
+  "model": "large-v3-turbo",
+  "text": "そんな主人公が神ゲーに挑む作品だね"
+ },
+ "01_gensaku-006": {
+  "sha1": "76bc9356b0981608f6b41bccb31ad3d2a88b469e",
+  "model": "large-v3-turbo",
+  "text": "本命のリーチは上左衛門やろ"
+ },
+ "01_gensaku-007": {
+  "sha1": "ee77bebf67d469c6d287009bcad31d76504e73f4",
+  "model": "large-v3-turbo",
+  "text": "あれ弱かったらうちオプルで"
+ },
+ "01_gensaku-008": {
+  "sha1": "93b8ca3e1fe738d256213b5eee3844cfd3b96b42",
+  "model": "large-v3-turbo",
+  "text": "サンダコはクソゲーでも攻略するけどね"
+ },
+ "01_gensaku-009": {
+  "sha1": "d8bf56de9a5b5ed287e325836b140f3794f4d84a",
+  "model": "large-v3-turbo",
+  "text": "うちらは釘悪かったら帰るからな"
+ },
+ "02_kihon-001": {
+  "sha1": "be4641056b0694a5bbd2303e75af80deee5fb2c9",
+  "model": "large-v3-turbo",
+  "text": "図柄揃いは399分の1ラッシュ突入は約54%"
+ },
+ "02_kihon-002": {
+  "sha1": "a50af5c834f955b23fbb7b13b595031f074768c5",
+  "model": "large-v3-turbo",
+  "text": "図柄が揃えばどれも1500個だね"
+ },
+ "02_kihon-003": {
+  "sha1": "3ac9ecf745ef12470b822a1eaafed34b1df13783",
+  "model": "large-v3-turbo",
+  "text": "通常でも1500あるのはええな"
+ },
+ "02_kihon-004": {
+  "sha1": "dabb7b1ad770897dfa8f50078bc5dedba9d4374e",
+  "model": "large-v3-turbo",
+  "text": "七揃いならチョクラッシュ"
+ },
+ "02_kihon-005": {
+  "sha1": "d951f83b4279390401364afaf20395c173e00728",
+  "model": "large-v3-turbo",
+  "text": "それ以外はログインチャレンジで突入を決める"
+ },
+ "02_kihon-006": {
+  "sha1": "a9fde28b4d479fb5ad82b7852a5397a3a8db52ed",
+  "model": "large-v3-turbo",
+  "text": "でも390引いて通常やとまだ何も始まってへん気すんねんな"
+ },
+ "02_kihon-007": {
+  "sha1": "6c68f6a0c6f513117bd52702ab82a7c872318153",
+  "model": "large-v3-turbo",
+  "text": "当たったばかりなのに次の399も話してる"
+ },
+ "02_kihon-008": {
+  "sha1": "7924ba579adbce7499e1b1d90b75a879c62cea17",
+  "model": "large-v3-turbo",
+  "text": "考えたないわ"
+ },
+ "03_rush-001": {
+  "sha1": "4287805d0d4571b76c3063a6b772ca9c67d48228",
+  "model": "large-v3-turbo",
+  "text": "ダッシュは98分の1を134回転のST。"
+ },
+ "03_rush-002": {
+  "sha1": "40d12f87d91aaf68dd7fc45cd40eb4c3716a1cd9",
+  "model": "large-v3-turbo",
+  "text": "得率は約75%だね"
+ },
+ "03_rush-003": {
+  "sha1": "2a2ee6a3cf44606bf0e8d41d60fff0e982aac654",
+  "model": "large-v3-turbo",
+  "text": "振り分けは1500個と4500個がほぼ半々。"
+ },
+ "03_rush-004": {
+  "sha1": "cfc2e408666d96c5324cbfff89e3f1706b3b0605",
+  "model": "large-v3-turbo",
+  "text": "3000がないんよな、思い切ったな"
+ },
+ "03_rush-005": {
+  "sha1": "0ea9a3bdac910f404034d8a2d42a46e71932f9fc",
+  "model": "large-v3-turbo",
+  "text": "連チャンスより振り分けが大事な台やな"
+ },
+ "03_rush-006": {
+  "sha1": "39c38d321c1b60b082e57828e3a1e3c73d14159b",
+  "model": "large-v3-turbo",
+  "text": "1500を5回引くより4500を2回引く方が出るからね"
+ },
+ "03_rush-007": {
+  "sha1": "7e91127b25d938daaf007c20c4ebda09428cc818",
+  "model": "large-v3-turbo",
+  "text": "隣がそれやったらめっちゃ腹立つわ"
+ },
+ "03_rush-008": {
+  "sha1": "73554e5fa4c26387f55919f8d394179e43b6b162",
+  "model": "large-v3-turbo",
+  "text": "4500個は1500個の当たりを3回消化する形"
+ },
+ "03_rush-009": {
+  "sha1": "9f60487691c3483653c7ee006c0955c593e093ec",
+  "model": "large-v3-turbo",
+  "text": "1回の大当たりの上限は1500個だからね"
+ },
+ "03_rush-010": {
+  "sha1": "d539c26260e35cff0937b6d0799e69e6a2552acc",
+  "model": "large-v3-turbo",
+  "text": "最近のパチンコ1500発の使い方馬乗ったな"
+ },
+ "03_rush-011": {
+  "sha1": "68464b0b2cf339e43c1b5f0562e8d9e9222f6b3d",
+  "model": "large-v3-turbo",
+  "text": "制限の中でよく考えるよね"
+ },
+ "03_rush-012": {
+  "sha1": "976a4f9b6522cdeef0a45d5e082a7b2fcbea68b7",
+  "model": "large-v3-turbo",
+  "text": "しかも、4500で終わりちゃうんやろ?"
+ },
+ "03_rush-013": {
+  "sha1": "de0d064797403d5b78036fec607051eb67494e0e",
+  "model": "large-v3-turbo",
+  "text": "そう、この台にはさらに上がある。"
+ },
+ "05_boost-001": {
+  "sha1": "9f3e2438a74a1dcb5da709f0a35d8c671e1cd105",
+  "model": "large-v3-turbo",
+  "text": "ここからが超神ゲープースト"
+ },
+ "05_boost-002": {
+  "sha1": "bbb7f0e30befce272860eb316e9d4757a99d5e92",
+  "model": "large-v3-turbo",
+  "text": "脱出中のあたりの約2%で発動する"
+ },
+ "05_boost-003": {
+  "sha1": "11608aabba27e249c852fecf31c5823864c901e8",
+  "model": "large-v3-turbo",
+  "text": "4500でも十分やのにまだダスアさんか"
+ },
+ "05_boost-004": {
+  "sha1": "912a187a2e3f98bfa25f8af6d8c78b6c5e42806c",
+  "model": "large-v3-turbo",
+  "text": "上乗せは1500個が50%、3000個が約34%"
+ },
+ "05_boost-005": {
+  "sha1": "2e8f4116b8267c46f12899bd5f01ec5d2e2474aa",
+  "model": "large-v3-turbo",
+  "text": "残りの約16%は3000個か4500個を乗せてもう一回"
+ },
+ "05_boost-006": {
+  "sha1": "cdfc1207e810b0725a7ee9c57e742a8b0393eb83",
+  "model": "large-v3-turbo",
+  "text": "ほんま、引きの強さがもろに出る代やな"
+ },
+ "05_boost-007": {
+  "sha1": "ec821ceaba0b24f65a5dfd91e5aa41f17ffcbc8f",
+  "model": "large-v3-turbo",
+  "text": "1500に偏ったら悲惨だね"
+ },
+ "05_boost-008": {
+  "sha1": "ac818614bbb42f50f9798be9db6175a6d5bcfbab",
+  "model": "large-v3-turbo",
+  "text": "やめろやうちが引きそうやん"
+ },
+ "05_boost-009": {
+  "sha1": "06a061f75b6a68f9321961a5bedf8f955b522fc0",
+  "model": "large-v3-turbo",
+  "text": "ちなみにブーストは最低6000個"
+ },
+ "05_boost-010": {
+  "sha1": "302748ec3839c589e1ccea6601d1dcf7ec0b32d7",
+  "model": "large-v3-turbo",
+  "text": "平均でも約7300個取れる"
+ },
+ "05_boost-011": {
+  "sha1": "565712d7caba5d59b07a21c0ec4650650f3ee973",
+  "model": "large-v3-turbo",
+  "text": "神ゲーやん"
+ },
+ "05_boost-012": {
+  "sha1": "d83ce30a7ab35f07e41ce1136d04991a6353b7e2",
+  "model": "large-v3-turbo",
+  "text": "審査が重いね"
+ },
+ "05_boost-013": {
+  "sha1": "94f043f021595aa5905f256e5c2f18d73b25d8be",
+  "model": "large-v3-turbo",
+  "text": "ウナ先発もくれるやつに厳しくする理由ないやろ"
+ },
+ "05_boost-014": {
+  "sha1": "193cc0a79dd0692e50a3e7ccb63489746eea6278",
+  "model": "large-v3-turbo",
+  "text": "ダッシュ18回に1回くらいしか入らないけどね"
+ },
+ "05_boost-015": {
+  "sha1": "891b8b49bfaf1e79e553d7b53d31f6798351af2b",
+  "model": "large-v3-turbo",
+  "text": "くっそゲーやん!"
+ },
+ "06_waku-001": {
+  "sha1": "c5530158581f5d491a8a2bfe783198b2ef6ada5b",
+  "model": "large-v3-turbo",
+  "text": "状態はサミーの新しいアクセル枠"
+ },
+ "06_waku-002": {
+  "sha1": "8e5cdfcac8c6d106900c589aa128b5071a883bf8",
+  "model": "large-v3-turbo",
+  "text": "この台が第1弾だね"
+ },
+ "06_waku-003": {
+  "sha1": "b474d73e3325fecba6dee1f192c9631344c80819",
+  "model": "large-v3-turbo",
+  "text": "押す、効く、振動の3つが入ったアクセルギア。"
+ },
+ "06_waku-004": {
+  "sha1": "a5fc585fe609fc1d594ce5b632c910d8f08d55f9",
+  "model": "large-v3-turbo",
+  "text": "引けって言われるとちょっと期待するよな"
+ },
+ "06_waku-005": {
+  "sha1": "9664c11adfde7977fc12da8144f740db6dc58877",
+  "model": "large-v3-turbo",
+  "text": "外れた時気まずそうに戻すよね"
+ },
+ "06_waku-006": {
+  "sha1": "80ec81c6972f63bf766fffd74701ab42c3b6284d",
+  "model": "large-v3-turbo",
+  "text": "あの時間ほんま嫌いやわ"
+ },
+ "06_waku-007": {
+  "sha1": "7ca274882f06a99e2fb6fc5af48ed94ea4f022e3",
+  "model": "large-v3-turbo",
+  "text": "あとイヤホンジャックもついた"
+ },
+ "06_waku-008": {
+  "sha1": "4990fb35ba55fbaded0ad061f29c1f57320d4259",
+  "model": "large-v3-turbo",
+  "text": "隣の先晴れ機関で住むのはありがたいなぁ"
+ },
+ "06_waku-009": {
+  "sha1": "dbe41f66161513e5aa7cab48a6d3f31e033c192e",
+  "model": "large-v3-turbo",
+  "text": "自分の代より反応してるもんね"
+ },
+ "06_waku-010": {
+  "sha1": "9004b9f3c1e86aa3b58f10c1931fef96f939fee8",
+  "model": "large-v3-turbo",
+  "text": "隣ばっかりなるからななっ"
+ },
+ "07_enshutsu-001": {
+  "sha1": "f7aa2fea056fc914454681773c79c5b60e0214a5",
+  "model": "large-v3-turbo",
+  "text": "予想通り本命はウェザイモン"
+ },
+ "07_enshutsu-002": {
+  "sha1": "ac92fd7f8084d8ef5a0761435a8e0703e64a0df7",
+  "model": "large-v3-turbo",
+  "text": "ナンパー"
+ },
+ "07_enshutsu-003": {
+  "sha1": "565768c62e67140624ada575391997d140aff244",
+  "model": "large-v3-turbo",
+  "text": "上左衛門スペシャルは約86%"
+ },
+ "07_enshutsu-004": {
+  "sha1": "5336f33e6d0d4d878159fae71db5262d79e26edb",
+  "model": "large-v3-turbo",
+  "text": "他タイトルなら192%"
+ },
+ "07_enshutsu-005": {
+  "sha1": "dd814dde441cc400a1fb1f9e64778a01df9a893a",
+  "model": "large-v3-turbo",
+  "text": "よし、外れるまでは文句ないわ"
+ },
+ "07_enshutsu-006": {
+  "sha1": "224e780db804161bd01ad314f042bc43d8dd4951",
+  "model": "large-v3-turbo",
+  "text": "外れたらあるんだ"
+ },
+ "07_enshutsu-007": {
+  "sha1": "9e9b3930f9b33d0fa56a891b64da586d89da163e",
+  "model": "large-v3-turbo",
+  "text": "リュカオンスペシャルは約66%"
+ },
+ "07_enshutsu-008": {
+  "sha1": "d1cd2be5a11b3ceffc442dc7b43c8f5845021416",
+  "model": "large-v3-turbo",
+  "text": "こっちは普通に外れるつもりで見とこ"
+ },
+ "07_enshutsu-009": {
+  "sha1": "09a148f6f3dd85bbed9156f530f706acb45195e9",
+  "model": "large-v3-turbo",
+  "text": "カスタムは先告知のいきなりさんだ"
+ },
+ "07_enshutsu-010": {
+  "sha1": "cb49e500b9699e46ef258c1d2f51365db113a0c0",
+  "model": "large-v3-turbo",
+  "text": "40%、90%、EXから選べる"
+ },
+ "07_enshutsu-011": {
+  "sha1": "d5c25d39426600220fef9b9db10b3699aa0c0f1e",
+  "model": "large-v3-turbo",
+  "text": "うちは九州やな無駄に期待してないねん"
+ },
+ "07_enshutsu-012": {
+  "sha1": "695e1e586d0b3b6cf4b92b499a6beafcda5118a1",
+  "model": "large-v3-turbo",
+  "text": "脱出にも髪毛ランプっていう告知があるよ"
+ },
+ "07_enshutsu-013": {
+  "sha1": "33c61cea8b2188e9a23544d42d013ed0e1122e5d",
+  "model": "large-v3-turbo",
+  "text": "あ、それはオフ!"
+ },
+ "07_enshutsu-014": {
+  "sha1": "75cfeedfb1709cd3e1ec087e478fe82fe085744b",
+  "model": "large-v3-turbo",
+  "text": "そっちはあふられていいんだ"
+ },
+ "07_enshutsu-015": {
+  "sha1": "c2d7ccf658daba4da01ef1e5904250ff647fd8f4",
+  "model": "large-v3-turbo",
+  "text": "通常時は早当たれ右は終わるな別や!"
+ },
+ "08_matome-001": {
+  "sha1": "d207a00ff8c40dd85e9c78dcea9dd359cb974283",
+  "model": "large-v3-turbo",
+  "text": "図柄揃いは399分の1初当たりは1500個"
+ },
+ "08_matome-002": {
+  "sha1": "5e233bce0e6af04569343553e135706af7c47a49",
+  "model": "large-v3-turbo",
+  "text": "脱出突入は約54%"
+ },
+ "08_matome-003": {
+  "sha1": "1bee5b046360a750f55a46426d655ea3f9f1677c",
+  "model": "large-v3-turbo",
+  "text": "入り口は普通やな問題は右よ"
+ },
+ "08_matome-004": {
+  "sha1": "3e5a955ac4a75826627ac6b6e64ccbd2a38d082e",
+  "model": "large-v3-turbo",
+  "text": "計測75%で当たりの半分が4500個"
+ },
+ "08_matome-005": {
+  "sha1": "96a2a78e6bb293b356e8a37a88e9cb65868fa87d",
+  "model": "large-v3-turbo",
+  "text": "レンちゃんよりフレオヘアなこの台は"
+ },
+ "08_matome-006": {
+  "sha1": "df1850533dd7d9feffef7160155c9b5a55c561ff",
+  "model": "large-v3-turbo",
+  "text": "ブーストも含めて一撃の出玉に振り切ってるね"
+ },
+ "08_matome-007": {
+  "sha1": "9b6d633006807d1706f864d486516fd36c898d8b",
+  "model": "large-v3-turbo",
+  "text": "うちはこういう台の方が好きやわ"
+ },
+ "08_matome-008": {
+  "sha1": "ddcedb5b5b7b604f0265bc46bea74bd4bdca06ab",
+  "model": "large-v3-turbo",
+  "text": "1500に偏ったら文句言いそうだけどね"
+ },
+ "08_matome-009": {
+  "sha1": "da3bfb029f273982f21c030e08ccbcefa43eda88",
+  "model": "large-v3-turbo",
+  "text": "それは言うで"
+ },
+ "08_matome-010": {
+  "sha1": "52994f8ed9e425f165a20e68c983f2d2a0debe23",
+  "model": "large-v3-turbo",
+  "text": "よっしゃ!うちに行って4500ぶち抜いたる!"
+ },
+ "08_matome-011": {
+  "sha1": "e3b2828a1f7cd9ccbfe0fe8f6556047a31d07b6f",
+  "model": "large-v3-turbo",
+  "text": "通常時から4500個に届くまで平均約1200回転"
+ },
+ "08_matome-012": {
+  "sha1": "812c1998581bdb03fea52fb7d8c34e1e3122f8bb",
+  "model": "large-v3-turbo",
+  "text": "釘見てからやな"
+ },
+ "08_matome-013": {
+  "sha1": "66054d1477b0a3b64d3635d3c9ffe0c9e56d8b9b",
+  "model": "large-v3-turbo",
+  "text": "クソゲーにも挑戦してみたら?"
+ },
+ "08_matome-014": {
+  "sha1": "5cd21793c9d48dcf45442bb34f2c4b16be17031a",
+  "model": "large-v3-turbo",
+  "text": "三落と違って金かかっとんねん"
+ },
+ "08_matome-015": {
+  "sha1": "6992a6c5cc173fd75ecd3277b22c88a419d7d435",
+  "model": "large-v3-turbo",
+  "text": "みんなはこういう一撃スペック好き?"
+ },
+ "08_matome-016": {
+  "sha1": "5a7e705f5cd67db6e7a3070e73c25713464f238c",
+  "model": "large-v3-turbo",
+  "text": "撃った人の実践報告もコメントで待ってるよ"
+ },
+ "08_matome-017": {
+  "sha1": "979ce8e1ad3f7983437b1783d09fb7401ef10e3a",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ }
+}
