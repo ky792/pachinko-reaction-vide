@@ -36,7 +36,7 @@ const NODES: Node[] = [
 const EDGES: Edge[] = [
   {id: 'e1', d: 'M200 120 L240 120', group: ['hatsu']},
   {id: 'e2', d: 'M420 120 L480 120', label: '7以外', lx: 450, ly: 72, group: ['hatsu']},
-  {id: 'e3', d: 'M660 120 L720 120', label: '失敗', lx: 690, ly: 72, group: ['hatsu']},
+  {id: 'e3', d: 'M660 120 L720 120', label: '失敗', lx: 690, ly: 106, group: ['hatsu']},
   {id: 'e4', d: 'M330 160 L330 300', label: '7揃い', lx: 368, ly: 236, group: ['hatsu']},
   {id: 'e5', d: 'M570 160 L570 250 L460 250 L460 300', label: '成功', lx: 600, ly: 214, group: ['hatsu']},
   {id: 'e6', d: 'M200 231 L272 231 L272 300', label: '約1%', lx: 236, ly: 220, group: ['hatsu']},
