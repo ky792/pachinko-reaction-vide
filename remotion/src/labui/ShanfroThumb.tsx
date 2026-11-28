@@ -73,17 +73,17 @@ export const ShanfroThumb: React.FC = () => (
     <Img src={staticFile('ep/shanfro/newmachine.png')} style={{position: 'absolute', right: 26, top: 14, width: 270}} />
 
     {/* 見出し */}
-    <Outline text="RUSHの半分が" size={86} color={WHITE} style={{position: 'absolute', left: 420, top: 120}} />
-    <Outline text="4500個" size={230} color={ORANGE} stroke={20} style={{position: 'absolute', left: 404, top: 214}} />
+    <Outline text="RUSHの半分が" size={86} color={WHITE} style={{position: 'absolute', left: 420, top: 100}} />
+    <Outline text="4500個" size={200} color={ORANGE} stroke={20} style={{position: 'absolute', left: 410, top: 196}} />
 
     {/* 振り分けの横棒（研究所UIのパネル） */}
     <div
       style={{
         position: 'absolute',
         left: 430,
-        top: 470,
-        width: 520,
-        height: 226,
+        top: 428,
+        width: 530,
+        height: 272,
         background: 'rgba(8,24,54,0.92)',
         border: `3px solid ${CYAN}`,
         clipPath: 'polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px)',
@@ -104,7 +104,7 @@ export const ShanfroThumb: React.FC = () => (
     </div>
 
     {/* 右下：バク */}
-    <Img src={staticFile('kyu/baku_excited.png')} style={{position: 'absolute', right: -14, bottom: -8, height: 380, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
+    <Img src={staticFile('kyu/baku_excited.png')} style={{position: 'absolute', right: -24, bottom: -14, height: 330, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
 
     {/* コピーライト */}
     <div style={{position: 'absolute', left: 18, bottom: 6, fontFamily: JP, fontSize: 11, color: 'rgba(255,255,255,0.65)'}}>
