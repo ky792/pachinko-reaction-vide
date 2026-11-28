@@ -10,5 +10,10 @@
  "speed": 0.95,
  "intonation": 0.65,
  "kana_only": false,
- "_run": 10
+ "_run": 11,
+ "only": [
+  "07_enshutsu-009",
+  "03_rush-009",
+  "05_boost-012"
+ ]
 }

@@ -14,7 +14,24 @@
     "--seed",
     "53"
    ]
+  },
+  {
+   "name": "shanfro2_s21",
+   "ref": "voice_ab/vc_out/ref__からかい.m4a",
+   "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
+   "extra": [
+    "--duration-scale",
+    "0.88",
+    "--seed",
+    "21"
+   ]
   }
  ],
- "_run": 4
+ "_run": 5,
+ "only": [
+  "05_boost-003",
+  "06_waku-008",
+  "06_waku-010",
+  "08_matome-005"
+ ]
 }
