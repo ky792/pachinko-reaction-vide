@@ -1,0 +1,50 @@
+name: shanfro2 thumbnail
+
+on:
+  push:
+    branches: [feat/shanfro-v2]
+    paths:
+      - "remotion/src/labui/ShanfroThumb.tsx"
+      - ".github/workflows/shanfro2-thumb.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shanfro2-thumb
+  cancel-in-progress: true
+
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: remotion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install fonts
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra
+      - name: Install Remotion
+        run: npm install --no-audit --no-fund
+      - name: Render thumbnail
+        run: |
+          mkdir -p out
+          npx remotion still Shanfro2Thumb out/shanfro2_thumb.png --image-format=png
+          npx remotion still Shanfro2Thumb out/shanfro2_thumb.jpg --image-format=jpeg --jpeg-quality=92
+      - name: Save to outputs-shanfro2-thumb branch
+        run: |
+          cd out
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b outputs-shanfro2-thumb
+          git add -A
+          git commit -q -m "Thumb ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" outputs-shanfro2-thumb
