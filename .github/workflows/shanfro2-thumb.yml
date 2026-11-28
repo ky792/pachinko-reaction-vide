@@ -5,6 +5,7 @@ on:
     branches: [feat/shanfro-v2]
     paths:
       - "remotion/src/labui/ShanfroThumb.tsx"
+      - "remotion/src/labui/ShanfroThumbCenter.tsx"
       - ".github/workflows/shanfro2-thumb.yml"
   workflow_dispatch:
 
@@ -38,6 +39,8 @@ jobs:
           mkdir -p out
           npx remotion still Shanfro2Thumb out/shanfro2_thumb.png --image-format=png
           npx remotion still Shanfro2Thumb out/shanfro2_thumb.jpg --image-format=jpeg --jpeg-quality=92
+          npx remotion still Shanfro2ThumbC out/shanfro2_thumb_center.png --image-format=png
+          npx remotion still Shanfro2ThumbC out/shanfro2_thumb_center.jpg --image-format=jpeg --jpeg-quality=92
       - name: Save to outputs-shanfro2-thumb branch
         run: |
           cd out
