@@ -1,18 +1,5 @@
 [
  {
-  "kind": "誤読（エンジンの読み）",
-  "where": "大当たり",
-  "expect": "オオアタリ",
-  "level": "高",
-  "reason": "合成に使った読みに「オオアタリ」がない（エンジンの読み：イッカイノオオアタリノジョオゲンガセンゴヒャッコダカラネ.）",
-  "id": "03_rush-009",
-  "who": "nagi",
-  "text": "1回の大当たりの上限が1500個だからね。",
-  "asr": "1回の大当たりの上限が1500個だからね",
-  "ratio": 0.982,
-  "audio": "episodes/shanfro2/voices/03_rush-009.wav"
- },
- {
   "kind": "誤読",
   "where": "ハンブ",
   "expect": "ハンブ",
@@ -154,6 +141,32 @@
   "asr": "他タイトルなら192%",
   "ratio": 0.864,
   "audio": "episodes/shanfro2/voices/07_enshutsu-004.wav"
+ },
+ {
+  "kind": "誤読",
+  "where": "ラク",
+  "expect": "ラク",
+  "reason": "台本は「ラク」、聞こえたのは「オ」",
+  "level": "低",
+  "id": "07_enshutsu-009",
+  "who": "nagi",
+  "text": "カスタムは、イキナリサンラクっていう先告知。",
+  "asr": "カスタムは、いきなり算落っていう先告知。",
+  "ratio": 0.837,
+  "audio": "episodes/shanfro2/voices/07_enshutsu-009.wav"
+ },
+ {
+  "kind": "誤読",
+  "where": "サキ",
+  "expect": "サキ",
+  "reason": "台本は「サキ」、聞こえたのは「セン」",
+  "level": "低",
+  "id": "07_enshutsu-009",
+  "who": "nagi",
+  "text": "カスタムは、イキナリサンラクっていう先告知。",
+  "asr": "カスタムは、いきなり算落っていう先告知。",
+  "ratio": 0.837,
+  "audio": "episodes/shanfro2/voices/07_enshutsu-009.wav"
  },
  {
   "kind": "誤読",
