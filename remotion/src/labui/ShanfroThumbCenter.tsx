@@ -75,13 +75,13 @@ export const ShanfroThumbCenter: React.FC = () => (
         background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.55), rgba(0,0,0,0) 70%)',
       }}
     />
-    <Img
-      src={staticFile('ep/shanfro2/img/cab.png')}
-      style={{position: 'absolute', left: 640 - (660 * 605) / 1300 / 2, top: 76, height: 660, filter: 'drop-shadow(0 0 26px rgba(120,220,255,0.75)) drop-shadow(0 20px 30px rgba(0,0,0,0.6))'}}
-    />
+    {/* アンテナは切って本体だけ大きく（本体＝元画像の 340〜1300 行） */}
+    <div style={{position: 'absolute', left: 640 - (605 * 0.62) / 2, top: 92, width: 605 * 0.62, height: 960 * 0.62, overflow: 'hidden', filter: 'drop-shadow(0 0 26px rgba(120,220,255,0.75)) drop-shadow(0 20px 30px rgba(0,0,0,0.6))'}}>
+      <Img src={staticFile('ep/shanfro2/img/cab.png')} style={{position: 'absolute', left: 0, top: -340 * 0.62, width: 605 * 0.62, height: 1300 * 0.62}} />
+    </div>
 
     {/* 上：タイトル */}
-    <Big text="シャングリラ・フロンティア" size={70} stroke={16} style={{left: 196, top: 12}} />
+    <Big text="シャングリラ・フロンティア" size={62} stroke={15} style={{left: 170, top: 14}} />
     <div
       style={{
         position: 'absolute',
@@ -118,9 +118,9 @@ export const ShanfroThumbCenter: React.FC = () => (
     <Big text="半分が" size={128} grad={YELLOW_GRAD} stroke={18} style={{left: 30, top: 300}} />
 
     {/* 右：4500／個 */}
-    <Burst x={830} y={150} />
-    <Big text="4500" size={190} grad={YELLOW_GRAD} stroke={20} style={{left: 850, top: 196}} />
-    <Big text="個" size={150} grad={YELLOW_GRAD} stroke={20} style={{left: 905, top: 384}} />
+    <Burst x={812} y={120} />
+    <Big text="4500" size={158} grad={YELLOW_GRAD} stroke={18} style={{left: 842, top: 200}} />
+    <Big text="個" size={150} grad={YELLOW_GRAD} stroke={20} style={{left: 930, top: 370}} />
 
     {/* 下：振り分けの帯 */}
     <div
