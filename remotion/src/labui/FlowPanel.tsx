@@ -10,11 +10,11 @@ type Node = {id: string; x: number; y: number; w: number; h: number; title: stri
 type Edge = {id: string; d: string; label?: string; lx?: number; ly?: number; group: string[]};
 
 const NODES: Node[] = [
-  {id: 'normal', x: 30, y: 80, w: 170, h: 80, title: '通常時', sub: ['図柄揃い 約1/399.9'], group: ['hatsu']},
+  {id: 'normal', x: 30, y: 80, w: 170, h: 80, title: '通常時', sub: ['約1/399.9'], group: ['hatsu']},
   {id: 'zugara', x: 240, y: 80, w: 180, h: 80, title: '図柄揃い', sub: ['どれも1500個'], group: ['hatsu']},
-  {id: 'login', x: 470, y: 80, w: 200, h: 80, title: 'ログイン', sub: ['チャレンジ'], group: ['hatsu']},
-  {id: 'fail', x: 712, y: 80, w: 158, h: 80, title: '失敗', sub: ['通常時へ'], group: ['hatsu']},
-  {id: 'energy', x: 30, y: 196, w: 170, h: 70, title: 'エナジーチャージ', sub: ['300個'], group: ['hatsu']},
+  {id: 'login', x: 480, y: 80, w: 180, h: 80, title: 'ログイン', sub: ['チャレンジ'], group: ['hatsu']},
+  {id: 'fail', x: 720, y: 80, w: 150, h: 80, title: '失敗', sub: ['通常時へ'], group: ['hatsu']},
+  {id: 'energy', x: 30, y: 196, w: 170, h: 70, title: 'エナジー', sub: ['チャージ 300個'], group: ['hatsu']},
   {id: 'rush', x: 240, y: 300, w: 270, h: 128, title: 'RUSH', sub: ['ST134回・1/98.5', '継続 約75%'], group: ['hatsu', 'rush'], accent: true},
   {id: 'end', x: 30, y: 332, w: 170, h: 66, title: 'RUSH終了', sub: ['通常時へ'], group: ['rush']},
   {id: 'h1500', x: 560, y: 290, w: 310, h: 50, title: '1500個', sub: ['約50%'], group: ['rush']},
@@ -27,7 +27,7 @@ const NODES: Node[] = [
     w: 630,
     h: 104,
     title: '超神ゲーBOOST（上乗せ）',
-    sub: ['1500個 約50%／3000個 約34%／3000 or 4500個＋もう1回 約16%'],
+    sub: ['1500個 約50%／3000個 約34%', '3000 or 4500個＋もう1回 約16%'],
     group: ['boost'],
     accent: true,
   },
@@ -35,12 +35,12 @@ const NODES: Node[] = [
 
 const EDGES: Edge[] = [
   {id: 'e1', d: 'M200 120 L240 120', group: ['hatsu']},
-  {id: 'e2', d: 'M420 120 L470 120', label: '7以外', lx: 445, ly: 108, group: ['hatsu']},
-  {id: 'e3', d: 'M670 120 L712 120', label: '失敗', lx: 691, ly: 108, group: ['hatsu']},
+  {id: 'e2', d: 'M420 120 L480 120', label: '7以外', lx: 450, ly: 72, group: ['hatsu']},
+  {id: 'e3', d: 'M660 120 L720 120', label: '失敗', lx: 690, ly: 72, group: ['hatsu']},
   {id: 'e4', d: 'M330 160 L330 300', label: '7揃い', lx: 368, ly: 236, group: ['hatsu']},
   {id: 'e5', d: 'M570 160 L570 250 L460 250 L460 300', label: '成功', lx: 600, ly: 214, group: ['hatsu']},
   {id: 'e6', d: 'M200 231 L272 231 L272 300', label: '約1%', lx: 236, ly: 220, group: ['hatsu']},
-  {id: 'e7', d: 'M240 365 L200 365', label: '終了', lx: 220, ly: 352, group: ['rush']},
+  {id: 'e7', d: 'M240 365 L200 365', label: '終了', lx: 220, ly: 325, group: ['rush']},
   {id: 'e8', d: 'M510 330 L560 315', group: ['rush']},
   {id: 'e9', d: 'M510 364 L560 375', group: ['rush']},
   {id: 'e10', d: 'M510 398 L560 435', group: ['rush', 'boost']},
@@ -160,7 +160,7 @@ export const FlowPanel: React.FC<{from: number; focus: string}> = ({from, focus}
                 style={{
                   fontFamily: JP,
                   fontWeight: 800,
-                  fontSize: n.id === 'boost' ? 21 : n.h <= 50 ? 26 : 19,
+                  fontSize: n.id === 'boost' ? 22 : n.h <= 50 ? 26 : 19,
                   color: lit ? C.cyanSoft : '#6f86ad',
                   whiteSpace: 'nowrap',
                 }}
