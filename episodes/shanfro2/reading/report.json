@@ -8,35 +8,9 @@
   "id": "03_rush-009",
   "who": "nagi",
   "text": "1回の大当たりの上限が1500個だからね。",
-  "asr": "1回の大当たりの上限は1500個だからね",
-  "ratio": 0.964,
+  "asr": "1回の大当たりの上限が1500個だからね",
+  "ratio": 0.982,
   "audio": "episodes/shanfro2/voices/03_rush-009.wav"
- },
- {
-  "kind": "全体のずれ",
-  "where": "",
-  "expect": "",
-  "level": "中",
-  "reason": "台本と文字起こしの一致が 75%（80% 未満）",
-  "id": "05_boost-012",
-  "who": "nagi",
-  "text": "審査が甘いね。",
-  "asr": "審査が重いね",
-  "ratio": 0.75,
-  "audio": "episodes/shanfro2/voices/05_boost-012.wav"
- },
- {
-  "kind": "誤読",
-  "where": "リワケヤ",
-  "expect": "リワケヤ",
-  "reason": "台本は「リワケヤ」、聞こえたのは「レオヘア」",
-  "level": "中",
-  "id": "08_matome-005",
-  "who": "baku",
-  "text": "連チャンより振り分けやな、この台は。",
-  "asr": "レンちゃんよりフレオヘアなこの台は",
-  "ratio": 0.778,
-  "audio": "episodes/shanfro2/voices/08_matome-005.wav"
  },
  {
   "kind": "誤読",
@@ -143,45 +117,6 @@
   "audio": "episodes/shanfro2/voices/03_rush-010.wav"
  },
  {
-  "kind": "余分な音",
-  "where": "アサ",
-  "expect": "",
-  "reason": "台本にない「アサ」が聞こえる",
-  "level": "低",
-  "id": "05_boost-003",
-  "who": "baku",
-  "text": "4500でも十分やのに、まだ出すんか。",
-  "asr": "4500でも十分やのにまだダスアさんか",
-  "ratio": 0.96,
-  "audio": "episodes/shanfro2/voices/05_boost-003.wav"
- },
- {
-  "kind": "誤読",
-  "where": "ーマ",
-  "expect": "ーマ",
-  "reason": "台本は「ーマ」、聞こえたのは「オモ」",
-  "level": "低",
-  "id": "05_boost-012",
-  "who": "nagi",
-  "text": "審査が甘いね。",
-  "asr": "審査が重いね",
-  "ratio": 0.75,
-  "audio": "episodes/shanfro2/voices/05_boost-012.wav"
- },
- {
-  "kind": "余分な音",
-  "where": "ナッ",
-  "expect": "",
-  "reason": "台本にない「ナッ」が聞こえる",
-  "level": "低",
-  "id": "06_waku-010",
-  "who": "baku",
-  "text": "隣ばっかり鳴るからな。",
-  "asr": "隣ばっかりなるからななっ",
-  "ratio": 0.923,
-  "audio": "episodes/shanfro2/voices/06_waku-010.wav"
- },
- {
   "kind": "誤読",
   "where": "ウェザ",
   "expect": "ウェザ",
@@ -219,19 +154,6 @@
   "asr": "他タイトルなら192%",
   "ratio": 0.864,
   "audio": "episodes/shanfro2/voices/07_enshutsu-004.wav"
- },
- {
-  "kind": "誤読",
-  "where": "ラク",
-  "expect": "ラク",
-  "reason": "台本は「ラク」、聞こえたのは「ダ」",
-  "level": "低",
-  "id": "07_enshutsu-009",
-  "who": "nagi",
-  "text": "カスタムは先告知のイキナリサンラク。",
-  "asr": "カスタムは先告知のいきなりさんだ",
-  "ratio": 0.919,
-  "audio": "episodes/shanfro2/voices/07_enshutsu-009.wav"
  },
  {
   "kind": "誤読",
