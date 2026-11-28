@@ -30,15 +30,15 @@ const Outline: React.FC<{text: React.ReactNode; size: number; color: string; str
 const SLICES = [
   {label: '1500個', pct: 50, color: '#5f7aa6', text: WHITE, glow: false},
   {label: '4500個', pct: 48, color: ORANGE, text: ORANGE, glow: true},
-  {label: '4500個+BOOST', pct: 2, color: CYAN, text: CYAN, glow: true},
+  {label: '+BOOST', pct: 2, color: CYAN, text: CYAN, glow: true},
 ];
 
 /** 円グラフ（中にも文字）：中心＝「RUSH中」、大きい2つの扇の中に個数と％ */
 const Donut: React.FC = () => {
-  const cx = 140;
-  const cy = 156;
-  const R = 116;
-  const r = 50;
+  const cx = 138;
+  const cy = 152;
+  const R = 112;
+  const r = 44;
   let a0 = -90;
   const pt = (rad: number, deg: number) => [cx + rad * Math.cos((deg * Math.PI) / 180), cy + rad * Math.sin((deg * Math.PI) / 180)];
   return (
@@ -60,10 +60,10 @@ const Donut: React.FC = () => {
             <path d={d} fill={sl.color} stroke="#081836" strokeWidth={4} />
             {big && (
               <>
-                <text x={tx} y={ty - 6} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 22, fill: sl.color === ORANGE ? NAVY : WHITE}}>
+                <text x={tx} y={ty - 6} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 20, fill: sl.color === ORANGE ? NAVY : WHITE}}>
                   {sl.label}
                 </text>
-                <text x={tx} y={ty + 22} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 28, fill: sl.color === ORANGE ? NAVY : WHITE}}>
+                <text x={tx} y={ty + 20} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 26, fill: sl.color === ORANGE ? NAVY : WHITE}}>
                   {sl.pct}%
                 </text>
               </>
@@ -136,7 +136,7 @@ export const ShanfroThumb: React.FC = () => (
     >
       <div style={{position: 'absolute', left: 20, top: 10, fontFamily: MONO, fontWeight: 700, fontSize: 17, letterSpacing: 3, color: CYAN}}>RUSH中の当たり ▸ 振り分け</div>
       <Donut />
-      <div style={{position: 'absolute', left: 278, top: 66, display: 'flex', flexDirection: 'column', gap: 14}}>
+      <div style={{position: 'absolute', left: 272, top: 60, display: 'flex', flexDirection: 'column', gap: 14}}>
         {SLICES.map((sl) => (
           <div key={sl.label} style={{display: 'flex', alignItems: 'center', gap: 10}}>
             <div style={{width: 18, height: 18, background: sl.color, boxShadow: sl.glow ? `0 0 10px ${sl.color}` : 'none'}} />
@@ -150,7 +150,7 @@ export const ShanfroThumb: React.FC = () => (
     </div>
 
     {/* 左下：ナギ */}
-    <Img src={staticFile('kyu/nagi_smug.png')} style={{position: 'absolute', left: 262, bottom: -12, height: 300, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
+    <Img src={staticFile('kyu/nagi_smug.png')} style={{position: 'absolute', left: 236, bottom: -12, height: 290, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
 
     {/* 右下：バク */}
     <Img src={staticFile('kyu/baku_excited.png')} style={{position: 'absolute', right: -24, bottom: -14, height: 330, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
