@@ -1,1017 +1,1233 @@
 {
- "frames": 10766,
+ "frames": 6645,
  "base": "ep/shanfro2",
  "song": {
   "src": "music/shinkai_op_short.wav",
   "gain": 0.68,
-  "from": 851
+  "from": 422
  },
  "bgm": {
   "src": "music/shinkai_loop.wav",
   "gain": 0.11,
-  "from": 1161,
-  "to": 10766
+  "from": 731,
+  "to": 6645
  },
  "lines": [
   {
    "id": "00_op-001",
    "who": "baku",
-   "text": "なあナギ、シャンフロのスペック見た？ RUSH中の当たり、半分が4500発やで。",
+   "text": "なあナギ、シャンフロ結構えぐない？",
    "from": 18,
-   "to": 196,
-   "src": "ep/shanfro2/v/00_op-001.wav",
+   "to": 73,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "00_op-002",
    "who": "nagi",
-   "text": "見た見た。そのかわり、継続は75%だけどね。",
-   "from": 200,
-   "to": 340,
-   "src": "ep/shanfro2/v/00_op-002.wav",
+   "text": "ああ、右の半分が4500個のやつね。",
+   "from": 76,
+   "to": 134,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "00_op-003",
    "who": "baku",
-   "text": "75でええねん。こういう出玉に振った台はな、ハマっても一発で全部取り返せんねん。",
-   "from": 344,
-   "to": 528,
-   "src": "ep/shanfro2/v/00_op-003.wav",
+   "text": "そうそう。半分やで？ 半分。",
+   "from": 137,
+   "to": 182,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "00_op-004",
    "who": "nagi",
-   "text": "取り返せなかった日は？",
-   "from": 531,
-   "to": 579,
-   "src": "ep/shanfro2/v/00_op-004.wav",
+   "text": "でも継続率は75%だよ。",
+   "from": 186,
+   "to": 225,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "00_op-005",
    "who": "baku",
-   "text": "そんな日は記憶から消しとるわ。打ち手はみんなそうやろ。",
-   "from": 583,
-   "to": 689,
-   "src": "ep/shanfro2/v/00_op-005.wav",
+   "text": "ウチはこういう尖ったスペック好きやけどな。",
+   "from": 228,
+   "to": 296,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "00_op-006",
    "who": "nagi",
-   "text": "じゃあ、ちゃんと数字で見てみようか。神ゲーなのか、クソゲーなのか。",
-   "from": 693,
-   "to": 848,
-   "src": "ep/shanfro2/v/00_op-006.wav",
+   "text": "1500に偏って即落ちする未来が見える。",
+   "from": 299,
+   "to": 363,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "00_op-007",
+   "who": "baku",
+   "text": "新台解説する前から負けさすなや。",
+   "from": 367,
+   "to": 418,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-001",
    "who": "nagi",
-   "text": "eシャングリラ・フロンティア。2026年12月デビューの、サミーのスマパチだね。",
-   "from": 1245,
-   "to": 1436,
-   "src": "ep/shanfro2/v/01_gensaku-001.wav",
+   "text": "eシャングリラ・フロンティア。",
+   "from": 815,
+   "to": 864,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-002",
-   "who": "baku",
-   "text": "アニメのシャンフロやろ。鳥の被りもんした半裸の兄ちゃんが、クソゲーで鍛えた腕で暴れるやつ。",
-   "from": 1440,
-   "to": 1631,
-   "src": "ep/shanfro2/v/01_gensaku-002.wav",
+   "who": "nagi",
+   "text": "2026年12月デビューの、サミーのスマパチだね。",
+   "from": 867,
+   "to": 947,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-003",
-   "who": "nagi",
-   "text": "そう。クソゲー好きの主人公が、超人気の神ゲーに挑む話。",
-   "from": 1634,
-   "to": 1786,
-   "src": "ep/shanfro2/v/01_gensaku-003.wav",
+   "who": "baku",
+   "text": "鳥の被りもんした半裸の兄ちゃんのやつやろ。",
+   "from": 951,
+   "to": 1018,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-004",
-   "who": "baku",
-   "text": "版権もんはな、原作でいちばん熱い場面が、そのまま本命のリーチになんねん。シャンフロやったら、絶対ウェザエモンや。",
-   "from": 1789,
-   "to": 2022,
-   "src": "ep/shanfro2/v/01_gensaku-004.wav",
+   "who": "nagi",
+   "text": "サンラクね。クソゲー好きの主人公だよ。",
+   "from": 1022,
+   "to": 1083,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-005",
    "who": "nagi",
-   "text": "サンラクはバグをねじ伏せるけど、こっちは毎回、釘に負けてるからね。",
-   "from": 2025,
-   "to": 2185,
-   "src": "ep/shanfro2/v/01_gensaku-005.wav",
+   "text": "そんな主人公が、神ゲーに挑む作品だね。",
+   "from": 1086,
+   "to": 1147,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "01_gensaku-006",
    "who": "baku",
-   "text": "それ言うたら全部終わりやん。やめてや。",
-   "from": 2189,
-   "to": 2274,
-   "src": "ep/shanfro2/v/01_gensaku-006.wav",
+   "text": "本命のリーチはウェザエモンやろ。",
+   "from": 1151,
+   "to": 1202,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "01_gensaku-007",
+   "who": "baku",
+   "text": "あれ弱かったらウチ怒るで。",
+   "from": 1206,
+   "to": 1248,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "01_gensaku-008",
+   "who": "nagi",
+   "text": "サンラクはクソゲーでも攻略するけどね。",
+   "from": 1251,
+   "to": 1312,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "01_gensaku-009",
+   "who": "baku",
+   "text": "ウチらは釘悪かったら帰るからな。",
+   "from": 1316,
+   "to": 1367,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-001",
    "who": "nagi",
-   "text": "で、スペック。図柄揃いが1/399で、RUSH突入は約54%。",
-   "from": 2361,
-   "to": 2583,
-   "src": "ep/shanfro2/v/02_kihon-001.wav",
+   "text": "図柄揃いは1/399。RUSH突入は約54%。",
+   "from": 1455,
+   "to": 1529,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-002",
    "who": "nagi",
-   "text": "しかも、図柄が揃えば、どれも1500個。",
-   "from": 2586,
-   "to": 2697,
-   "src": "ep/shanfro2/v/02_kihon-002.wav",
+   "text": "図柄が揃えば、どれも1500個だね。",
+   "from": 1532,
+   "to": 1590,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-003",
-   "who": "nagi",
-   "text": "7で揃えば、そのままRUSH。",
-   "from": 2700,
-   "to": 2771,
-   "src": "ep/shanfro2/v/02_kihon-003.wav",
+   "who": "baku",
+   "text": "通常でも1500あるのはええな。",
+   "from": 1594,
+   "to": 1645,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-004",
    "who": "nagi",
-   "text": "それ以外は、ログインチャレンジに勝てばRUSH。",
-   "from": 2775,
-   "to": 2866,
-   "src": "ep/shanfro2/v/02_kihon-004.wav",
+   "text": "7揃いなら直RUSH。",
+   "from": 1648,
+   "to": 1684,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-005",
-   "who": "baku",
-   "text": "負けても1500発は持って帰れるんやろ？ それはでかいわ。",
-   "from": 2869,
-   "to": 2994,
-   "src": "ep/shanfro2/v/02_kihon-005.wav",
+   "who": "nagi",
+   "text": "それ以外はログインチャレンジで突入を決める。",
+   "from": 1688,
+   "to": 1759,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-006",
    "who": "baku",
-   "text": "でもな、チャレンジに負けた日の1500発って、なんか軽いねん。7で揃った1500発とは、重さが全然ちゃう。",
-   "from": 2998,
-   "to": 3229,
-   "src": "ep/shanfro2/v/02_kihon-006.wav",
+   "text": "でも399引いて通常やと、まだ何も始まってへん気すんねんな。",
+   "from": 1762,
+   "to": 1859,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "02_kihon-007",
    "who": "nagi",
-   "text": "中身は、同じ1500個だけどね。",
-   "from": 3233,
-   "to": 3316,
-   "src": "ep/shanfro2/v/02_kihon-007.wav",
+   "text": "当たったばかりなのに、次の399の話してる。",
+   "from": 1862,
+   "to": 1933,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "02_kihon-008",
+   "who": "baku",
+   "text": "考えたないわ。",
+   "from": 1936,
+   "to": 1972,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-001",
    "who": "nagi",
-   "text": "RUSHは、1/98を134回転のST。継続は約75%だね。",
-   "from": 3403,
-   "to": 3619,
-   "src": "ep/shanfro2/v/03_rush-001.wav",
+   "text": "RUSHは1/98を134回転のST。",
+   "from": 2060,
+   "to": 2121,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-002",
    "who": "nagi",
-   "text": "RUSH中の当たりは、1500個と4500個が、ほぼ半々。",
-   "from": 3623,
-   "to": 3762,
-   "src": "ep/shanfro2/v/03_rush-002.wav",
+   "text": "継続率は約75%だね。",
+   "from": 2124,
+   "to": 2160,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-003",
+   "who": "nagi",
+   "text": "振り分けは1500個と4500個がほぼ半々。",
+   "from": 2164,
+   "to": 2235,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-004",
    "who": "baku",
-   "text": "真ん中がないんや。4500引いた瞬間、今日はもう勝ちやな。",
-   "from": 3765,
-   "to": 3897,
-   "src": "ep/shanfro2/v/03_rush-003.wav",
+   "text": "3000がないんよな。思い切ったなあ。",
+   "from": 2238,
+   "to": 2299,
+   "src": null,
    "tsukkomi": false,
    "hide": true
   },
   {
-   "id": "03_rush-004",
-   "who": "nagi",
-   "text": "4500個は、1500個の当たりを3回続けて消化する形。1回の上限が、1500個だからね。",
-   "from": 3916,
-   "to": 4165,
-   "src": "ep/shanfro2/v/03_rush-004.wav",
-   "tsukkomi": false
-  },
-  {
    "id": "03_rush-005",
-   "who": "nagi",
-   "text": "RUSH1回で出る量は、平均すると約8900個。",
-   "from": 4229,
-   "to": 4354,
-   "src": "ep/shanfro2/v/03_rush-005.wav",
+   "who": "baku",
+   "text": "連チャン数より振り分けが大事な台やな。",
+   "from": 2318,
+   "to": 2379,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-006",
-   "who": "baku",
-   "text": "9000近いんか。ほな、ハマってても今日のうちに取り返せるやん。",
-   "from": 4357,
-   "to": 4502,
-   "src": "ep/shanfro2/v/03_rush-006.wav",
+   "who": "nagi",
+   "text": "1500を5回引くより、4500を2回引く方が出るからね。",
+   "from": 2382,
+   "to": 2475,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-007",
-   "who": "nagi",
-   "text": "でも、真ん中くらいの人は6000個。平均は、大勝ちした人に引っ張られてる。",
-   "from": 4506,
-   "to": 4686,
-   "src": "ep/shanfro2/v/03_rush-007.wav",
+   "who": "baku",
+   "text": "隣がそれやったらめっちゃ腹立つわ。",
+   "from": 2479,
+   "to": 2534,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "03_rush-008",
+   "who": "nagi",
+   "text": "4500個は、1500個の当たりを3回消化する形。",
+   "from": 2537,
+   "to": 2617,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-009",
+   "who": "nagi",
+   "text": "1回の大当たりの上限が1500個だからね。",
+   "from": 2621,
+   "to": 2688,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-010",
    "who": "baku",
-   "text": "あかん、平均で座るとこやった。平均はな、店のポップと一緒で、ええとこしか言わへんねん。",
-   "from": 4690,
-   "to": 4876,
-   "src": "ep/shanfro2/v/03_rush-008.wav",
+   "text": "最近のパチンコ、1500発の使い方うまなったな。",
+   "from": 2692,
+   "to": 2769,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-011",
+   "who": "nagi",
+   "text": "制限の中でよく考えるよね。",
+   "from": 2773,
+   "to": 2814,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-012",
+   "who": "baku",
+   "text": "しかも4500で終わりちゃうんやろ？",
+   "from": 2818,
+   "to": 2876,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "03_rush-013",
+   "who": "nagi",
+   "text": "そう。この台にはさらに上がある。",
+   "from": 2879,
+   "to": 2931,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-001",
    "who": "nagi",
-   "text": "で、目玉の超神ゲーBOOST。RUSH中の当たりの、約2%で付く。",
-   "from": 4964,
-   "to": 5146,
-   "src": "ep/shanfro2/v/05_boost-001.wav",
+   "text": "ここからが超神ゲーBOOST。",
+   "from": 3018,
+   "to": 3066,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-002",
-   "who": "baku",
-   "text": "2%か。入ったら終わらんって聞いたで。",
-   "from": 5150,
-   "to": 5245,
-   "src": "ep/shanfro2/v/05_boost-002.wav",
+   "who": "nagi",
+   "text": "RUSH中の当たりの約2%で発動する。",
+   "from": 3070,
+   "to": 3131,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-003",
-   "who": "nagi",
-   "text": "4500個の当たりに、さらに上乗せが付く仕組み。",
-   "from": 5249,
-   "to": 5364,
-   "src": "ep/shanfro2/v/05_boost-003.wav",
+   "who": "baku",
+   "text": "4500でも十分やのに、まだ出すんか。",
+   "from": 3134,
+   "to": 3195,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-004",
    "who": "nagi",
-   "text": "上乗せは、1500個が半分。3000個が約34%。",
-   "from": 5368,
-   "to": 5525,
-   "src": "ep/shanfro2/v/05_boost-004.wav",
+   "text": "上乗せは1500個が50%、3000個が約34%。",
+   "from": 3199,
+   "to": 3279,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-005",
    "who": "nagi",
    "text": "残りの約16%は、3000個か4500個を乗せて、もう1回。",
-   "from": 5529,
-   "to": 5705,
-   "src": "ep/shanfro2/v/05_boost-005.wav",
+   "from": 3283,
+   "to": 3379,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-006",
    "who": "baku",
-   "text": "最低でも6000発か。ほんで、そっからループするんやろ？",
-   "from": 5708,
-   "to": 5830,
-   "src": "ep/shanfro2/v/05_boost-006.wav",
+   "text": "ほんまヒキの強さがモロに出る台やな。",
+   "from": 3383,
+   "to": 3440,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-007",
    "who": "nagi",
-   "text": "じゃあ、レンに100回入ってもらおう。",
-   "from": 5834,
-   "to": 5904,
-   "src": "ep/shanfro2/v/05_boost-007.wav",
+   "text": "1500に偏ったら悲惨だね。",
+   "from": 3444,
+   "to": 3489,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-008",
-   "who": "nagi",
-   "text": "100回入って、2回目まで行ったのが16回。3回目まで行ったのは、2回だけ。",
-   "from": 5986,
-   "to": 6181,
-   "src": "ep/shanfro2/v/05_boost-008.wav",
+   "who": "baku",
+   "text": "やめろや。ウチが引きそうやん。",
+   "from": 3493,
+   "to": 3541,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-009",
-   "who": "baku",
-   "text": "ほぼ1回で終わりやんか！",
-   "from": 6185,
-   "to": 6240,
-   "src": "ep/shanfro2/v/05_boost-009.wav",
-   "tsukkomi": true,
-   "hide": true
+   "who": "nagi",
+   "text": "ちなみにBOOSTは、最低6000個。",
+   "from": 3544,
+   "to": 3605,
+   "src": null,
+   "tsukkomi": false
   },
   {
    "id": "05_boost-010",
    "who": "nagi",
-   "text": "続く台では、ないね。",
-   "from": 6258,
-   "to": 6316,
-   "src": "ep/shanfro2/v/05_boost-010.wav",
+   "text": "平均でも約7300個取れる。",
+   "from": 3609,
+   "to": 3654,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-011",
-   "who": "nagi",
-   "text": "でも、その1回で平均約7300個。",
-   "from": 6320,
-   "to": 6423,
-   "src": "ep/shanfro2/v/05_boost-011.wav",
-   "tsukkomi": false
+   "who": "baku",
+   "text": "神ゲーやん。",
+   "from": 3657,
+   "to": 3693,
+   "src": null,
+   "tsukkomi": false,
+   "hide": true
   },
   {
    "id": "05_boost-012",
-   "who": "baku",
-   "text": "続かんでも7000超えか。それはそれで、脳汁出るわ。",
-   "from": 6427,
-   "to": 6551,
-   "src": "ep/shanfro2/v/05_boost-012.wav",
+   "who": "nagi",
+   "text": "審査が甘いね。",
+   "from": 3712,
+   "to": 3748,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-013",
-   "who": "nagi",
-   "text": "そもそも入るのは、RUSH18回に1回くらい。",
-   "from": 6554,
-   "to": 6656,
-   "src": "ep/shanfro2/v/05_boost-013.wav",
+   "who": "baku",
+   "text": "7000発もくれるやつに厳しくする理由ないやろ。",
+   "from": 3752,
+   "to": 3829,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "05_boost-014",
+   "who": "nagi",
+   "text": "RUSH18回に1回くらいしか入らないけどね。",
+   "from": 3832,
+   "to": 3906,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "05_boost-015",
    "who": "baku",
-   "text": "こういう上の上乗せはな、狙って打つもんちゃうねん。引けたらラッキーくらいで打つのが、いちばん負けへん。",
-   "from": 6660,
-   "to": 6856,
-   "src": "ep/shanfro2/v/05_boost-014.wav",
+   "text": "……クソゲーやん。",
+   "from": 3910,
+   "to": 3946,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-001",
    "who": "nagi",
-   "text": "筐体は、サミーの新しいアクセル枠。この台が第1弾。",
-   "from": 6943,
-   "to": 7088,
-   "src": "ep/shanfro2/v/06_waku-001.wav",
+   "text": "筐体は、サミーの新しいアクセル枠。",
+   "from": 4033,
+   "to": 4088,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-002",
    "who": "nagi",
-   "text": "それと、押す・引く・振動の3つが入った、アクセルギア。",
-   "from": 7091,
-   "to": 7216,
-   "src": "ep/shanfro2/v/06_waku-002.wav",
+   "text": "この台が第1弾だね。",
+   "from": 4091,
+   "to": 4127,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-003",
-   "who": "baku",
-   "text": "新しいボタンはな、最初の一か月は全員が全力で押す。ホールの台、すぐテカテカになるで。",
-   "from": 7220,
-   "to": 7420,
-   "src": "ep/shanfro2/v/06_waku-003.wav",
+   "who": "nagi",
+   "text": "押す、引く、振動の3つが入ったアクセルギア。",
+   "from": 4131,
+   "to": 4202,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-004",
-   "who": "nagi",
-   "text": "それに、イヤホンジャックも付いた。",
-   "from": 7424,
-   "to": 7493,
-   "src": "ep/shanfro2/v/06_waku-004.wav",
+   "who": "baku",
+   "text": "引けって言われると、ちょっと期待するよな。",
+   "from": 4205,
+   "to": 4273,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-005",
-   "who": "baku",
-   "text": "イヤホンはでかいで。隣のおっちゃんの台パンも、聞かんで済むからな。",
-   "from": 7497,
-   "to": 7624,
-   "src": "ep/shanfro2/v/06_waku-005.wav",
+   "who": "nagi",
+   "text": "外れたとき、気まずそうに戻すよね。",
+   "from": 4276,
+   "to": 4331,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "06_waku-006",
+   "who": "baku",
+   "text": "あの時間ほんま嫌いやわ。",
+   "from": 4334,
+   "to": 4373,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "06_waku-007",
    "who": "nagi",
-   "text": "そのぶん、エアーが来たときは、もっとびっくりするけどね。",
-   "from": 7628,
-   "to": 7749,
-   "src": "ep/shanfro2/v/06_waku-006.wav",
+   "text": "あと、イヤホンジャックも付いた。",
+   "from": 4376,
+   "to": 4428,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "06_waku-008",
+   "who": "baku",
+   "text": "隣の先バレ聞かんで済むのはありがたいな。",
+   "from": 4431,
+   "to": 4495,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "06_waku-009",
+   "who": "nagi",
+   "text": "自分の台より反応してるもんね。",
+   "from": 4499,
+   "to": 4547,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "06_waku-010",
+   "who": "baku",
+   "text": "隣ばっかり鳴るからな。",
+   "from": 4551,
+   "to": 4587,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-001",
    "who": "nagi",
-   "text": "本命のリーチは、バクが言ってたとおり、ウェザエモンだったね。",
-   "from": 7837,
-   "to": 7967,
-   "src": "ep/shanfro2/v/07_enshutsu-001.wav",
+   "text": "予想どおり、本命はウェザエモン。",
+   "from": 4674,
+   "to": 4726,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-002",
    "who": "baku",
-   "text": "ほらな。ウチ、版権の予想だけは外さへんねん。",
-   "from": 7971,
-   "to": 8080,
-   "src": "ep/shanfro2/v/07_enshutsu-002.wav",
+   "text": "何パー？",
+   "from": 4729,
+   "to": 4765,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-003",
    "who": "nagi",
-   "text": "ウェザエモンSPは、信頼度 約86%。赤タイトルなら約92%。",
-   "from": 8083,
-   "to": 8294,
-   "src": "ep/shanfro2/v/07_enshutsu-003.wav",
+   "text": "ウェザエモンSPは約86%。",
+   "from": 4769,
+   "to": 4814,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-004",
    "who": "nagi",
-   "text": "リュカオーンSPは、約66%。",
-   "from": 8298,
-   "to": 8400,
-   "src": "ep/shanfro2/v/07_enshutsu-004.wav",
+   "text": "赤タイトルなら約92%。",
+   "from": 4817,
+   "to": 4856,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-005",
    "who": "baku",
-   "text": "66か。リュカオーンで外れたら、しばらく立ち直られへんな。",
-   "from": 8404,
-   "to": 8538,
-   "src": "ep/shanfro2/v/07_enshutsu-005.wav",
+   "text": "よし。外れるまでは文句ないわ。",
+   "from": 4860,
+   "to": 4908,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-006",
    "who": "nagi",
-   "text": "カスタムは、先告知のイキナリサンラク。40%、90%、EXから選べる。",
-   "from": 8542,
-   "to": 8767,
-   "src": "ep/shanfro2/v/07_enshutsu-006.wav",
+   "text": "外れたらあるんだ。",
+   "from": 4911,
+   "to": 4947,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-007",
-   "who": "baku",
-   "text": "ウチは90%派や。告知が来るまでは、気楽に回しとけるからな。",
-   "from": 8771,
-   "to": 8914,
-   "src": "ep/shanfro2/v/07_enshutsu-007.wav",
+   "who": "nagi",
+   "text": "リュカオーンSPは約66%。",
+   "from": 4951,
+   "to": 4996,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-008",
-   "who": "nagi",
-   "text": "RUSH中は、神ゲーランプで当たりを教えてくれるカスタムもある。",
-   "from": 8918,
-   "to": 9042,
-   "src": "ep/shanfro2/v/07_enshutsu-008.wav",
+   "who": "baku",
+   "text": "こっちは普通に外れるつもりで見とこ。",
+   "from": 4999,
+   "to": 5057,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "07_enshutsu-009",
+   "who": "nagi",
+   "text": "カスタムは先告知のイキナリサンラク。",
+   "from": 5061,
+   "to": 5119,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-010",
+   "who": "nagi",
+   "text": "40%、90%、EXから選べる。",
+   "from": 5122,
+   "to": 5173,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-011",
    "who": "baku",
-   "text": "それはオフや。STは最後まで煽られてなんぼやねん。",
-   "from": 9046,
-   "to": 9169,
-   "src": "ep/shanfro2/v/07_enshutsu-009.wav",
+   "text": "ウチは90やな。無駄に期待したないねん。",
+   "from": 5177,
+   "to": 5241,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-012",
+   "who": "nagi",
+   "text": "RUSH中にも、神ゲーランプっていう告知があるよ。",
+   "from": 5245,
+   "to": 5325,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-013",
+   "who": "baku",
+   "text": "あ、それはオフ。",
+   "from": 5329,
+   "to": 5365,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-014",
+   "who": "nagi",
+   "text": "そっちは煽られていいんだ。",
+   "from": 5368,
+   "to": 5410,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "07_enshutsu-015",
+   "who": "baku",
+   "text": "通常時は早よ当たれ。右は終わるな。別や。",
+   "from": 5414,
+   "to": 5478,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-001",
    "who": "nagi",
-   "text": "まとめると、1/399で当たれば、どれも1500個。",
-   "from": 9256,
-   "to": 9413,
-   "src": "ep/shanfro2/v/08_matome-001.wav",
+   "text": "図柄揃いは1/399。初当たりは1500個。",
+   "from": 5565,
+   "to": 5636,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-002",
    "who": "nagi",
-   "text": "RUSHは75%で、当たりの半分が4500個。",
-   "from": 9417,
-   "to": 9549,
-   "src": "ep/shanfro2/v/08_matome-002.wav",
+   "text": "RUSH突入は約54%。",
+   "from": 5640,
+   "to": 5678,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-003",
-   "who": "nagi",
-   "text": "BOOSTはほぼ1回で終わるけど、その1回が平均約7300個。",
-   "from": 9552,
-   "to": 9709,
-   "src": "ep/shanfro2/v/08_matome-003.wav",
+   "who": "baku",
+   "text": "入口は普通やな。問題は右よ。",
+   "from": 5682,
+   "to": 5727,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-004",
-   "who": "baku",
-   "text": "続く台やなくて、一発ででかいのを取る台やな。ハマっても、取り返せる絵が見える。",
-   "from": 9712,
-   "to": 9884,
-   "src": "ep/shanfro2/v/08_matome-004.wav",
+   "who": "nagi",
+   "text": "継続75%で、当たりの半分が4500個。",
+   "from": 5730,
+   "to": 5794,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-005",
    "who": "baku",
-   "text": "よっしゃ、ほな今から打ってくるわ。4500ぶち抜いたる。",
-   "from": 9888,
-   "to": 10009,
-   "src": "ep/shanfro2/v/08_matome-005.wav",
+   "text": "連チャンより振り分けやな、この台は。",
+   "from": 5798,
+   "to": 5856,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-006",
    "who": "nagi",
-   "text": "ちなみに、通常時から4500個に届くまで、平均で約1200回転かかるよ。",
-   "from": 10012,
-   "to": 10205,
-   "src": "ep/shanfro2/v/08_matome-006.wav",
+   "text": "BOOSTも含めて、一撃の出玉に振り切ってるね。",
+   "from": 5859,
+   "to": 5936,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-007",
    "who": "baku",
-   "text": "1200回転か。ほな、まず釘見てからにするわ。",
-   "from": 10209,
-   "to": 10328,
-   "src": "ep/shanfro2/v/08_matome-007.wav",
+   "text": "ウチはこういう台の方が好きやわ。",
+   "from": 5940,
+   "to": 5991,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-008",
    "who": "nagi",
-   "text": "賢明だね。釘には、毎回負けてるもんね。",
-   "from": 10331,
-   "to": 10449,
-   "src": "ep/shanfro2/v/08_matome-008.wav",
+   "text": "1500に偏ったら文句言いそうだけどね。",
+   "from": 5995,
+   "to": 6059,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-009",
    "who": "baku",
-   "text": "打った人は、4500を何回引けたか、ぜひコメントで教えてほしいわ。",
-   "from": 10476,
-   "to": 10632,
-   "src": "ep/shanfro2/v/08_matome-009.wav",
+   "text": "それは言うで。",
+   "from": 6063,
+   "to": 6099,
+   "src": null,
    "tsukkomi": false
   },
   {
    "id": "08_matome-010",
+   "who": "baku",
+   "text": "よっしゃ、打ちに行って4500ぶち抜いたる。",
+   "from": 6102,
+   "to": 6173,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-011",
    "who": "nagi",
-   "text": "BOOSTの上乗せを見た人も、待ってるね。",
-   "from": 10636,
-   "to": 10727,
-   "src": "ep/shanfro2/v/08_matome-010.wav",
+   "text": "通常時から4500個に届くまで、平均約1200回転。",
+   "from": 6176,
+   "to": 6260,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-012",
+   "who": "baku",
+   "text": "……釘見てからやな。",
+   "from": 6263,
+   "to": 6299,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-013",
+   "who": "nagi",
+   "text": "クソゲーにも挑戦してみたら？",
+   "from": 6303,
+   "to": 6348,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-014",
+   "who": "baku",
+   "text": "サンラクと違って金かかっとんねん。",
+   "from": 6352,
+   "to": 6406,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-015",
+   "who": "baku",
+   "text": "みんなはこういう一撃スペック、好き？",
+   "from": 6434,
+   "to": 6491,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-016",
+   "who": "nagi",
+   "text": "打った人の実戦報告も、コメントで待ってるよ。",
+   "from": 6495,
+   "to": 6566,
+   "src": null,
+   "tsukkomi": false
+  },
+  {
+   "id": "08_matome-017",
+   "who": "baku",
+   "text": "ほな、またな！",
+   "from": 6569,
+   "to": 6605,
+   "src": null,
    "tsukkomi": false
   }
  ],
  "subs": [
   {
    "who": "baku",
-   "text": "なあナギ、シャンフロのスペック見た？\n RUSH中の当たり、",
+   "text": "なあナギ、シャンフロ結構えぐない？",
    "from": 18,
-   "to": 148,
+   "to": 73,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "半分が4500発やで。",
-   "from": 148,
-   "to": 196,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "見た見た。そのかわり、\n継続は75%だけどね。",
-   "from": 200,
-   "to": 340,
+   "text": "ああ、右の半分が4500個のやつね。",
+   "from": 76,
+   "to": 134,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "75でええねん。\nこういう出玉に振った台はな、",
-   "from": 344,
-   "to": 447,
+   "text": "そうそう。半分やで？ 半分。",
+   "from": 137,
+   "to": 182,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "ハマっても一発で全部取り返せんねん。",
-   "from": 447,
-   "to": 528,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "取り返せなかった日は？",
-   "from": 531,
-   "to": 579,
+   "text": "でも継続率は75%だよ。",
+   "from": 186,
+   "to": 225,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "そんな日は記憶から消しとるわ。\n打ち手はみんなそうやろ。",
-   "from": 583,
-   "to": 689,
+   "text": "ウチはこういう尖ったスペック好きやけどな。",
+   "from": 228,
+   "to": 296,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "じゃあ、ちゃんと数字で見てみようか。\n神ゲーなのか、クソゲーなのか。",
-   "from": 693,
-   "to": 848,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "eシャングリラ・フロンティア。\n2026年12月デビューの、",
-   "from": 1245,
-   "to": 1384,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "サミーのスマパチだね。",
-   "from": 1384,
-   "to": 1436,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "アニメのシャンフロやろ。\n鳥の被りもんした半裸の兄ちゃんが、",
-   "from": 1440,
-   "to": 1564,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "クソゲーで鍛えた腕で暴れるやつ。",
-   "from": 1564,
-   "to": 1631,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "そう。クソゲー好きの主人公が、\n超人気の神ゲーに挑む話。",
-   "from": 1634,
-   "to": 1786,
+   "text": "1500に偏って即落ちする未来が見える。",
+   "from": 299,
+   "to": 363,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "版権もんはな、\n原作でいちばん熱い場面が、",
-   "from": 1789,
-   "to": 1873,
+   "text": "新台解説する前から負けさすなや。",
+   "from": 367,
+   "to": 418,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "そのまま本命のリーチになんねん。\nシャンフロやったら、",
-   "from": 1873,
-   "to": 1981,
-   "cont": true,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "絶対ウェザエモンや。",
-   "from": 1981,
-   "to": 2022,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "サンラクはバグをねじ伏せるけど、\nこっちは毎回、釘に負けてるからね。",
-   "from": 2025,
-   "to": 2185,
+   "text": "eシャングリラ・フロンティア。",
+   "from": 815,
+   "to": 864,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "2026年12月デビューの、\nサミーのスマパチだね。",
+   "from": 867,
+   "to": 947,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "それ言うたら全部終わりやん。\nやめてや。",
-   "from": 2189,
-   "to": 2274,
+   "text": "鳥の被りもんした半裸の兄ちゃんのやつやろ。",
+   "from": 951,
+   "to": 1018,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "で、スペック。\n図柄揃いが1/399で、",
-   "from": 2361,
-   "to": 2499,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "RUSH突入は約54%。",
-   "from": 2499,
-   "to": 2583,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "しかも、図柄が揃えば、\nどれも1500個。",
-   "from": 2586,
-   "to": 2697,
+   "text": "サンラクね。\nクソゲー好きの主人公だよ。",
+   "from": 1022,
+   "to": 1083,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "7で揃えば、そのままRUSH。",
-   "from": 2700,
-   "to": 2771,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "それ以外は、\nログインチャレンジに勝てばRUSH。",
-   "from": 2775,
-   "to": 2866,
+   "text": "そんな主人公が、\n神ゲーに挑む作品だね。",
+   "from": 1086,
+   "to": 1147,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "負けても1500発は持って帰れるんやろ？\n それはでかいわ。",
-   "from": 2869,
-   "to": 2994,
+   "text": "本命のリーチはウェザエモンやろ。",
+   "from": 1151,
+   "to": 1202,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "でもな、\nチャレンジに負けた日の1500発って、",
-   "from": 2998,
-   "to": 3098,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "なんか軽いねん。\n7で揃った1500発とは、",
-   "from": 3098,
-   "to": 3190,
-   "cont": true,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "重さが全然ちゃう。",
-   "from": 3190,
-   "to": 3229,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "中身は、同じ1500個だけどね。",
-   "from": 3233,
-   "to": 3316,
+   "text": "あれ弱かったらウチ怒るで。",
+   "from": 1206,
+   "to": 1248,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "RUSHは、\n1/98を134回転のST。",
-   "from": 3403,
-   "to": 3549,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "継続は約75%だね。",
-   "from": 3549,
-   "to": 3619,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "RUSH中の当たりは、\n1500個と4500個が、ほぼ半々。",
-   "from": 3623,
-   "to": 3762,
+   "text": "サンラクはクソゲーでも攻略するけどね。",
+   "from": 1251,
+   "to": 1312,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "真ん中がないんや。\n4500引いた瞬間、",
-   "from": 3765,
-   "to": 3853,
+   "text": "ウチらは釘悪かったら帰るからな。",
+   "from": 1316,
+   "to": 1367,
    "cont": false,
-   "last": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "図柄揃いは1/399。\nRUSH突入は約54%。",
+   "from": 1455,
+   "to": 1529,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "図柄が揃えば、どれも1500個だね。",
+   "from": 1532,
+   "to": 1590,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "通常でも1500あるのはええな。",
+   "from": 1594,
+   "to": 1645,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "7揃いなら直RUSH。",
+   "from": 1648,
+   "to": 1684,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "それ以外はログインチャレンジで突入を決める。",
+   "from": 1688,
+   "to": 1759,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "でも399引いて通常やと、\nまだ何も始まってへん気すんねんな。",
+   "from": 1762,
+   "to": 1859,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "当たったばかりなのに、\n次の399の話してる。",
+   "from": 1862,
+   "to": 1933,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "考えたないわ。",
+   "from": 1936,
+   "to": 1972,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "RUSHは1/98を134回転のST。",
+   "from": 2060,
+   "to": 2121,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "継続率は約75%だね。",
+   "from": 2124,
+   "to": 2160,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "振り分けは1500個と4500個がほぼ半々。",
+   "from": 2164,
+   "to": 2235,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "3000がないんよな。\n思い切ったなあ。",
+   "from": 2238,
+   "to": 2299,
+   "cont": false,
+   "last": true,
    "hide": true
   },
   {
    "who": "baku",
-   "text": "今日はもう勝ちやな。",
-   "from": 3853,
-   "to": 3897,
-   "cont": true,
-   "last": true,
-   "hide": true
-  },
-  {
-   "who": "nagi",
-   "text": "4500個は、\n1500個の当たりを3回続けて消化する形。",
-   "from": 3916,
-   "to": 4072,
+   "text": "連チャン数より振り分けが大事な台やな。",
+   "from": 2318,
+   "to": 2379,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "1回の上限が、1500個だからね。",
-   "from": 4072,
-   "to": 4165,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "RUSH1回で出る量は、\n平均すると約8900個。",
-   "from": 4229,
-   "to": 4354,
+   "text": "1500を5回引くより、\n4500を2回引く方が出るからね。",
+   "from": 2382,
+   "to": 2475,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "9000近いんか。ほな、\nハマってても今日のうちに取り返せるやん。",
-   "from": 4357,
-   "to": 4502,
+   "text": "隣がそれやったらめっちゃ腹立つわ。",
+   "from": 2479,
+   "to": 2534,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "でも、真ん中くらいの人は6000個。\n平均は、",
-   "from": 4506,
-   "to": 4614,
+   "text": "4500個は、\n1500個の当たりを3回消化する形。",
+   "from": 2537,
+   "to": 2617,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "大勝ちした人に引っ張られてる。",
-   "from": 4614,
-   "to": 4686,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "あかん、平均で座るとこやった。\n平均はな、店のポップと一緒で、",
-   "from": 4690,
-   "to": 4821,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "ええとこしか言わへんねん。",
-   "from": 4821,
-   "to": 4876,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "で、目玉の超神ゲーBOOST。\nRUSH中の当たりの、約2%で付く。",
-   "from": 4964,
-   "to": 5146,
+   "text": "1回の大当たりの上限が1500個だからね。",
+   "from": 2621,
+   "to": 2688,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "2%か。\n入ったら終わらんって聞いたで。",
-   "from": 5150,
-   "to": 5245,
+   "text": "最近のパチンコ、\n1500発の使い方うまなったな。",
+   "from": 2692,
+   "to": 2769,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "4500個の当たりに、\nさらに上乗せが付く仕組み。",
-   "from": 5249,
-   "to": 5364,
+   "text": "制限の中でよく考えるよね。",
+   "from": 2773,
+   "to": 2814,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "しかも4500で終わりちゃうんやろ？",
+   "from": 2818,
+   "to": 2876,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "上乗せは、1500個が半分。\n3000個が約34%。",
-   "from": 5368,
-   "to": 5525,
+   "text": "そう。この台にはさらに上がある。",
+   "from": 2879,
+   "to": 2931,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "ここからが超神ゲーBOOST。",
+   "from": 3018,
+   "to": 3066,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "RUSH中の当たりの約2%で発動する。",
+   "from": 3070,
+   "to": 3131,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "4500でも十分やのに、\nまだ出すんか。",
+   "from": 3134,
+   "to": 3195,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "上乗せは1500個が50%、\n3000個が約34%。",
+   "from": 3199,
+   "to": 3279,
    "cont": false,
    "last": true,
    "hide": false
@@ -1019,8 +1235,8 @@
   {
    "who": "nagi",
    "text": "残りの約16%は、\n3000個か4500個を乗せて、",
-   "from": 5529,
-   "to": 5676,
+   "from": 3283,
+   "to": 3363,
    "cont": false,
    "last": false,
    "hide": false
@@ -1028,413 +1244,476 @@
   {
    "who": "nagi",
    "text": "もう1回。",
-   "from": 5676,
-   "to": 5705,
+   "from": 3363,
+   "to": 3379,
    "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "最低でも6000発か。ほんで、\nそっからループするんやろ？",
-   "from": 5708,
-   "to": 5830,
+   "text": "ほんまヒキの強さがモロに出る台やな。",
+   "from": 3383,
+   "to": 3440,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "じゃあ、\nレンに100回入ってもらおう。",
-   "from": 5834,
-   "to": 5904,
+   "text": "1500に偏ったら悲惨だね。",
+   "from": 3444,
+   "to": 3489,
    "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "100回入って、\n2回目まで行ったのが16回。",
-   "from": 5986,
-   "to": 6101,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "3回目まで行ったのは、2回だけ。",
-   "from": 6101,
-   "to": 6181,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "ほぼ1回で終わりやんか！",
-   "from": 6185,
-   "to": 6240,
+   "text": "やめろや。ウチが引きそうやん。",
+   "from": 3493,
+   "to": 3541,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "ちなみにBOOSTは、\n最低6000個。",
+   "from": 3544,
+   "to": 3605,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "平均でも約7300個取れる。",
+   "from": 3609,
+   "to": 3654,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "神ゲーやん。",
+   "from": 3657,
+   "to": 3693,
    "cont": false,
    "last": true,
    "hide": true
   },
   {
    "who": "nagi",
-   "text": "続く台では、ないね。",
-   "from": 6258,
-   "to": 6316,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "でも、その1回で平均約7300個。",
-   "from": 6320,
-   "to": 6423,
+   "text": "審査が甘いね。",
+   "from": 3712,
+   "to": 3748,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "続かんでも7000超えか。\nそれはそれで、脳汁出るわ。",
-   "from": 6427,
-   "to": 6551,
+   "text": "7000発もくれるやつに厳しくする理\n由ないやろ。",
+   "from": 3752,
+   "to": 3829,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "そもそも入るのは、\nRUSH18回に1回くらい。",
-   "from": 6554,
-   "to": 6656,
+   "text": "RUSH18回に1回くらいしか入らな\nいけどね。",
+   "from": 3832,
+   "to": 3906,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "こういう上の上乗せはな、\n狙って打つもんちゃうねん。",
-   "from": 6660,
-   "to": 6756,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "引けたらラッキーくらいで打つのが、\nいちばん負けへん。",
-   "from": 6756,
-   "to": 6856,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "筐体は、サミーの新しいアクセル枠。\nこの台が第1弾。",
-   "from": 6943,
-   "to": 7088,
+   "text": "……クソゲーやん。",
+   "from": 3910,
+   "to": 3946,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "それと、\n押す・引く・振動の3つが入った、",
-   "from": 7091,
-   "to": 7184,
+   "text": "筐体は、サミーの新しいアクセル枠。",
+   "from": 4033,
+   "to": 4088,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "アクセルギア。",
-   "from": 7184,
-   "to": 7216,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "新しいボタンはな、\n最初の一か月は全員が全力で押す。",
-   "from": 7220,
-   "to": 7340,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "ホールの台、すぐテカテカになるで。",
-   "from": 7340,
-   "to": 7420,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "それに、イヤホンジャックも付いた。",
-   "from": 7424,
-   "to": 7493,
+   "text": "この台が第1弾だね。",
+   "from": 4091,
+   "to": 4127,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "押す、引く、\n振動の3つが入ったアクセルギア。",
+   "from": 4131,
+   "to": 4202,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "イヤホンはでかいで。\n隣のおっちゃんの台パンも、",
-   "from": 7497,
-   "to": 7586,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "聞かんで済むからな。",
-   "from": 7586,
-   "to": 7624,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "そのぶん、エアーが来たときは、\nもっとびっくりするけどね。",
-   "from": 7628,
-   "to": 7749,
+   "text": "引けって言われると、\nちょっと期待するよな。",
+   "from": 4205,
+   "to": 4273,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "本命のリーチは、\nバクが言ってたとおり、",
-   "from": 7837,
-   "to": 7920,
+   "text": "外れたとき、気まずそうに戻すよね。",
+   "from": 4276,
+   "to": 4331,
    "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "ウェザエモンだったね。",
-   "from": 7920,
-   "to": 7967,
-   "cont": true,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "ほらな。ウチ、\n版権の予想だけは外さへんねん。",
-   "from": 7971,
-   "to": 8080,
+   "text": "あの時間ほんま嫌いやわ。",
+   "from": 4334,
+   "to": 4373,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "ウェザエモンSPは、\n信頼度 約86%。",
-   "from": 8083,
-   "to": 8214,
+   "text": "あと、イヤホンジャックも付いた。",
+   "from": 4376,
+   "to": 4428,
    "cont": false,
-   "last": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "隣の先バレ聞かんで済むのはありがたいな。",
+   "from": 4431,
+   "to": 4495,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "自分の台より反応してるもんね。",
+   "from": 4499,
+   "to": 4547,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "隣ばっかり鳴るからな。",
+   "from": 4551,
+   "to": 4587,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "予想どおり、本命はウェザエモン。",
+   "from": 4674,
+   "to": 4726,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "何パー？",
+   "from": 4729,
+   "to": 4765,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "ウェザエモンSPは約86%。",
+   "from": 4769,
+   "to": 4814,
+   "cont": false,
+   "last": true,
    "hide": false
   },
   {
    "who": "nagi",
    "text": "赤タイトルなら約92%。",
-   "from": 8214,
-   "to": 8294,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "リュカオーンSPは、約66%。",
-   "from": 8298,
-   "to": 8400,
+   "from": 4817,
+   "to": 4856,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "66か。リュカオーンで外れたら、\nしばらく立ち直られへんな。",
-   "from": 8404,
-   "to": 8538,
+   "text": "よし。外れるまでは文句ないわ。",
+   "from": 4860,
+   "to": 4908,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "カスタムは、\n先告知のイキナリサンラク。40%、",
-   "from": 8542,
-   "to": 8692,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "90%、EXから選べる。",
-   "from": 8692,
-   "to": 8767,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "ウチは90%派や。告知が来るまでは、\n気楽に回しとけるからな。",
-   "from": 8771,
-   "to": 8914,
+   "text": "外れたらあるんだ。",
+   "from": 4911,
+   "to": 4947,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "RUSH中は、\n神ゲーランプで当たりを教えてくれるカ",
-   "from": 8918,
-   "to": 9015,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "スタムもある。",
-   "from": 9015,
-   "to": 9042,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "それはオフや。\nSTは最後まで煽られてなんぼやねん。",
-   "from": 9046,
-   "to": 9169,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "まとめると、1/399で当たれば、\nどれも1500個。",
-   "from": 9256,
-   "to": 9413,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "RUSHは75%で、\n当たりの半分が4500個。",
-   "from": 9417,
-   "to": 9549,
-   "cont": false,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "BOOSTはほぼ1回で終わるけど、\nその1回が平均約7300個。",
-   "from": 9552,
-   "to": 9709,
+   "text": "リュカオーンSPは約66%。",
+   "from": 4951,
+   "to": 4996,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "続く台やなくて、\n一発ででかいのを取る台やな。",
-   "from": 9712,
-   "to": 9810,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "ハマっても、取り返せる絵が見える。",
-   "from": 9810,
-   "to": 9884,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "よっしゃ、ほな今から打ってくるわ。\n4500ぶち抜いたる。",
-   "from": 9888,
-   "to": 10009,
+   "text": "こっちは普通に外れるつもりで見とこ。",
+   "from": 4999,
+   "to": 5057,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "ちなみに、\n通常時から4500個に届くまで、",
-   "from": 10012,
-   "to": 10126,
-   "cont": false,
-   "last": false,
-   "hide": false
-  },
-  {
-   "who": "nagi",
-   "text": "平均で約1200回転かかるよ。",
-   "from": 10126,
-   "to": 10205,
-   "cont": true,
-   "last": true,
-   "hide": false
-  },
-  {
-   "who": "baku",
-   "text": "1200回転か。ほな、\nまず釘見てからにするわ。",
-   "from": 10209,
-   "to": 10328,
+   "text": "カスタムは先告知のイキナリサンラク。",
+   "from": 5061,
+   "to": 5119,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "賢明だね。釘には、\n毎回負けてるもんね。",
-   "from": 10331,
-   "to": 10449,
+   "text": "40%、90%、EXから選べる。",
+   "from": 5122,
+   "to": 5173,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "baku",
-   "text": "打った人は、4500を何回引けたか、\nぜひコメントで教えてほしいわ。",
-   "from": 10476,
-   "to": 10632,
+   "text": "ウチは90やな。\n無駄に期待したないねん。",
+   "from": 5177,
+   "to": 5241,
    "cont": false,
    "last": true,
    "hide": false
   },
   {
    "who": "nagi",
-   "text": "BOOSTの上乗せを見た人も、\n待ってるね。",
-   "from": 10636,
-   "to": 10727,
+   "text": "RUSH中にも、\n神ゲーランプっていう告知があるよ。",
+   "from": 5245,
+   "to": 5325,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "あ、それはオフ。",
+   "from": 5329,
+   "to": 5365,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "そっちは煽られていいんだ。",
+   "from": 5368,
+   "to": 5410,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "通常時は早よ当たれ。右は終わるな。\n別や。",
+   "from": 5414,
+   "to": 5478,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "図柄揃いは1/399。\n初当たりは1500個。",
+   "from": 5565,
+   "to": 5636,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "RUSH突入は約54%。",
+   "from": 5640,
+   "to": 5678,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "入口は普通やな。問題は右よ。",
+   "from": 5682,
+   "to": 5727,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "継続75%で、\n当たりの半分が4500個。",
+   "from": 5730,
+   "to": 5794,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "連チャンより振り分けやな、この台は。",
+   "from": 5798,
+   "to": 5856,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "BOOSTも含めて、\n一撃の出玉に振り切ってるね。",
+   "from": 5859,
+   "to": 5936,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "ウチはこういう台の方が好きやわ。",
+   "from": 5940,
+   "to": 5991,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "1500に偏ったら文句言いそうだけどね。",
+   "from": 5995,
+   "to": 6059,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "それは言うで。",
+   "from": 6063,
+   "to": 6099,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "よっしゃ、\n打ちに行って4500ぶち抜いたる。",
+   "from": 6102,
+   "to": 6173,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "通常時から4500個に届くまで、\n平均約1200回転。",
+   "from": 6176,
+   "to": 6260,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "……釘見てからやな。",
+   "from": 6263,
+   "to": 6299,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "クソゲーにも挑戦してみたら？",
+   "from": 6303,
+   "to": 6348,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "サンラクと違って金かかっとんねん。",
+   "from": 6352,
+   "to": 6406,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "みんなはこういう一撃スペック、好き？",
+   "from": 6434,
+   "to": 6491,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "nagi",
+   "text": "打った人の実戦報告も、\nコメントで待ってるよ。",
+   "from": 6495,
+   "to": 6566,
+   "cont": false,
+   "last": true,
+   "hide": false
+  },
+  {
+   "who": "baku",
+   "text": "ほな、またな！",
+   "from": 6569,
+   "to": 6605,
    "cont": false,
    "last": true,
    "hide": false
@@ -1443,52 +1722,52 @@
  "events": [
   {
    "type": "song",
-   "from": 851,
-   "to": 10766
+   "from": 422,
+   "to": 6645
   },
   {
    "type": "intro",
    "who": "nagi",
-   "from": 851,
-   "to": 917
+   "from": 422,
+   "to": 488
   },
   {
    "type": "sfx",
-   "from": 853,
-   "to": 854,
+   "from": 423,
+   "to": 424,
    "se": "slash",
    "seVol": 0.5
   },
   {
    "type": "intro",
    "who": "baku",
-   "from": 917,
-   "to": 983
+   "from": 488,
+   "to": 554
   },
   {
    "type": "sfx",
-   "from": 919,
-   "to": 920,
+   "from": 489,
+   "to": 490,
    "se": "slash",
    "seVol": 0.5
   },
   {
    "type": "logotitle",
-   "from": 983,
-   "logoTo": 1050,
-   "to": 1152
+   "from": 554,
+   "logoTo": 620,
+   "to": 722
   },
   {
    "type": "sfx",
-   "from": 986,
-   "to": 987,
+   "from": 557,
+   "to": 558,
    "se": "slam",
    "seVol": 0.8
   },
   {
    "type": "sfx",
-   "from": 1050,
-   "to": 1051,
+   "from": 620,
+   "to": 621,
    "se": "slash",
    "seVol": 0.6
   },
@@ -1496,99 +1775,99 @@
    "type": "chapter",
    "no": "01",
    "title": "シャンフロってどんな台",
-   "from": 1161,
-   "to": 1239
+   "from": 731,
+   "to": 809
   },
   {
    "type": "sfx",
-   "from": 1161,
-   "to": 1162,
+   "from": 731,
+   "to": 732,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 1168,
-   "to": 1169,
+   "from": 739,
+   "to": 740,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
    "kind": "image:cab",
-   "from": 1245,
-   "to": 1440
+   "from": 815,
+   "to": 951
   },
   {
    "type": "sfx",
-   "from": 1242,
-   "to": 1243,
+   "from": 813,
+   "to": 814,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 1266,
-   "to": 1267,
+   "from": 836,
+   "to": 837,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "show",
    "kind": "photo:pv1",
-   "from": 1440,
-   "to": 1634
+   "from": 951,
+   "to": 1022
   },
   {
    "type": "sfx",
-   "from": 1437,
-   "to": 1438,
+   "from": 949,
+   "to": 950,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:kv1",
-   "from": 1634,
-   "to": 1789
+   "from": 1022,
+   "to": 1151
   },
   {
    "type": "sfx",
-   "from": 1632,
-   "to": 1633,
+   "from": 1020,
+   "to": 1021,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:wbattle",
-   "from": 1789,
-   "to": 2025
+   "from": 1151,
+   "to": 1251
   },
   {
    "type": "sfx",
-   "from": 1787,
-   "to": 1788,
+   "from": 1149,
+   "to": 1150,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:kv3",
-   "from": 2025,
-   "to": 2189
+   "from": 1251,
+   "to": 1316
   },
   {
    "type": "sfx",
-   "from": 2023,
-   "to": 2024,
+   "from": 1249,
+   "to": 1250,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 2189,
-   "to": 2190,
+   "from": 1316,
+   "to": 1317,
    "se": "holo_disappear",
    "seVol": 0.4
   },
@@ -1596,317 +1875,285 @@
    "type": "chapter",
    "no": "02",
    "title": "スペックと初当たり",
-   "from": 2277,
-   "to": 2355
+   "from": 1371,
+   "to": 1449
   },
   {
    "type": "sfx",
-   "from": 2277,
-   "to": 2278,
+   "from": 1371,
+   "to": 1372,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 2285,
-   "to": 2286,
+   "from": 1378,
+   "to": 1379,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
    "kind": "data:spec",
-   "from": 2361,
-   "to": 2586
+   "from": 1455,
+   "to": 1532
   },
   {
    "type": "sfx",
-   "from": 2359,
-   "to": 2360,
+   "from": 1452,
+   "to": 1453,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 2382,
-   "to": 2383,
+   "from": 1476,
+   "to": 1477,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "show",
-   "kind": "donut:hatsu",
-   "from": 2586,
-   "to": 2700
+   "kind": "flow:hatsu",
+   "from": 1532,
+   "to": 1762
   },
   {
    "type": "sfx",
-   "from": 2584,
-   "to": 2585,
+   "from": 1530,
+   "to": 1531,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 2607,
-   "to": 2608,
+   "from": 1553,
+   "to": 1554,
    "se": "holo_data",
    "seVol": 0.35
-  },
-  {
-   "type": "show",
-   "kind": "photo:sfbonus",
-   "from": 2700,
-   "to": 2775
-  },
-  {
-   "type": "sfx",
-   "from": 2698,
-   "to": 2699,
-   "se": "holo_appear",
-   "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:login",
-   "from": 2775,
-   "to": 3319
+   "from": 1762,
+   "to": 1936
   },
   {
    "type": "sfx",
-   "from": 2773,
-   "to": 2774,
+   "from": 1760,
+   "to": 1761,
    "se": "holo_appear",
    "seVol": 0.55
+  },
+  {
+   "type": "sfx",
+   "from": 1936,
+   "to": 1937,
+   "se": "holo_disappear",
+   "seVol": 0.4
   },
   {
    "type": "chapter",
    "no": "03",
    "title": "RUSHの中身",
-   "from": 3319,
-   "to": 3397
+   "from": 1976,
+   "to": 2054
   },
   {
    "type": "sfx",
-   "from": 3319,
-   "to": 3320,
+   "from": 1976,
+   "to": 1977,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 3327,
-   "to": 3328,
+   "from": 1983,
+   "to": 1984,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
-   "kind": "data:st",
-   "from": 3403,
-   "to": 3623
+   "kind": "flow:rush",
+   "from": 2060,
+   "to": 2164
   },
   {
    "type": "sfx",
-   "from": 3401,
-   "to": 3402,
+   "from": 2058,
+   "to": 2059,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 3424,
-   "to": 3425,
+   "from": 2081,
+   "to": 2082,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "show",
    "kind": "bar:rushhit",
-   "from": 3623,
-   "to": 3916
+   "from": 2164,
+   "to": 2537
   },
   {
    "type": "sfx",
-   "from": 3620,
-   "to": 3621,
+   "from": 2162,
+   "to": 2163,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 3644,
-   "to": 3645,
+   "from": 2185,
+   "to": 2186,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "sfx",
-   "from": 3762,
-   "to": 3763,
+   "from": 2235,
+   "to": 2236,
    "se": "slash",
    "seVol": 0.75
   },
   {
    "type": "fx",
    "kind": "jack",
-   "from": 3762,
-   "to": 3912,
+   "from": 2235,
+   "to": 2314,
    "word": "半分が4500個！",
    "sub": "RUSH中の当たり"
   },
   {
    "type": "show",
    "kind": "photo:kamige",
-   "from": 3916,
-   "to": 4169
+   "from": 2537,
+   "to": 2818
   },
   {
    "type": "sfx",
-   "from": 3913,
-   "to": 3914,
+   "from": 2535,
+   "to": 2536,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
-   "type": "show",
-   "kind": "reel:rushavg",
-   "from": 4169,
-   "to": 4880
-  },
-  {
    "type": "sfx",
-   "from": 4167,
-   "to": 4168,
-   "se": "scan",
-   "seVol": 0.6
-  },
-  {
-   "type": "sfx",
-   "from": 4232,
-   "to": 4233,
-   "se": "slam",
-   "seVol": 0.8
+   "from": 2818,
+   "to": 2819,
+   "se": "holo_disappear",
+   "seVol": 0.4
   },
   {
    "type": "chapter",
    "no": "04",
    "title": "超神ゲーBOOST",
-   "from": 4880,
-   "to": 4958
+   "from": 2934,
+   "to": 3012
   },
   {
    "type": "sfx",
-   "from": 4880,
-   "to": 4881,
+   "from": 2934,
+   "to": 2935,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 4887,
-   "to": 4888,
+   "from": 2942,
+   "to": 2943,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
-   "kind": "photo:boost",
-   "from": 4964,
-   "to": 5249
+   "kind": "flow:boost",
+   "from": 3018,
+   "to": 3134
   },
   {
    "type": "sfx",
-   "from": 4961,
-   "to": 4962,
+   "from": 3016,
+   "to": 3017,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
+   "type": "sfx",
+   "from": 3039,
+   "to": 3040,
+   "se": "holo_data",
+   "seVol": 0.35
+  },
+  {
    "type": "show",
-   "kind": "photo:uwanose",
-   "from": 5249,
-   "to": 5368
+   "kind": "photo:boost",
+   "from": 3134,
+   "to": 3199
   },
   {
    "type": "sfx",
-   "from": 5246,
-   "to": 5247,
+   "from": 3132,
+   "to": 3133,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "donut:boost",
-   "from": 5368,
-   "to": 5908
+   "from": 3199,
+   "to": 3544
   },
   {
    "type": "sfx",
-   "from": 5365,
-   "to": 5366,
+   "from": 3197,
+   "to": 3198,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 5389,
-   "to": 5390,
+   "from": 3220,
+   "to": 3221,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "show",
-   "kind": "sim:boost",
-   "from": 5908,
-   "to": 6320
+   "kind": "verdict:boostavg",
+   "from": 3544,
+   "to": 3752
   },
   {
    "type": "sfx",
-   "from": 5905,
-   "to": 5906,
-   "se": "scan",
+   "from": 3552,
+   "to": 3553,
+   "se": "slam",
    "seVol": 0.6
   },
   {
    "type": "sfx",
-   "from": 5980,
-   "to": 5981,
-   "se": "confirm",
-   "seVol": 0.7
-  },
-  {
-   "type": "sfx",
-   "from": 6181,
-   "to": 6182,
+   "from": 3654,
+   "to": 3655,
    "se": "slash",
    "seVol": 0.75
   },
   {
    "type": "fx",
    "kind": "jack",
-   "from": 6181,
-   "to": 6255,
-   "word": "は！？",
-   "sub": "ほぼ1回で終わりやん！"
-  },
-  {
-   "type": "show",
-   "kind": "verdict:boostavg",
-   "from": 6320,
-   "to": 6554
+   "from": 3654,
+   "to": 3708,
+   "word": "平均7300個！",
+   "sub": "超神ゲーBOOST"
   },
   {
    "type": "sfx",
-   "from": 6327,
-   "to": 6328,
-   "se": "slam",
-   "seVol": 0.6
-  },
-  {
-   "type": "sfx",
-   "from": 6554,
-   "to": 6555,
+   "from": 3752,
+   "to": 3753,
    "se": "holo_disappear",
    "seVol": 0.4
   },
@@ -1914,79 +2161,66 @@
    "type": "chapter",
    "no": "05",
    "title": "新しいアクセル枠",
-   "from": 6859,
-   "to": 6937
+   "from": 3949,
+   "to": 4027
   },
   {
    "type": "sfx",
-   "from": 6859,
-   "to": 6860,
+   "from": 3949,
+   "to": 3950,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 6867,
-   "to": 6868,
+   "from": 3957,
+   "to": 3958,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
    "kind": "imgdata:waku",
-   "from": 6943,
-   "to": 7091
+   "from": 4033,
+   "to": 4131
   },
   {
    "type": "sfx",
-   "from": 6941,
-   "to": 6942,
+   "from": 4031,
+   "to": 4032,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 6964,
-   "to": 6965,
+   "from": 4054,
+   "to": 4055,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "show",
    "kind": "photo:gear",
-   "from": 7091,
-   "to": 7424
+   "from": 4131,
+   "to": 4376
   },
   {
    "type": "sfx",
-   "from": 7089,
-   "to": 7090,
+   "from": 4129,
+   "to": 4130,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:jack",
-   "from": 7424,
-   "to": 7628
+   "from": 4376,
+   "to": 4590
   },
   {
    "type": "sfx",
-   "from": 7421,
-   "to": 7422,
-   "se": "holo_appear",
-   "seVol": 0.55
-  },
-  {
-   "type": "show",
-   "kind": "photo:air",
-   "from": 7628,
-   "to": 7753
-  },
-  {
-   "type": "sfx",
-   "from": 7626,
-   "to": 7627,
+   "from": 4374,
+   "to": 4375,
    "se": "holo_appear",
    "seVol": 0.55
   },
@@ -1994,66 +2228,66 @@
    "type": "chapter",
    "no": "06",
    "title": "演出とカスタム",
-   "from": 7753,
-   "to": 7831
+   "from": 4590,
+   "to": 4668
   },
   {
    "type": "sfx",
-   "from": 7753,
-   "to": 7754,
+   "from": 4590,
+   "to": 4591,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 7760,
-   "to": 7761,
+   "from": 4598,
+   "to": 4599,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
    "kind": "photo:wezaemon",
-   "from": 7837,
-   "to": 8298
+   "from": 4674,
+   "to": 4951
   },
   {
    "type": "sfx",
-   "from": 7834,
-   "to": 7835,
+   "from": 4672,
+   "to": 4673,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:lycaon",
-   "from": 8298,
-   "to": 8542
+   "from": 4951,
+   "to": 5061
   },
   {
    "type": "sfx",
-   "from": 8295,
-   "to": 8296,
+   "from": 4948,
+   "to": 4949,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "show",
    "kind": "photo:custom",
-   "from": 8542,
-   "to": 8918
+   "from": 5061,
+   "to": 5245
   },
   {
    "type": "sfx",
-   "from": 8539,
-   "to": 8540,
+   "from": 5058,
+   "to": 5059,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 8918,
-   "to": 8919,
+   "from": 5245,
+   "to": 5246,
    "se": "holo_disappear",
    "seVol": 0.4
   },
@@ -2061,59 +2295,59 @@
    "type": "chapter",
    "no": "",
    "title": "まとめ",
-   "from": 9172,
-   "to": 9250
+   "from": 5481,
+   "to": 5559
   },
   {
    "type": "sfx",
-   "from": 9172,
-   "to": 9173,
+   "from": 5481,
+   "to": 5482,
    "se": "whoosh",
    "seVol": 0.5
   },
   {
    "type": "sfx",
-   "from": 9180,
-   "to": 9181,
+   "from": 5489,
+   "to": 5490,
    "se": "slam",
    "seVol": 0.45
   },
   {
    "type": "show",
    "kind": "imgdata:matome",
-   "from": 9256,
-   "to": 9888
+   "from": 5565,
+   "to": 6102
   },
   {
    "type": "sfx",
-   "from": 9254,
-   "to": 9255,
+   "from": 5563,
+   "to": 5564,
    "se": "holo_appear",
    "seVol": 0.55
   },
   {
    "type": "sfx",
-   "from": 9277,
-   "to": 9278,
+   "from": 5586,
+   "to": 5587,
    "se": "holo_data",
    "seVol": 0.35
   },
   {
    "type": "sfx",
-   "from": 9888,
-   "to": 9889,
+   "from": 6102,
+   "to": 6103,
    "se": "holo_disappear",
    "seVol": 0.4
   },
   {
    "type": "shutter",
-   "from": 10463,
-   "to": 10473
+   "from": 6420,
+   "to": 6431
   },
   {
    "type": "sfx",
-   "from": 10452,
-   "to": 10453,
+   "from": 6410,
+   "to": 6411,
    "se": "whoosh",
    "seVol": 0.5
   }
@@ -2341,15 +2575,19 @@
    "rows": [
     {
      "label": "図柄揃い 約1/399.9",
-     "value": "当たればどれも1500個"
+     "value": "初当たりはどれも1500個"
     },
     {
-     "label": "RUSH継続 約75%",
-     "value": "1500個と4500個がほぼ半々"
+     "label": "RUSH突入 約54%",
+     "value": "継続 約75%"
+    },
+    {
+     "label": "RUSH中の当たり",
+     "value": "半分が4500個"
     },
     {
      "label": "超神ゲーBOOST",
-     "value": "ほぼ1回・平均 約7300個"
+     "value": "最低6000個・平均 約7300個"
     }
    ]
   },
@@ -2466,34 +2704,60 @@
    ]
   },
   "expr": {
-   "00_op-003": "smug",
-   "00_op-004": "smug",
-   "00_op-005": "sweat",
-   "01_gensaku-002": "happy",
-   "01_gensaku-004": "smug",
-   "01_gensaku-005": "smug",
-   "01_gensaku-006": "despair",
-   "02_kihon-005": "happy",
+   "00_op-001": "excited",
+   "00_op-005": "smug",
+   "00_op-006": "smug",
+   "00_op-007": "angry",
+   "01_gensaku-003": "happy",
+   "01_gensaku-007": "angry",
+   "01_gensaku-009": "smug",
+   "02_kihon-003": "happy",
+   "02_kihon-006": "sweat",
    "02_kihon-007": "smug",
-   "03_rush-003": "excited",
-   "03_rush-006": "excited",
-   "05_boost-002": "confused",
-   "05_boost-006": "excited",
-   "05_boost-010": "smug",
-   "05_boost-012": "happy",
-   "05_boost-014": "smug",
-   "06_waku-003": "smug",
-   "06_waku-006": "smug",
-   "07_enshutsu-002": "smug",
-   "07_enshutsu-005": "sad",
-   "07_enshutsu-007": "happy",
-   "07_enshutsu-009": "smug",
-   "08_matome-004": "smug",
-   "08_matome-005": "excited",
-   "08_matome-007": "sweat",
+   "02_kihon-008": "despair",
+   "03_rush-005": "smug",
+   "03_rush-007": "angry",
+   "03_rush-010": "happy",
+   "03_rush-012": "excited",
+   "05_boost-003": "surprised",
+   "05_boost-006": "smug",
+   "05_boost-007": "smug",
+   "05_boost-008": "sweat",
+   "05_boost-012": "smug",
+   "05_boost-013": "smug",
+   "05_boost-015": "despair",
+   "06_waku-004": "happy",
+   "06_waku-005": "smug",
+   "06_waku-006": "despair",
+   "06_waku-008": "happy",
+   "06_waku-009": "smug",
+   "06_waku-010": "sad",
+   "07_enshutsu-005": "happy",
+   "07_enshutsu-006": "smug",
+   "07_enshutsu-008": "sweat",
+   "07_enshutsu-011": "smug",
+   "07_enshutsu-013": "smug",
+   "07_enshutsu-014": "confused",
+   "07_enshutsu-015": "smug",
+   "08_matome-003": "smug",
+   "08_matome-007": "happy",
    "08_matome-008": "smug",
-   "08_matome-009": "happy",
-   "08_matome-010": "happy"
+   "08_matome-009": "smug",
+   "08_matome-010": "excited",
+   "08_matome-012": "sweat",
+   "08_matome-013": "smug",
+   "08_matome-014": "angry",
+   "08_matome-015": "happy",
+   "08_matome-017": "happy"
+  },
+  "flow:hatsu": {
+   "focus": "hatsu"
+  },
+  "flow:rush": {
+   "focus": "rush"
+  },
+  "flow:boost": {
+   "focus": "boost"
   }
  },
  "intro": {

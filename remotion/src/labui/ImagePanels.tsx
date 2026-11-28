@@ -9,7 +9,7 @@ export const CREDIT = '©硬梨菜・不二涼介・講談社／「シャング�
 
 const BOX = {left: 450, top: 118, width: 900, height: 660};
 
-const Frame: React.FC<{from: number; children: React.ReactNode}> = ({from, children}) => {
+export const Frame: React.FC<{from: number; children: React.ReactNode}> = ({from, children}) => {
   const f = useCurrentFrame();
   const draw = ramp(f, from, from + 8, SNAP);
   const open = ramp(f, from + 7, from + 18);

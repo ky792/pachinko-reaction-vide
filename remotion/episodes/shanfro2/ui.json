@@ -259,15 +259,19 @@
    "rows": [
     {
      "label": "図柄揃い 約1/399.9",
-     "value": "当たればどれも1500個"
+     "value": "初当たりはどれも1500個"
     },
     {
-     "label": "RUSH継続 約75%",
-     "value": "1500個と4500個がほぼ半々"
+     "label": "RUSH突入 約54%",
+     "value": "継続 約75%"
+    },
+    {
+     "label": "RUSH中の当たり",
+     "value": "半分が4500個"
     },
     {
      "label": "超神ゲーBOOST",
-     "value": "ほぼ1回・平均 約7300個"
+     "value": "最低6000個・平均 約7300個"
     }
    ]
   },
@@ -384,34 +388,60 @@
    ]
   },
   "expr": {
-   "00_op-003": "smug",
-   "00_op-004": "smug",
-   "00_op-005": "sweat",
-   "01_gensaku-002": "happy",
-   "01_gensaku-004": "smug",
-   "01_gensaku-005": "smug",
-   "01_gensaku-006": "despair",
-   "02_kihon-005": "happy",
+   "00_op-001": "excited",
+   "00_op-005": "smug",
+   "00_op-006": "smug",
+   "00_op-007": "angry",
+   "01_gensaku-003": "happy",
+   "01_gensaku-007": "angry",
+   "01_gensaku-009": "smug",
+   "02_kihon-003": "happy",
+   "02_kihon-006": "sweat",
    "02_kihon-007": "smug",
-   "03_rush-003": "excited",
-   "03_rush-006": "excited",
-   "05_boost-002": "confused",
-   "05_boost-006": "excited",
-   "05_boost-010": "smug",
-   "05_boost-012": "happy",
-   "05_boost-014": "smug",
-   "06_waku-003": "smug",
-   "06_waku-006": "smug",
-   "07_enshutsu-002": "smug",
-   "07_enshutsu-005": "sad",
-   "07_enshutsu-007": "happy",
-   "07_enshutsu-009": "smug",
-   "08_matome-004": "smug",
-   "08_matome-005": "excited",
-   "08_matome-007": "sweat",
+   "02_kihon-008": "despair",
+   "03_rush-005": "smug",
+   "03_rush-007": "angry",
+   "03_rush-010": "happy",
+   "03_rush-012": "excited",
+   "05_boost-003": "surprised",
+   "05_boost-006": "smug",
+   "05_boost-007": "smug",
+   "05_boost-008": "sweat",
+   "05_boost-012": "smug",
+   "05_boost-013": "smug",
+   "05_boost-015": "despair",
+   "06_waku-004": "happy",
+   "06_waku-005": "smug",
+   "06_waku-006": "despair",
+   "06_waku-008": "happy",
+   "06_waku-009": "smug",
+   "06_waku-010": "sad",
+   "07_enshutsu-005": "happy",
+   "07_enshutsu-006": "smug",
+   "07_enshutsu-008": "sweat",
+   "07_enshutsu-011": "smug",
+   "07_enshutsu-013": "smug",
+   "07_enshutsu-014": "confused",
+   "07_enshutsu-015": "smug",
+   "08_matome-003": "smug",
+   "08_matome-007": "happy",
    "08_matome-008": "smug",
-   "08_matome-009": "happy",
-   "08_matome-010": "happy"
+   "08_matome-009": "smug",
+   "08_matome-010": "excited",
+   "08_matome-012": "sweat",
+   "08_matome-013": "smug",
+   "08_matome-014": "angry",
+   "08_matome-015": "happy",
+   "08_matome-017": "happy"
+  },
+  "flow:hatsu": {
+   "focus": "hatsu"
+  },
+  "flow:rush": {
+   "focus": "rush"
+  },
+  "flow:boost": {
+   "focus": "boost"
   }
  }
 }
