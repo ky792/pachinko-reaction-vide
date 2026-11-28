@@ -27,11 +27,55 @@ const Outline: React.FC<{text: React.ReactNode; size: number; color: string; str
   );
 };
 
-const BARS = [
-  {label: '1500個', pct: 50, color: '#7f93b8'},
-  {label: '4500個', pct: 48, color: ORANGE},
-  {label: '+BOOST', pct: 2, color: CYAN},
+const SLICES = [
+  {label: '1500個', pct: 50, color: '#5f7aa6', text: WHITE, glow: false},
+  {label: '4500個', pct: 48, color: ORANGE, text: ORANGE, glow: true},
+  {label: '4500個+BOOST', pct: 2, color: CYAN, text: CYAN, glow: true},
 ];
+
+/** 円グラフ（中にも文字）：中心＝「RUSH中」、大きい2つの扇の中に個数と％ */
+const Donut: React.FC = () => {
+  const cx = 140;
+  const cy = 156;
+  const R = 116;
+  const r = 50;
+  let a0 = -90;
+  const pt = (rad: number, deg: number) => [cx + rad * Math.cos((deg * Math.PI) / 180), cy + rad * Math.sin((deg * Math.PI) / 180)];
+  return (
+    <svg width={290} height={286} style={{position: 'absolute', left: 0, top: 0}}>
+      {SLICES.map((sl) => {
+        const a1 = a0 + (sl.pct / 100) * 360;
+        const large = a1 - a0 > 180 ? 1 : 0;
+        const [x0, y0] = pt(R, a0);
+        const [x1, y1] = pt(R, a1);
+        const [x2, y2] = pt(r, a1);
+        const [x3, y3] = pt(r, a0);
+        const d = `M${x0} ${y0} A${R} ${R} 0 ${large} 1 ${x1} ${y1} L${x2} ${y2} A${r} ${r} 0 ${large} 0 ${x3} ${y3} Z`;
+        const mid = (a0 + a1) / 2;
+        const [tx, ty] = pt((R + r) / 2, mid);
+        const big = sl.pct >= 20;
+        a0 = a1;
+        return (
+          <g key={sl.label}>
+            <path d={d} fill={sl.color} stroke="#081836" strokeWidth={4} />
+            {big && (
+              <>
+                <text x={tx} y={ty - 6} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 22, fill: sl.color === ORANGE ? NAVY : WHITE}}>
+                  {sl.label}
+                </text>
+                <text x={tx} y={ty + 22} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 28, fill: sl.color === ORANGE ? NAVY : WHITE}}>
+                  {sl.pct}%
+                </text>
+              </>
+            )}
+          </g>
+        );
+      })}
+      <text x={cx} y={cy - 2} textAnchor="middle" style={{fontFamily: JP, fontWeight: 900, fontSize: 20, fill: CYAN}}>RUSH</text>
+      <text x={cx} y={cy + 20} textAnchor="middle" style={{fontFamily: JP, fontWeight: 800, fontSize: 15, fill: WHITE}}>振り分け</text>
+    </svg>
+  );
+};
 
 export const ShanfroThumb: React.FC = () => (
   <AbsoluteFill style={{background: NAVY, overflow: 'hidden'}}>
@@ -76,32 +120,37 @@ export const ShanfroThumb: React.FC = () => (
     <Outline text="RUSHの半分が" size={86} color={WHITE} style={{position: 'absolute', left: 420, top: 100}} />
     <Outline text="4500個" size={200} color={ORANGE} stroke={20} style={{position: 'absolute', left: 410, top: 196}} />
 
-    {/* 振り分けの横棒（研究所UIのパネル） */}
+    {/* 振り分けの円グラフ（研究所UIのパネル） */}
     <div
       style={{
         position: 'absolute',
-        left: 430,
-        top: 428,
-        width: 530,
-        height: 272,
+        left: 500,
+        top: 420,
+        width: 470,
+        height: 286,
         background: 'rgba(8,24,54,0.92)',
         border: `3px solid ${CYAN}`,
         clipPath: 'polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px)',
-        padding: '14px 22px',
         boxSizing: 'border-box',
       }}
     >
-      <div style={{fontFamily: MONO, fontWeight: 700, fontSize: 18, letterSpacing: 4, color: CYAN}}>RUSH中の当たり ▸ 振り分け</div>
-      {BARS.map((b) => (
-        <div key={b.label} style={{display: 'flex', alignItems: 'center', gap: 14, marginTop: 12}}>
-          <div style={{width: 128, fontFamily: JP, fontWeight: 900, fontSize: 32, color: WHITE, textAlign: 'right', whiteSpace: 'nowrap'}}>{b.label}</div>
-          <div style={{flex: 1, height: 34, background: 'rgba(142,163,196,0.18)', position: 'relative'}}>
-            <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${Math.max(b.pct, 3) * 2}%`, background: b.color, boxShadow: b.color === ORANGE ? `0 0 16px ${ORANGE}` : 'none'}} />
+      <div style={{position: 'absolute', left: 20, top: 10, fontFamily: MONO, fontWeight: 700, fontSize: 17, letterSpacing: 3, color: CYAN}}>RUSH中の当たり ▸ 振り分け</div>
+      <Donut />
+      <div style={{position: 'absolute', left: 278, top: 66, display: 'flex', flexDirection: 'column', gap: 14}}>
+        {SLICES.map((sl) => (
+          <div key={sl.label} style={{display: 'flex', alignItems: 'center', gap: 10}}>
+            <div style={{width: 18, height: 18, background: sl.color, boxShadow: sl.glow ? `0 0 10px ${sl.color}` : 'none'}} />
+            <div style={{display: 'flex', flexDirection: 'column'}}>
+              <span style={{fontFamily: JP, fontWeight: 900, fontSize: 26, color: WHITE, lineHeight: 1.05, whiteSpace: 'nowrap'}}>{sl.label}</span>
+              <span style={{fontFamily: JP, fontWeight: 900, fontSize: 30, color: sl.text, lineHeight: 1.05}}>{sl.pct}%</span>
+            </div>
           </div>
-          <div style={{width: 84, fontFamily: JP, fontWeight: 900, fontSize: 38, color: b.color === '#7f93b8' ? WHITE : b.color}}>{b.pct}%</div>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
+
+    {/* 左下：ナギ */}
+    <Img src={staticFile('kyu/nagi_smug.png')} style={{position: 'absolute', left: 262, bottom: -12, height: 300, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
 
     {/* 右下：バク */}
     <Img src={staticFile('kyu/baku_excited.png')} style={{position: 'absolute', right: -24, bottom: -14, height: 330, filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.6))'}} />
