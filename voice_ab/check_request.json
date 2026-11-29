@@ -1,6 +1,6 @@
 {
- "episode": "episodes/nagi45_003",
+ "episode": "episodes/_probe_n453",
  "model": "large-v3-turbo",
- "trim": true,
- "_run": "n45-003-1"
+ "trim": false,
+ "_run": "probe-013"
 }

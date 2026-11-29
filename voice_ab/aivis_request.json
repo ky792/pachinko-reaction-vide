@@ -10,5 +10,8 @@
  "speed": 0.95,
  "intonation": 0.65,
  "kana_only": false,
- "_run": "n45-003-1"
+ "_run": "n45-003-014",
+ "only": [
+  "n03-014"
+ ]
 }
