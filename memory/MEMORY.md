@@ -3,7 +3,7 @@
 ナギバク制作に関わるAI（Claude・Claude Code・Codex・ChatGPT）はこの内容に従う。
 ここにない設定は推測で決めず、ここと矛盾する指示が来たら確認する。追加・変更の手順は memory/README.md。
 
-最終更新：2026-11-22T03:50:43+09:00　件数：33　未解決の矛盾：0
+最終更新：2026-11-29T11:17:51+09:00　件数：36　未解決の矛盾：0
 
 ## キャラ設定
 
@@ -39,6 +39,7 @@
 
 ## 修正指示（過去の指摘）
 
+- 台本の「正義」はTTSに「せいぎ」と読ませる（ナギが「まさよし」と読んだことがある）（2026-11-29・claude・`correction.0d479afd`）
 - お金・決済・換金の言葉は正確に。章をキャラの教訓で締めない（2026-11-05・docs/NAGIBAKU_LESSONS.md（feat/kyu001-voice）・`script.money_words`）
 - 「負けた」場面でバクを笑っているように見せない（号泣・笑いすぎの絵は使わず、あたふた・涙目）（2026-11-22・claude-chat・`kyu.ochi_face`）
 - ホールの設備と打ち手の動きは、今のホールで実際にどうなっているかから書く。もっともらしい便利さ・不便さを想像で作らない（2026-11-05・docs/NAGIBAKU_LESSONS.md（feat/kyu001-voice）・`script.hall_reality`）
@@ -49,6 +50,8 @@
 
 - ニュース回は普通のニュース番組風（冒頭は寸劇なし、専用OPアニメとBGM、約10分、立ち絵で報道台の手前に立ち指し棒を使う）（2026-10-29・claude-chat・`series.news.look`）
 - 「ナギバクの休憩室」は研究所の休憩中に2人がパチンコ・パチスロの疑問や不満を自由に語る会話中心のシリーズ（ニュース読み上げや授業形式にしない）（2026-11-17・claude-chat・`series.kyukeishitsu`）
+- ナギバクの共有記憶の正本は ky792/pachinko-reaction-vide の main ブランチの memory/MEMORY.md。各AIは作業開始時にこれを読み、会話から今後も使う情報を main から切った memory-inbox/<AI名>-<年月日時分> ブランチに memory/inbox/<AI名>-<年月日時分>.md（JSON Lines）として保存する。main には直接書かない（2026-11-29・claude・`decision.6a883e48`）
 - 新台解説シリーズは歴史回と一目で違う見た目にする（号外風：紙地×黄×太い墨線）（2026-10-25・claude-chat・`series.shinsai.look`）
 - ナギバクの動画はRemotionで作る（2026-11-05・claude-chat・`render.engine`）
 - YouTubeの概要欄はナギバクとチャンネルの紹介だけ（スペック・目次は不要）。サムネ案も不要（2026-10-25・claude-chat・`description`）
+- 今後も使う設定・好み・修正指示・決定は、ユーザーが「覚えて」と言わなくてもAIが自動で抜き出して保存する。保存のために会話を不必要に中断しない（2026-11-29・claude・`decision.9c1b8dd4`）
