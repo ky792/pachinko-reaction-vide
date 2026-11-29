@@ -1,6 +1,6 @@
 {
  "_note": "QUAD（クアッド）キャラボイス候補。ナギバクとは別管理。参照音声なし（キャプションのみ）で声を作る。run2はレンだけ6パターン",
- "_run": 5,
+ "_run": 6,
  "characters": {
   "rei": {
    "name": "九条レイ",
@@ -13,8 +13,9 @@
    ],
    "variants": [
     {
-     "name": "r2_1_凛・王道",
+     "name": "r3_1参照_s301",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+     "ref": "quad/voice/cast/rei/ref_draft.m4a",
      "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
      "extra": [
       "--seed",
@@ -22,48 +23,23 @@
      ]
     },
     {
-     "name": "r2_2_低めクール",
+     "name": "r3_1参照_s7",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "落ち着いた低めの声の若い女性。淡々と冷静に話し、言葉を選んで短く言い切る。大人びた雰囲気。",
+     "ref": "quad/voice/cast/rei/ref_draft.m4a",
+     "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
      "extra": [
       "--seed",
-      "313"
+      "7"
      ]
     },
     {
-     "name": "r2_3_キリッと強気",
+     "name": "r3_1参照_s19",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "若い女性。中音で張りのある、キリッとした声。テンポよくはっきり話し、負けず嫌いな強さがにじむ。",
+     "ref": "quad/voice/cast/rei/ref_draft.m4a",
+     "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
      "extra": [
       "--seed",
-      "327"
-     ]
-    },
-    {
-     "name": "r2_4_知的・柔らかめ",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "知的で上品な若い女性。やや低めの柔らかい声で、丁寧に落ち着いて話す。感情は控えめだが温かさもある。",
-     "extra": [
-      "--seed",
-      "339"
-     ]
-    },
-    {
-     "name": "r2_5_優等生",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "真面目な優等生の女子高校生。透明感のある澄んだ声で、明瞭にきびきびと話す。少しプライドが高い。",
-     "extra": [
-      "--seed",
-      "351"
-     ]
-    },
-    {
-     "name": "r2_6_ハスキー大人",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "少しハスキーで低めの若い女性の声。冷静で余裕があり、相手を試すような落ち着いた話し方。",
-     "extra": [
-      "--seed",
-      "363"
+      "19"
      ]
     }
    ]
