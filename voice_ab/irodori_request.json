@@ -1,11 +1,18 @@
 {
- "action": "lines",
- "episode": "episodes/shanfro2",
- "who": "baku",
  "checkpoint": "Aratako/Irodori-TTS-v4.1-Small-MF",
+ "lines": [
+  "なあナギ、シャンフロ結構えぐない？",
+  "ウチはこういう尖ったスペック好きやけどな。",
+  "しんだい解説する前から負けさすなや。",
+  "あれ弱かったらウチおこるで。",
+  "甘い。",
+  "ナンデヤ？",
+  "引けって言われると、ちょっと期待するよな。",
+  "よっしゃ、打ちに行って、よんせんごひゃくぶち抜いたる。"
+ ],
  "variants": [
   {
-   "name": "garo2_fix_s53",
+   "name": "A_今の声_MF_s53",
    "ref": "voice_ab/vc_out/ref__からかい.m4a",
    "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
    "extra": [
@@ -16,8 +23,31 @@
    ]
   },
   {
-   "name": "shanfro2_s71",
+   "name": "B_Anime_見本あり_s53",
+   "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
    "ref": "voice_ab/vc_out/ref__からかい.m4a",
+   "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
+   "extra": [
+    "--duration-scale",
+    "0.88",
+    "--seed",
+    "53"
+   ]
+  },
+  {
+   "name": "C_Anime_見本なし_s53",
+   "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
+   "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
+   "extra": [
+    "--duration-scale",
+    "0.88",
+    "--seed",
+    "53"
+   ]
+  },
+  {
+   "name": "D_Anime_見本なし_s71",
+   "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
    "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
    "extra": [
     "--duration-scale",
@@ -27,9 +57,5 @@
    ]
   }
  ],
- "_run": 7,
- "only": [
-  "02_kihon-006",
-  "06_waku-008"
- ]
+ "_run": "anime-1"
 }
