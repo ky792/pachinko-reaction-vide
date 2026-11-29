@@ -312,6 +312,69 @@
  ],
  "rules": [
   {
+   "re": "研究所",
+   "to": "ケンキュウジョ",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "機材",
+   "to": "キザイ",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "3万",
+   "to": "サンマン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "1000円",
+   "to": "センエン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "3000円",
+   "to": "サンゼンエン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "1990年",
+   "to": "センキュウヒャクキュウジュウネン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "貸玉",
+   "to": "カシダマ",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "景品",
+   "to": "ケイヒン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "射幸心",
+   "to": "シャコウシン",
+   "why": "ニュース第7回",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
    "re": "10分",
    "to": "ジュップン",
    "why": "ニュース第6回",
@@ -2499,6 +2562,96 @@
    "yomi": "ジュップン",
    "cat": "用語",
    "status": "ok"
+  },
+  {
+   "surface": "射幸心",
+   "yomi": "シャコウシン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "景品",
+   "yomi": "ケイヒン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "1990年",
+   "yomi": "センキュウヒャクキュウジュウネン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "3000円",
+   "yomi": "サンゼンエン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "1000円",
+   "yomi": "センエン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "3万",
+   "yomi": "サンマン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "機材",
+   "yomi": "キザイ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "研究所",
+   "yomi": "ケンキュウジョ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "賭博罪",
+   "yomi": "トバクザイ",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
+  },
+  {
+   "surface": "構造改革特区",
+   "yomi": "コウゾウカイカクトック",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
+  },
+  {
+   "surface": "全日遊連",
+   "yomi": "ゼンニチユウレン",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
+  },
+  {
+   "surface": "賞品",
+   "yomi": "ショウヒン",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
+  },
+  {
+   "surface": "据え置き",
+   "yomi": "スエオキ",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
+  },
+  {
+   "surface": "遊技",
+   "yomi": "ユウギ",
+   "cat": "用語",
+   "status": "ok",
+   "note": "ニュース第7回"
   }
  ],
  "history": [
@@ -3098,6 +3251,96 @@
    "for": "baku",
    "action": "バク：送る前に 10分 → ジュップン",
    "note": "ニュース第6回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "射幸心",
+   "yomi": "シャコウシン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 射幸心 → シャコウシン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "景品",
+   "yomi": "ケイヒン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 景品 → ケイヒン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "貸玉",
+   "yomi": "カシダマ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 貸玉 → カシダマ",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "1990年",
+   "yomi": "センキュウヒャクキュウジュウネン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 1990年 → センキュウヒャクキュウジュウネン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "3000円",
+   "yomi": "サンゼンエン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 3000円 → サンゼンエン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "1000円",
+   "yomi": "センエン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 1000円 → センエン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "3万",
+   "yomi": "サンマン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 3万 → サンマン",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "機材",
+   "yomi": "キザイ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 機材 → キザイ",
+   "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "研究所",
+   "yomi": "ケンキュウジョ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 研究所 → ケンキュウジョ",
+   "note": "ニュース第7回"
   }
  ],
  "aivis_words": [

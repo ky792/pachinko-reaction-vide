@@ -22,6 +22,7 @@
            byousoku 秒速／kasane 初代と重なる／vlight 光の枠／count3000 カウントアップ／kyokugen 1500vs7500／burst
   （ニュース第2回・図解のアニメ）lvmeter Lv.1〜Lv.4の札とメーター／flag 通常時が3つの部屋に分かれて玉が移る／hold4 保留4つ→やめどき→？
   （ニュース第6回・図解のアニメ）tesuryo 手数料の札2枚／kentei 検定3年→認定／nyukae 入替の流れ（承認のときの実地調査を一部省略）／keisan 20台で−1,500円
+  （ニュース第7回・図解のアニメ）youbou3 要望3つの札と「貸玉の料金」は入っていない／kotowari 上限3万円の提案→「認められない」と理由2つ→遊技と賭博の線／haba 賞品の値段の目盛りと上限の線（10,560円）→上限が上がる（？）
   （ニュース第3回・図解のアニメ）santen 三店方式で景品が一周する／jikagai 別会社の看板がはがれて中身が店とつながる／count19 2007→2026のカウントと「19年ぶり」
 """
 import colorsys
@@ -98,8 +99,12 @@ FX = {
     "nyukae": {"span": 9, "marks": {"shorui": ["証明の写し"], "hosho": ["保証書"], "onaji": ["同じだって"], "kuru": ["店に来て"], "jicchi": ["実地調査っていう"],
                                     "fusei": ["不正改造"], "habuku": ["一部省く"], "tameshi": ["試したら"], "heru": ["回数が減ったら"]}},
     "keisan": {"span": 3, "marks": {"dai20": ["20台"], "o6000": ["6000円"], "n4500": ["4500円"], "s1500": ["1500円安く"], "toke": ["溶ける"], "keiei": ["経営"]}},
+    # ニュース第7回（賞品の上限の引き上げの要望）
+    "youbou3": {"span": 4, "marks": {"c1": ["上限の引き上げ"], "c2": ["オンライン化"], "c3": ["デジタルの賞品"], "kashi": ["貸玉の話"], "shohin": ["出す賞品"]}},
+    "kotowari": {"span": 7, "marks": {"ans": ["認められない"], "r1": ["射幸心を"], "kimochi": ["一発当てたろ"], "r2": ["賭博罪"], "yugi": ["あくまで遊技"], "sen": ["線なんや"]}},
+    "haba": {"span": 4, "marks": {"now": ["1万560円"], "up": ["上限が上がれば"], "game": ["ゲーム機みたいな"], "kaeru": ["抱えて"], "iiwake": ["言い訳に使う"]}},
 }
-NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan"}
+NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba"}
 
 
 # ---------------------------------------------------------------- 台本 → 時刻
@@ -329,6 +334,20 @@ def finish(fx, end, scene):
             add(_m(fx, nm), "pon", 0.14)
         add(_m(fx, "jicchi"), "shu", 0.15); add(_m(fx, "fusei"), "impact", 0.2)
         add(_m(fx, "habuku"), "don", 0.26); add(_m(fx, "tameshi"), "piko", 0.13); add(_m(fx, "heru"), "pon", 0.15)
+    elif k == "youbou3":
+        for nm in ("c1", "c2", "c3"):
+            add(_m(fx, nm), "pon", 0.16)
+        add(_m(fx, "kashi"), "impact", 0.18); add(_m(fx, "shohin"), "piko", 0.15)
+    elif k == "kotowari":
+        add(_m(fx, "ans"), "don", 0.27)
+        add(_m(fx, "r1"), "shu", 0.15); add(_m(fx, "r2"), "shu", 0.15)
+        add(_m(fx, "yugi"), "pon", 0.15); add(_m(fx, "sen"), "impact", 0.24)
+    elif k == "haba":
+        g = _m(fx, "now", default=s0 + 0.4)
+        for i in range(5):
+            add(g - 0.6 + 0.1 * i, "tick", 0.11)
+        add(g, "impact", 0.2); add(_m(fx, "up"), "shu", 0.17); add(_m(fx, "game"), "piko", 0.16)
+        add(_m(fx, "kaeru"), "pon", 0.14)
     elif k == "keisan":
         g = _m(fx, "dai20", default=s0 + 0.2)
         for i in range(10):
@@ -4057,6 +4076,288 @@ def _keisan(cv, t, fx):
         _put(cv, "店の経営が楽になる額ではない", 36, W / 2, 805, a * k, color=(225, 230, 240), glow=GOLDC, glow_a=0.1, weight="bold")
 
 
+# ---------------------------------------------------------------- ニュース第7回：賞品の上限（図解のアニメ）
+PRIZE_C = (255, 196, 90)     # 賞品
+LINE_C = (240, 80, 70)       # 上限の線
+OKC = (110, 220, 160)
+
+
+def _yicon(kind, size, col):
+    """要望の札のアイコン（その場で描く簡単な図形）：tag 値札＋上向き矢印／net 端末と回線／code デジタルのコード券"""
+    key = ("yicon07", kind, size, col)
+    if key not in _C:
+        s = size
+        im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        c = col + (255,)
+        if kind == "tag":
+            d.polygon([(s * 0.12, s * 0.42), (s * 0.42, s * 0.12), (s * 0.78, s * 0.12), (s * 0.78, s * 0.48), (s * 0.48, s * 0.78)], outline=c, width=max(3, s // 18))
+            d.ellipse((s * 0.6, s * 0.22, s * 0.7, s * 0.32), fill=c)
+            d.line((s * 0.86, s * 0.9, s * 0.86, s * 0.5), fill=c, width=max(4, s // 14))
+            d.polygon([(s * 0.86, s * 0.38), (s * 0.76, s * 0.54), (s * 0.96, s * 0.54)], fill=c)
+        elif kind == "net":
+            d.rounded_rectangle((s * 0.3, s * 0.1, s * 0.7, s * 0.9), s * 0.07, outline=c, width=max(3, s // 18))
+            d.line((s * 0.42, s * 0.8, s * 0.58, s * 0.8), fill=c, width=max(3, s // 20))
+            for r in (0.16, 0.26):
+                d.arc((s * (0.5 - r), s * (0.42 - r), s * (0.5 + r), s * (0.42 + r)), 220, 320, fill=c, width=max(3, s // 22))
+            d.ellipse((s * 0.47, s * 0.39, s * 0.53, s * 0.45), fill=c)
+        else:
+            d.rounded_rectangle((s * 0.08, s * 0.24, s * 0.92, s * 0.76), s * 0.08, outline=c, width=max(3, s // 18))
+            for i in range(9):
+                x = s * (0.18 + 0.075 * i); w = s * (0.02 if i % 3 else 0.035)
+                d.rectangle((x, s * 0.36, x + w, s * 0.6), fill=c)
+            d.line((s * 0.18, s * 0.67, s * 0.82, s * 0.67), fill=c, width=max(2, s // 30))
+        _C[key] = im
+    return _C[key]
+
+
+def _ycard(n, title, sub, kind, col, dim=1.0):
+    key = ("ycard07", n, title, sub, kind, col, round(dim, 2))
+    if key not in _C:
+        w, h = 470, 520
+        c = tuple(int(v * dim) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 30, fill=(16, 20, 30, 238), outline=c + (255,), width=5)
+        d.ellipse((w / 2 - 44, 26, w / 2 + 44, 114), fill=c + (255,))
+        d.text((w / 2, 71), str(n), font=ui.font("black", 60), fill=(20, 22, 30, 255), anchor="mm")
+        im.alpha_composite(_yicon(kind, 170, c), (int(w / 2 - 85), 130))
+        f = ui.font("black", 42)
+        for i, ln in enumerate(title.split("\n")):
+            d.text((w / 2, 350 + i * 54), ln, font=f, fill=(240, 242, 250, 255), anchor="mm")
+        d.text((w / 2, 470), sub, font=ui.font("bold", 26), fill=c + (230,), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _youbou3(cv, t, fx):
+    """ホール4団体の要望3つの札が順に立つ。「貸玉の話」で4枚目の灰色の札「貸玉の料金の見直し」に「入っていない」。
+    「出す賞品」で3枚をまとめる枠「どれも、出す賞品の話」"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.64 * a)
+    s0 = fx["start"]
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "ホール4団体 → 警察庁　3つの要望（2026年10月26日）", 34, W / 2, 128, a * hd, color=(225, 230, 240), glow=PRIZE_C, glow_a=0.12, weight="bold")
+    m1 = _m(fx, "c1", default=s0 + 0.8)
+    m2 = _m(fx, "c2", default=m1 + 1.5)
+    m3 = _m(fx, "c3", default=m2 + 1.2)
+    mk = _m(fx, "kashi")
+    ms = _m(fx, "shohin")
+    cards = [(1, "賞品の値段の\n上限の引き上げ", "今は 9,600円＋税", "tag", PRIZE_C, m1),
+             (2, "賞品の交換の\nオンライン化", "店のカウンターの外へ", "net", (110, 190, 255), m2),
+             (3, "デジタルの\n賞品", "形のない賞品", "code", (200, 160, 255), m3)]
+    shift, gap, base = 0.0, 520, 1.0
+    if mk is not None and t >= mk:
+        q = ease_in_out(min(1, (t - mk) / 0.5))
+        shift, gap, base = -215 * q, 520 - 90 * q, 1.0 - 0.14 * q
+    for i, (n, ti, su, kd, col, tt) in enumerate(cards):
+        if t < tt - 0.1:
+            continue
+        k = ease_out_back(min(1, max(0, (t - tt + 0.1) / 0.45)))
+        al = a * min(1, (t - tt + 0.1) / 0.25)
+        x = W / 2 + (i - 1) * gap + shift
+        _pput(cv, _ycard(n, ti, su, kd, col), x, 520 + 40 * (1 - k), al, (0.86 + 0.14 * k) * base)
+        tl = t - tt
+        if 0 < tl < 0.6:
+            _ring(cv, x, 290, 60 + 120 * ease_out(tl / 0.6), 4, col, al * (1 - tl / 0.6), 0.5)
+    if mk is not None and t >= mk:
+        tl = t - mk
+        k = ease_out_back(min(1, tl / 0.4))
+        x = 1630 + 120 * (1 - k)
+        al = a * min(1, tl / 0.25)
+        _pput(cv, _ycard(4, "貸玉の料金の\n見直し", "7月には話に出た", "tag", (150, 155, 170), 0.6), x, 520, al * 0.85, 0.74)
+        if tl > 0.45:
+            kb = ease_out_back(min(1, (tl - 0.45) / 0.3))
+            _pput(cv, _stamp("入っていない", RED_C, 52).rotate(-10, resample=Image.BICUBIC, expand=True), x, 655, al * min(1, (tl - 0.45) / 0.15), 1.5 - 0.5 * kb)
+    if ms is not None and t >= ms:
+        tl = t - ms
+        k = ease_out(min(1, tl / 0.4))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0 = W / 2 - gap - 230 * base + shift; x1 = W / 2 + gap + 230 * base + shift
+        d.rounded_rectangle((x0, 236, x1, 806), 40, outline=PRIZE_C + (int(255 * k),), width=6)
+        cv.alpha_composite(fade(lay, a))
+        _put(cv, "どれも「出す賞品」の話", 44, (x0 + x1) / 2, 860, a * k, color=PRIZE_C, glow=PRIZE_C, glow_a=0.35)
+
+
+def _kotowari(cv, t, fx):
+    """前の提案「賞品の上限を3万円に」→ 警察庁の回答「認められない」のはんこ → 理由の札2枚 → 「あくまで遊技」で上限の線が
+    遊技（上・青）と賭博（下・赤）を分ける → 「線なんや」で線が光る。回答の文面は内閣府の資料（構造改革特区）の要約"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_a = _m(fx, "ans", default=s0 + 1.0)
+    m_r1 = _m(fx, "r1")
+    m_k = _m(fx, "kimochi")
+    m_r2 = _m(fx, "r2")
+    m_y = _m(fx, "yugi")
+    m_s = _m(fx, "sen")
+    after_y = m_y is not None and t >= m_y
+    # 左：提案の紙
+    kd = ease_out(prog(t, s0, 0.45))
+    if not after_y or t < m_y + 0.6:
+        ay = a * (1 - (ease_in_out(min(1, (t - m_y) / 0.6)) if after_y else 0))
+        _pput(cv, _panel(620, 560, PRIZE_C, "前に出された提案"), W / 2 - 520, 520 + 30 * (1 - kd), ay * kd)
+        _put(cv, "賞品の上限を", 46, W / 2 - 520, 380, ay * kd, color=(235, 238, 248), glow=PRIZE_C, glow_a=0.1)
+        _yen(cv, 30000, 110, W / 2 - 520, 490, ay * kd, base=PRIZE_C)
+        _put(cv, "にしてほしい", 46, W / 2 - 520, 600, ay * kd, color=(235, 238, 248), glow=PRIZE_C, glow_a=0.1)
+        _put(cv, "国の構造改革特区の制度への提案", 28, W / 2 - 520, 668 if t < m_a else -100, ay * kd, color=(200, 205, 220), glow=PRIZE_C, glow_a=0.05, weight="bold")
+        if t >= m_a:
+            tl = t - m_a
+            kb = ease_out_back(min(1, tl / 0.3))
+            _pput(cv, _stamp("認められない", RED_C, 58).rotate(8, resample=Image.BICUBIC, expand=True), W / 2 - 520, 690, ay * min(1, tl / 0.12), 1.6 - 0.6 * kb)
+            _put(cv, "警察庁の回答", 30, W / 2 - 520, 845, ay * min(1, tl / 0.3), color=RED_C, glow=RED_C, glow_a=0.2, weight="bold")
+            if tl < 0.5:
+                cv.alpha_composite(fade(_edge(RED_C), 0.25 * a * math.exp(-tl / 0.35)))
+        # 右：理由2つ
+        for i, (mm, lab, l1, l2) in enumerate(((m_r1, "理由 1", "客の射幸心を", "著しくそそるおそれ"),
+                                                (m_r2, "理由 2", "賭博罪に当たると", "評価されるおそれ"))):
+            if mm is None or t < mm - 0.1:
+                continue
+            k = ease_out_back(min(1, max(0, (t - mm + 0.1) / 0.4)))
+            al = ay * min(1, (t - mm + 0.1) / 0.2)
+            y = 360 + i * 290
+            x = W / 2 + 400 + 60 * (1 - k)
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((x - 360, y - 115, x + 360, y + 115), 26, fill=(26, 16, 18, 238), outline=RED_C + (255,), width=5)
+            cv.alpha_composite(fade(lay, al))
+            _put(cv, lab, 30, x - 270, y - 72, al, color=RED_C, glow=RED_C, glow_a=0.2, weight="bold")
+            _put(cv, l1, 46, x, y - 10, al, color=(240, 242, 250), glow=RED_C, glow_a=0.1)
+            _put(cv, l2, 46, x, y + 54, al, color=(240, 242, 250), glow=RED_C, glow_a=0.1)
+            if i == 0 and m_k is not None and t >= m_k:
+                kk = ease_out(prog(t, m_k, 0.3))
+                _put(cv, "＝ 偶然の利益をねらう気持ち", 28, x + 90, y - 72, al * kk, color=(255, 210, 200), glow=RED_C, glow_a=0.1, weight="bold")
+    if not after_y:
+        return
+    # 上限の線：遊技と賭博を分ける
+    tl = t - m_y
+    k = ease_out(min(1, max(0, tl - 0.3) / 0.6))
+    if k <= 0:
+        return
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rectangle((160, 200, W - 160, 520), fill=(30, 70, 130, int(120 * k)))
+    d.rectangle((160, 560, W - 160, 860), fill=(120, 30, 30, int(110 * k)))
+    cv.alpha_composite(fade(lay, a))
+    _put(cv, "遊技", 120, W / 2, 360, a * k, color=(150, 200, 255), glow=(60, 150, 255), glow_a=0.4)
+    _put(cv, "賞品に上限がある遊び", 34, W / 2, 460, a * k, color=(210, 228, 255), glow=(60, 150, 255), glow_a=0.1, weight="bold")
+    _put(cv, "賭博", 120, W / 2, 710, a * k * 0.8, color=(255, 170, 160), glow=RED_C, glow_a=0.3)
+    _put(cv, "刑法の賭博罪", 34, W / 2, 810, a * k * 0.8, color=(255, 210, 200), glow=RED_C, glow_a=0.1, weight="bold")
+    glow = 0.0
+    if m_s is not None and t >= m_s:
+        glow = math.exp(-(t - m_s) / 0.6)
+    lw = int(12 + 14 * glow)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    x1 = 160 + (W - 320) * k
+    d.line((160, 540, x1, 540), fill=PRIZE_C + (255,), width=lw)
+    cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(2 + 6 * glow)), a))
+    cv.alpha_composite(fade(lay, a))
+    _put(cv, "賞品の上限", 36, 330, 500, a * k, color=PRIZE_C, glow=PRIZE_C, glow_a=0.3)
+    if m_s is not None and t >= m_s:
+        _sparks(cv, W / 2, 540, t - m_s, a, n=60, seed=7, color=(255, 225, 150), grav=300)
+        if t - m_s < 0.5:
+            cv.alpha_composite(fade(_edge(PRIZE_C), 0.3 * a * math.exp(-(t - m_s) / 0.35)))
+
+
+def _gicon(kind, size, col, lit=1.0):
+    """賞品のアイコン：snack お菓子の箱／soap 洗剤のボトル／game 携帯ゲーム機の形（実在の製品の形・ロゴは描かない）"""
+    key = ("gicon07", kind, size, col, round(lit, 2))
+    if key not in _C:
+        s = size
+        c = tuple(int(v * lit) for v in col) + (255,)
+        im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        wd = max(3, s // 20)
+        if kind == "snack":
+            d.rounded_rectangle((s * 0.18, s * 0.3, s * 0.82, s * 0.86), s * 0.06, fill=(40, 30, 20, 230), outline=c, width=wd)
+            d.polygon([(s * 0.18, s * 0.3), (s * 0.3, s * 0.16), (s * 0.7, s * 0.16), (s * 0.82, s * 0.3)], outline=c, width=wd)
+            d.ellipse((s * 0.38, s * 0.46, s * 0.62, s * 0.7), outline=c, width=wd)
+        elif kind == "soap":
+            d.rounded_rectangle((s * 0.26, s * 0.3, s * 0.74, s * 0.9), s * 0.12, fill=(20, 34, 48, 230), outline=c, width=wd)
+            d.rectangle((s * 0.4, s * 0.14, s * 0.6, s * 0.3), outline=c, width=wd)
+            d.line((s * 0.6, s * 0.18, s * 0.74, s * 0.18), fill=c, width=wd)
+            d.ellipse((s * 0.4, s * 0.52, s * 0.6, s * 0.72), outline=c, width=wd)
+        else:
+            d.rounded_rectangle((s * 0.06, s * 0.28, s * 0.94, s * 0.74), s * 0.14, fill=(24, 24, 36, 235), outline=c, width=wd)
+            d.rounded_rectangle((s * 0.3, s * 0.34, s * 0.7, s * 0.68), s * 0.03, outline=c, width=max(2, wd - 1))
+            d.line((s * 0.14, s * 0.51, s * 0.24, s * 0.51), fill=c, width=wd); d.line((s * 0.19, s * 0.45, s * 0.19, s * 0.57), fill=c, width=wd)
+            d.ellipse((s * 0.78, s * 0.42, s * 0.86, s * 0.5), fill=c); d.ellipse((s * 0.74, s * 0.53, s * 0.82, s * 0.61), fill=c)
+        _C[key] = im
+    return _C[key]
+
+
+def _haba(cv, t, fx):
+    """賞品の値段の目盛り（左が安い→右が高い）。お菓子・洗剤は上限の線より下で並べられる。
+    「1万560円」で赤い上限の線（9,600円＋税）が立ち、線の向こうのゲーム機は灰色＋「1個では出せない」。
+    「上限が上がれば」で線が右へ動いて「？」（金額は示していない）、ゲーム機が明るく並ぶ側に入る。ゲーム機の値段の数字は出さない"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.64 * a)
+    s0 = fx["start"]
+    m_n = _m(fx, "now", default=s0 + 0.8)
+    m_u = _m(fx, "up")
+    m_g = _m(fx, "game")
+    m_k = _m(fx, "kaeru")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "賞品1個の値段", 34, W / 2, 128, a * hd, color=(225, 230, 240), glow=PRIZE_C, glow_a=0.1, weight="bold")
+    # 目盛りの矢印
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    xa, xb, yb = 180, W - 180, 760
+    d.line((xa, yb, xa + (xb - xa) * hd, yb), fill=(200, 205, 220, 230), width=6)
+    if hd > 0.95:
+        d.polygon([(xb + 10, yb), (xb - 26, yb - 18), (xb - 26, yb + 18)], fill=(200, 205, 220, 230))
+    cv.alpha_composite(fade(lay, a))
+    _put(cv, "安い", 30, xa + 40, yb + 46, a * hd, color=(190, 195, 210), glow=GOLDC, glow_a=0.05, weight="bold")
+    _put(cv, "高い", 30, xb - 40, yb + 46, a * hd, color=(190, 195, 210), glow=GOLDC, glow_a=0.05, weight="bold")
+    # 上限の線（位置）
+    x_now = 900
+    x_new = 1560
+    ku = 0.0
+    if m_u is not None and t >= m_u:
+        ku = ease_in_out(min(1, (t - m_u) / 0.9))
+    xl = x_now + (x_new - x_now) * ku
+    # 賞品（下に並ぶ）
+    items = [("snack", 330, s0 + 0.3), ("soap", 560, s0 + 0.5)]
+    for kd, x, tt in items:
+        if t >= tt:
+            k = ease_out_back(min(1, (t - tt) / 0.35))
+            _pput(cv, _gicon(kd, 170, OKC), x, 600, a * min(1, (t - tt) / 0.2), 0.7 + 0.3 * k)
+    gx = 1240
+    game_ok = ku > 0.75
+    tg = s0 + 0.7
+    if t >= tg:
+        k = ease_out_back(min(1, (t - tg) / 0.35))
+        lit = 1.0 if game_ok else 0.45
+        bounce = 0.0
+        if m_k is not None and t >= m_k:
+            bounce = -40 * abs(math.sin((t - m_k) * 7)) * math.exp(-(t - m_k) / 0.6)
+        sc = (0.7 + 0.3 * k) * (1.0 + 0.12 * ease_out(min(1, max(0, (t - m_g) / 0.3))) if m_g is not None and t >= m_g else 0.7 + 0.3 * k)
+        _pput(cv, _gicon("game", 220, OKC if game_ok else (170, 175, 190), lit), gx, 590 + bounce, a * min(1, (t - tg) / 0.2), sc)
+        _put(cv, "ゲーム機", 32, gx, 730, a * min(1, (t - tg) / 0.3), color=(225, 230, 240), glow=GOLDC, glow_a=0.05, weight="bold")
+    if t >= m_n - 0.2:
+        kl = ease_out(min(1, max(0, (t - m_n + 0.2) / 0.4)))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rectangle((xl - 7, 760 - 560 * kl, xl + 7, 790), fill=LINE_C + (240,))
+        if ku <= 0:
+            d.rectangle((xl + 7, 220, xb, 750), fill=(120, 30, 30, int(55 * kl)))
+        cv.alpha_composite(fade(lay, a))
+        if ku < 0.5:
+            al = a * kl * (1 - ku * 2)
+            _put(cv, "上限 10,560円", 44, x_now, 240, al, color=LINE_C, glow=LINE_C, glow_a=0.3)
+            _put(cv, "（9,600円＋消費税10%）", 28, x_now, 292, al, color=(255, 200, 195), glow=LINE_C, glow_a=0.1, weight="bold")
+            if not game_ok and t >= m_n + 0.4:
+                kb = ease_out_back(min(1, (t - m_n - 0.4) / 0.3))
+                _pput(cv, _stamp("1個では出せない", RED_C, 40).rotate(-8, resample=Image.BICUBIC, expand=True), gx, 440, al * min(1, (t - m_n - 0.4) / 0.15), 1.4 - 0.4 * kb)
+        if ku > 0:
+            _put(cv, "上限 ？", 52, xl, 240, a * ku, color=LINE_C, glow=LINE_C, glow_a=0.35)
+            _put(cv, "金額は示していない", 28, xl, 292, a * ku, color=(255, 200, 195), glow=LINE_C, glow_a=0.1, weight="bold")
+        if game_ok:
+            kk = ease_out(min(1, (ku - 0.75) / 0.25))
+            _put(cv, "1個の賞品として出せる", 36, gx, 440, a * kk, color=OKC, glow=OKC, glow_a=0.3)
+            if m_g is not None and 0 < t - m_g < 1.1:
+                _sparks(cv, gx, 590, t - m_g, a, n=40, seed=11, color=(190, 255, 220), grav=200, dur=1.1)
+
+
 DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _inazuma3, "door": _door3,
         "bousou": _bousou, "flame": _flame, "knife": _knife, "yari": _yari, "kourin": _kourin, "omedetou": _omedetou,
         "lever": _lever, "rebabu": _rebabu, "honeycomb": _honeycomb, "emergency": _emergency, "spiral": _spiral,
@@ -4067,7 +4368,8 @@ DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _
         "santen": _santen, "jikagai": _jikagai, "count19": _count19,
         "okane": _okane, "wari": _wari, "busoku": _busoku,
         "nana": _nana, "wakaru": _wakaru, "youbou": _youbou,
-        "tesuryo": _tesuryo, "kentei": _kentei, "nyukae": _nyukae, "keisan": _keisan}
+        "tesuryo": _tesuryo, "kentei": _kentei, "nyukae": _nyukae, "keisan": _keisan,
+        "youbou3": _youbou3, "kotowari": _kotowari, "haba": _haba}
 
 
 NOTE = "※演出はイメージです。実機の演出ではありません"

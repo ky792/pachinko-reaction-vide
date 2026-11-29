@@ -1,0 +1,8 @@
+{
+ "data": "../ken_full/data.json",
+ "data_patch": "data_patch.json",
+ "bgm": "bright_pop.wav",
+ "bgm_gain": 0.14,
+ "gap": 0.22,
+ "_note": "ニュース解説 第7回：ホール4団体が警察庁に賞品の価格の上限（9,600円＋税）の引き上げなど3項目を要望（2026年10月26日提出、11月24日報道）。前に同じ提案（上限3万円）を警察庁が断った理由で「なぜ上限があるか」を解く。ネタ帳 docs/research/weekly/2026-11-30.md、提案 docs/proposals/news07_script.md。声は garo_history と同じ設定。画像は使わない（図解カードと演出のみ）"
+}
