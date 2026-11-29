@@ -1,36 +1,55 @@
 [
  {
-  "file": "mao_karakai_cap.m4a",
-  "name": "mao_karakai_cap",
+  "file": "A_今の声_MF_s53.m4a",
+  "name": "A_今の声_MF_s53",
   "ref": "voice_ab/vc_out/ref__からかい.m4a",
   "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
-  "sec": 216
+  "extra": [
+   "--duration-scale",
+   "0.88",
+   "--seed",
+   "53"
+  ],
+  "sec": 241
  },
  {
-  "file": "mao_normal_cap.m4a",
-  "name": "mao_normal_cap",
-  "ref": "voice_ab/vc_out/ref__ノーマル.m4a",
-  "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
-  "sec": 190
- },
- {
-  "file": "mao_karakai_only.m4a",
-  "name": "mao_karakai_only",
-  "ref": "voice_ab/vc_out/ref__からかい.m4a",
-  "sec": 162
- },
- {
-  "file": "mao_karakai_mf.m4a",
-  "name": "mao_karakai_mf",
+  "file": "B_Anime_見本あり_s53.m4a",
+  "name": "B_Anime_見本あり_s53",
+  "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
   "ref": "voice_ab/vc_out/ref__からかい.m4a",
   "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
-  "checkpoint": "Aratako/Irodori-TTS-v4.1-Small-MF",
-  "sec": 93
+  "extra": [
+   "--duration-scale",
+   "0.88",
+   "--seed",
+   "53"
+  ],
+  "sec": 366
  },
  {
-  "file": "design_genki.m4a",
-  "name": "design_genki",
-  "caption": "元気でボーイッシュな、関西弁の猫のマスコットの女の子。アニメっぽいかわいい声で、ツッコミは勢いよく大げさ。",
-  "sec": 132
+  "file": "C_Anime_見本なし_s53.m4a",
+  "name": "C_Anime_見本なし_s53",
+  "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
+  "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
+  "extra": [
+   "--duration-scale",
+   "0.88",
+   "--seed",
+   "53"
+  ],
+  "sec": 244
+ },
+ {
+  "file": "D_Anime_見本なし_s71.m4a",
+  "name": "D_Anime_見本なし_s71",
+  "checkpoint": "phasefield-audio/Irodori-TTS-v4.1-Anime",
+  "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
+  "extra": [
+   "--duration-scale",
+   "0.88",
+   "--seed",
+   "71"
+  ],
+  "sec": 243
  }
 ]
