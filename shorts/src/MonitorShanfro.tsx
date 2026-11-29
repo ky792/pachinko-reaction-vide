@@ -257,8 +257,8 @@ const BoostStack: React.FC<P> = ({m, f, fps}) => {
         {shown >= 0 && (
           <div key={shown} style={{position: 'absolute', top: 92, left: 0, right: 0, textAlign: 'center',
             translate: `0 ${cycling ? interpolate((f - tLoop) % 14, [0, 5], [-40, 0], clamp) : interpolate(flashA, [0, 6], [-60, 0], {...clamp, easing: OUT})}px`}}>
-            <span style={{fontFamily: EN, fontWeight: 900, fontSize: 132, color: '#fff', letterSpacing: -3}}>+{vals[shown]}</span>
-            <span style={{fontFamily: JP, fontWeight: 900, fontSize: 44, color: '#fff'}}>発</span>
+            <span style={{fontFamily: EN, fontWeight: 900, fontSize: 116, color: '#fff', letterSpacing: -4, whiteSpace: 'nowrap'}}>+{vals[shown]}</span>
+            <span style={{fontFamily: JP, fontWeight: 900, fontSize: 40, color: '#fff'}}>発</span>
           </div>
         )}
         {cur < 0 && (
@@ -275,12 +275,12 @@ const BoostStack: React.FC<P> = ({m, f, fps}) => {
       </div>
       {/* さらに続くことも */}
       {f >= tLoop && (
-        <div style={{position: 'absolute', left: 60, width: 420, top: 462, display: 'flex', alignItems: 'center', gap: 14, ...pop(f - tLoop, fps)}}>
+        <div style={{position: 'absolute', left: 50, width: 440, top: 462, display: 'flex', alignItems: 'center', gap: 10, whiteSpace: 'nowrap', ...pop(f - tLoop, fps)}}>
           <svg width={64} height={64} viewBox="0 0 64 64" style={{rotate: `${(f - tLoop) * 6}deg`}}>
             <path d="M 52 32 A 20 20 0 1 1 40 13" stroke={GOLD} strokeWidth={8} fill="none" strokeLinecap="round" />
             <path d="M 34 4 L 46 13 L 34 22 Z" fill={GOLD} />
           </svg>
-          <div style={{fontFamily: JP, fontWeight: 900, fontSize: 42, color: GOLD}}>上乗せが続くことも</div>
+          <div style={{fontFamily: JP, fontWeight: 900, fontSize: 36, color: GOLD}}>上乗せが続くことも</div>
         </div>
       )}
     </>
@@ -337,10 +337,10 @@ const Recap: React.FC<P> = ({m, f, fps}) => {
 const Judge: React.FC<P> = ({m, f, fps}) => (
   <>
     <Head f={f}>判定</Head>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 110, display: 'flex', justifyContent: 'center'}}>
-      <Meter f={f} w={620} mode="unsure" />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 120, display: 'flex', justifyContent: 'center'}}>
+      <Meter f={f} w={560} mode="unsure" />
     </div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center', fontFamily: EN, fontWeight: 900, fontSize: 150, color: '#fff',
+    <div style={{position: 'absolute', left: 0, right: 0, top: 400, textAlign: 'center', fontFamily: EN, fontWeight: 900, fontSize: 120, lineHeight: 1, color: '#fff',
       ...pop(f - 10, fps)}}>?</div>
   </>
 );

@@ -1,5 +1,6 @@
 {
- "episode": "episodes/nagi45_002",
+ "episode": "episodes/nagi45_003",
  "model": "large-v3-turbo",
- "_run": "n45-002-renumber"
+ "trim": true,
+ "_run": "n45-003-1"
 }
