@@ -19,6 +19,9 @@ const Head: React.FC<{f: number; children: React.ReactNode; top?: number}> = ({f
   <div style={{position: 'absolute', top, left: 0, right: 0, textAlign: 'center', fontFamily: JP, fontWeight: 800, fontSize: 40, color: C.paper,
     opacity: interpolate(f, [0, 6], [0, 1], clamp)}}>{children}</div>
 );
+const PicCredit: React.FC = () => (
+  <div style={{position: 'absolute', left: 0, right: 0, top: 530, textAlign: 'center', fontFamily: JP, fontWeight: 500, fontSize: 13, color: 'rgba(230,245,255,0.7)'}}>{CREDIT}</div>
+);
 const Credit: React.FC = () => (
   <div style={{position: 'absolute', left: 0, right: 0, bottom: 10, textAlign: 'center', fontFamily: JP, fontWeight: 500, fontSize: 15,
     color: 'rgba(230,245,255,0.75)'}}>{CREDIT}</div>
@@ -201,21 +204,20 @@ const BoostIn: React.FC<P> = ({m, f, fps}) => {
         opacity: a2 >= 0 && aB < 0 ? 1 : 0}}>約2％</div>
       {aB >= 0 && (() => {
         const s = spring({frame: aB, fps, config: {damping: 10, stiffness: 260}});
-        const shine = ((m.cont ? f * 6 : aB * 6) % 900) - 200;
         return (
-          <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center'}}>
+          <div style={{position: 'absolute', inset: 0}}>
             <div style={{position: 'absolute', inset: 0, background: '#fff', opacity: m.cont ? 0 : interpolate(aB, [0, 1, 6], [0, 0.6, 0], clamp)}} />
-            <div style={{position: 'relative', scale: `${interpolate(s, [0, 1], [2.2, 1]) * (1 + Math.sin(f / 6) * 0.015)}`, textAlign: 'center', overflow: 'hidden',
-              padding: '10px 30px'}}>
-              <div style={{fontFamily: JP, fontWeight: 900, fontSize: 132, lineHeight: 1.0, color: GOLD, WebkitTextStroke: '10px #5a2a00', paintOrder: 'stroke fill',
-                letterSpacing: -4, filter: 'drop-shadow(0 8px 0 rgba(0,0,0,0.35))'}}>超神ゲー</div>
-              <div style={{fontFamily: EN, fontWeight: 900, fontStyle: 'italic', fontSize: 120, lineHeight: 1.0, color: '#fff', WebkitTextStroke: '10px #b8410a',
-                paintOrder: 'stroke fill', letterSpacing: 6}}>BOOST</div>
-              <div style={{position: 'absolute', top: 0, bottom: 0, left: shine, width: 80, rotate: '20deg',
-                background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent)', mixBlendMode: 'screen'}} />
+            {/* 実機の画面（超神ゲーBOOST突入） */}
+            <div style={{position: 'absolute', left: 256, top: 76, width: 460, height: 376, borderRadius: 14, overflow: 'hidden',
+              boxShadow: `0 0 0 5px ${GOLD}, 0 0 ${18 + 8 * Math.sin(f / 6)}px rgba(255,210,90,0.8)`,
+              scale: `${interpolate(s, [0, 1], [1.6, 1]) * (1 + Math.sin(f / 9) * 0.01)}`, opacity: interpolate(aB, [0, 2], [0, 1], clamp)}}>
+              <Img src={staticFile(`${IMG}/boost_01.png`)} style={{width: 460, height: 376, objectFit: 'cover'}} />
             </div>
-            <div style={{marginTop: 18, padding: '6px 26px', borderRadius: 999, background: 'rgba(255,210,90,0.18)', border: `3px solid ${GOLD}`,
-              fontFamily: JP, fontWeight: 900, fontSize: 40, color: GOLD}}>RUSH中の当たりの約2％</div>
+            <div style={{position: 'absolute', left: 0, right: 0, top: 476, display: 'flex', justifyContent: 'center', ...pop(aB - 4, fps)}}>
+              <div style={{padding: '4px 26px', borderRadius: 999, background: 'rgba(40,20,0,0.75)', border: `3px solid ${GOLD}`,
+                fontFamily: JP, fontWeight: 900, fontSize: 34, color: GOLD}}>超神ゲーBOOST　RUSH中の当たりの約2％</div>
+            </div>
+            <PicCredit />
           </div>
         );
       })()}
@@ -254,17 +256,15 @@ const BoostStack: React.FC<P> = ({m, f, fps}) => {
         background: 'rgba(40,20,0,0.35)', overflow: 'hidden', opacity: cur >= 0 ? 1 : 0.35,
         boxShadow: flashA >= 0 && flashA < 10 ? `0 0 40px ${GOLD}` : `0 0 14px rgba(255,210,90,0.45)`}}>
         <div style={{position: 'absolute', top: 18, left: 0, right: 0, textAlign: 'center', fontFamily: JP, fontWeight: 900, fontSize: 38, color: GOLD}}>上乗せ</div>
-        {shown >= 0 && (
-          <div key={shown} style={{position: 'absolute', top: 92, left: 0, right: 0, textAlign: 'center',
-            translate: `0 ${cycling ? interpolate((f - tLoop) % 14, [0, 5], [-40, 0], clamp) : interpolate(flashA, [0, 6], [-60, 0], {...clamp, easing: OUT})}px`}}>
-            <span style={{fontFamily: EN, fontWeight: 900, fontSize: 116, color: '#fff', letterSpacing: -4, whiteSpace: 'nowrap'}}>+{vals[shown]}</span>
-            <span style={{fontFamily: JP, fontWeight: 900, fontSize: 40, color: '#fff'}}>発</span>
-          </div>
+        {cur >= 0 && (
+          <Img src={staticFile(`${IMG}/boost_uwanose_01.png`)} style={{position: 'absolute', left: 0, top: 70, width: 402, height: 250, objectFit: 'cover',
+            opacity: interpolate(f - t[0], [0, 4], [0, 1], clamp), scale: `${1 + (flashA >= 0 ? interpolate(flashA, [0, 6], [0.04, 0], clamp) : 0)}`}} />
         )}
         {cur < 0 && (
           <div style={{position: 'absolute', top: 110, left: 0, right: 0, textAlign: 'center', fontFamily: EN, fontWeight: 900, fontSize: 120, color: GOLD}}>?</div>
         )}
       </div>
+      <PicCredit />
       {/* 上乗せの候補（言った順に点く） */}
       <div style={{position: 'absolute', left: 500, width: 412, top: 456, display: 'flex', justifyContent: 'space-between'}}>
         {vals.map((v, i) => (
@@ -355,7 +355,7 @@ const Thumb: React.FC<P> = ({m, f, fps}) => {
       </div>
       <div style={{position: 'absolute', left: 126, top: 100, width: 720, height: 405, borderRadius: 14, overflow: 'hidden', boxShadow: `0 0 0 5px #fff, 0 0 30px ${C.cyan}`,
         ...pop(a, fps), translate: `0 ${Math.sin(f / 20) * 4}px`}}>
-        <Img src={staticFile(m.src ?? `${IMG}/thumb_center.jpg`)} style={{width: 720, height: 405}} />
+        <Img src={staticFile(m.src ?? `${IMG}/thumb_main.jpg`)} style={{width: 720, height: 405}} />
       </div>
     </>
   );
