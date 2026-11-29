@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22T03:50:43+09:00",
+ "updated": "2026-11-29T11:20:50+09:00",
  "entries": {
   "nagi.base": {
    "key": "nagi.base",
@@ -524,16 +524,16 @@
   },
   "voice.speed": {
    "key": "voice.speed",
-   "category": "style",
+   "category": "decision",
    "subject": "話速",
-   "value": "ナギバクの声は少し早口（1.1倍）",
+   "value": "声の1.1倍速はやめる。テンポはセリフごとの無音指定（Ver.1.0 6.1）と短いセリフで詰める（2026-11-29）",
    "status": "confirmed",
    "created": "2026-11-22T03:50:43+09:00",
-   "updated": "2026-11-22T03:50:43+09:00",
+   "updated": "2026-11-29T11:20:50+09:00",
    "source": {
-    "surface": "claude-chat",
-    "date": "2026-10-24",
-    "quote": "ナギバクの声は少し早口（1.1倍）"
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
    },
    "history": [
     {
@@ -545,6 +545,17 @@
       "quote": "ナギバクの声は少し早口（1.1倍）"
      },
      "change": "created"
+    },
+    {
+     "date": "2026-11-29",
+     "value": "声の1.1倍速はやめる。テンポはセリフごとの無音指定（Ver.1.0 6.1）と短いセリフで詰める（2026-11-29）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "updated",
+     "previous": "ナギバクの声は少し早口（1.1倍）"
     }
    ]
   },
@@ -855,6 +866,1525 @@
       "surface": "claude-chat",
       "date": "2026-10-29",
       "quote": "1本に時間をかけすぎず、やりながら改善する本数重視"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "newmachine.slot_policy": {
+   "key": "newmachine.slot_policy",
+   "category": "production",
+   "subject": "新台解説：パチンコ優先・スロットは検証済みのみ",
+   "value": "制作者本人はスロットにあまり詳しくないので、AIが生成したスロットの内容を未検証のまま「詳しいバク」の台詞にしない。当面はパチンコ新台解説を優先（公開本数の目安はパチンコ7割・スロット3割、暫定）。スロットは仕様を十分に調べ、正確性・面白さを検証できた機種に絞る（2026-11-22）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "chatgpt",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "制作者本人はスロットにあまり詳しくないので、AIが生成したスロットの内容を未検証のまま「詳しいバク」の台詞にしない。当面はパチンコ新台解説を優先（公開本数の目安はパチンコ7割・スロット3割、暫定）。スロットは仕様を十分に調べ、正確性・面白さを検証できた機種に絞る（2026-11-22）",
+     "source": {
+      "surface": "chatgpt",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "newmachine.not_readout": {
+   "key": "newmachine.not_readout",
+   "category": "production",
+   "subject": "新台解説：読み上げで終わらせない",
+   "value": "メーカー発表のスペックやゲームフローを機械的に読み上げるだけの動画は避け、魅力・疑問点・期待・懸念をナギとバクの自然な掛け合いで伝える。情報の正確さとキャラの魅力を両立し、評価・主張は根拠を確かめて制作者が判断できるようにする（2026-11-22）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "chatgpt",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "メーカー発表のスペックやゲームフローを機械的に読み上げるだけの動画は避け、魅力・疑問点・期待・懸念をナギとバクの自然な掛け合いで伝える。情報の正確さとキャラの魅力を両立し、評価・主張は根拠を確かめて制作者が判断できるようにする（2026-11-22）",
+     "source": {
+      "surface": "chatgpt",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.6a883e48": {
+   "key": "decision.6a883e48",
+   "category": "decision",
+   "subject": "共有記憶の運用",
+   "value": "ナギバクの共有記憶の正本は ky792/pachinko-reaction-vide の main ブランチの memory/MEMORY.md。各AIは作業開始時にこれを読み、会話から今後も使う情報を main から切った memory-inbox/<AI名>-<年月日時分> ブランチに memory/inbox/<AI名>-<年月日時分>.md（JSON Lines）として保存する。main には直接書かない",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "正本 \"main\"ブランチの\"memory/MEMORY.md\""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ナギバクの共有記憶の正本は ky792/pachinko-reaction-vide の main ブランチの memory/MEMORY.md。各AIは作業開始時にこれを読み、会話から今後も使う情報を main から切った memory-inbox/<AI名>-<年月日時分> ブランチに memory/inbox/<AI名>-<年月日時分>.md（JSON Lines）として保存する。main には直接書かない",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "正本 \"main\"ブランチの\"memory/MEMORY.md\""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.9c1b8dd4": {
+   "key": "decision.9c1b8dd4",
+   "category": "decision",
+   "subject": "記憶の自動保存",
+   "value": "今後も使う設定・好み・修正指示・決定は、ユーザーが「覚えて」と言わなくてもAIが自動で抜き出して保存する。保存のために会話を不必要に中断しない",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "私が「覚えて」と明示する必要はありません。"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "今後も使う設定・好み・修正指示・決定は、ユーザーが「覚えて」と言わなくてもAIが自動で抜き出して保存する。保存のために会話を不必要に中断しない",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "私が「覚えて」と明示する必要はありません。"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.0d479afd": {
+   "key": "correction.0d479afd",
+   "category": "correction",
+   "subject": "「正義」の読み",
+   "value": "台本の「正義」はTTSに「せいぎ」と読ませる（ナギが「まさよし」と読んだことがある）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "正義をまさよしって呼んでるで"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "台本の「正義」はTTSに「せいぎ」と読ませる（ナギが「まさよし」と読んだことがある）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "正義をまさよしって呼んでるで"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.2e06a12d": {
+   "key": "production.2e06a12d",
+   "category": "production",
+   "subject": "言い直しの蓄積",
+   "value": "ユーザーが指摘した声の崩れ・読み間違い・細かい言い直しは、直したら必ず記録して蓄積し、次の回からは声を作る前に避ける（リポジトリの voice/tts_pitfalls.json に登録し、precheck で事前に警告）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "こういう細かい言い直しもメモしとってな、だんだん蓄積されていって修正が少なくなる"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ユーザーが指摘した声の崩れ・読み間違い・細かい言い直しは、直したら必ず記録して蓄積し、次の回からは声を作る前に避ける（リポジトリの voice/tts_pitfalls.json に登録し、precheck で事前に警告）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "こういう細かい言い直しもメモしとってな、だんだん蓄積されていって修正が少なくなる"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "baku.voice": {
+   "key": "baku.voice",
+   "category": "correction",
+   "subject": "バクの「ちょっと」",
+   "value": "バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "最初、ちょっっツになってるで"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "最初、ちょっっツになってるで"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "baku.voice.short_lines": {
+   "key": "baku.voice.short_lines",
+   "category": "correction",
+   "subject": "バクの短い一言",
+   "value": "バクの短い一言（「即クビ。」「甘い。」「いや。」など）は最後に台本にない声が付きやすいので、一文足して長くする",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "あとなんか「チュー」みたいなセリフあったやろハルシネーションや"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクの短い一言（「即クビ。」「甘い。」「いや。」など）は最後に台本にない声が付きやすいので、一文足して長くする",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "あとなんか「チュー」みたいなセリフあったやろハルシネーションや"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "style.5b61b25c": {
+   "key": "style.5b61b25c",
+   "category": "style",
+   "subject": "画面の変化",
+   "value": "ナギバクの動画は基本的に同じ画面を続けない。会話だけの区間にも必ず資料・アニメを入れて飽きさせないことを優先し、くどいところは後で整理する",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "全部入れてみて、基本的に同じ画面はないという方向性でいこう。くどいところはあとで整理すればいいねん"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ナギバクの動画は基本的に同じ画面を続けない。会話だけの区間にも必ず資料・アニメを入れて飽きさせないことを優先し、くどいところは後で整理する",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "全部入れてみて、基本的に同じ画面はないという方向性でいこう。くどいところはあとで整理すればいいねん"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.2eecf5b7": {
+   "key": "correction.2eecf5b7",
+   "category": "correction",
+   "subject": "小オチと大オチ",
+   "value": "小オチで使ったネタを大オチで繰り返さない。小オチをフリにして、大オチは別の角度（キャラの日常・世界観・その回の設定）でウィットを効かせてひねる",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "小オチをフリにしてるなら大オチはもっとウィットに富ませなアカン"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "小オチで使ったネタを大オチで繰り返さない。小オチをフリにして、大オチは別の角度（キャラの日常・世界観・その回の設定）でウィットを効かせてひねる",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "小オチをフリにしてるなら大オチはもっとウィットに富ませなアカン"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "character.9efe3a70": {
+   "key": "character.9efe3a70",
+   "category": "character",
+   "subject": "バクの研究サボり",
+   "value": "バクは研究をサボりがち（休憩室で喋っていただけ、など）。オチのネタに使える",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "バクの研究サボりとかそっち系でいいんちゃう"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクは研究をサボりがち（休憩室で喋っていただけ、など）。オチのネタに使える",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "バクの研究サボりとかそっち系でいいんちゃう"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.d9f68c11": {
+   "key": "correction.d9f68c11",
+   "category": "correction",
+   "subject": "{\"category\":\"c",
+   "value": "{\"category\":\"character\",\"text\":\"ナギバク研究所はパチンコ研究所ではなく普通の研究所。",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611222314.md",
+    "date": "2026-11-29",
+    "quote": "{\"category\":\"character\",\"text\":\"ナギバク研究所はパチンコ研究所ではなく普通の研究所。"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "{\"category\":\"character\",\"text\":\"ナギバク研究所はパチンコ研究所ではなく普通の研究所。",
+     "source": {
+      "surface": "memo:claude-202611222314.md",
+      "date": "2026-11-29",
+      "quote": "{\"category\":\"character\",\"text\":\"ナギバク研究所はパチンコ研究所ではなく普通の研究所。"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "character.951758e6": {
+   "key": "character.951758e6",
+   "category": "character",
+   "subject": "メカニック",
+   "value": "メカニックのバクがパチンコ・パチスロ大好きという設定。",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611222314.md",
+    "date": "2026-11-29",
+    "quote": "メカニックのバクがパチンコ・パチスロ大好きという設定。"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "メカニックのバクがパチンコ・パチスロ大好きという設定。",
+     "source": {
+      "surface": "memo:claude-202611222314.md",
+      "date": "2026-11-29",
+      "quote": "メカニックのバクがパチンコ・パチスロ大好きという設定。"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.78cbc0ca": {
+   "key": "correction.78cbc0ca",
+   "category": "correction",
+   "subject": "台本で「実機」など研究所＝パ",
+   "value": "台本で「実機」など研究所＝パチンコ専門と取れる言い方は避け「機械」と言う\",\"source\":\"ユーザー「ナギバク研究所はパチンコ研究所じゃなくて普通の研究所だけどメカニックのバクはパチンコ大好きみたいな設定や」\",\"date\":\"2026-11-22\"}",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611222314.md",
+    "date": "2026-11-29",
+    "quote": "台本で「実機」など研究所＝パチンコ専門と取れる言い方は避け「機械」と言う\",\"source\":\"ユーザー「ナギバク研究所はパチンコ研究所じゃなくて普通の研究所だけどメカニックのバクはパチンコ大好きみたいな設定や」\",\"date\":\"2026-11-22\"}"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "台本で「実機」など研究所＝パチンコ専門と取れる言い方は避け「機械」と言う\",\"source\":\"ユーザー「ナギバク研究所はパチンコ研究所じゃなくて普通の研究所だけどメカニックのバクはパチンコ大好きみたいな設定や」\",\"date\":\"2026-11-22\"}",
+     "source": {
+      "surface": "memo:claude-202611222314.md",
+      "date": "2026-11-29",
+      "quote": "台本で「実機」など研究所＝パチンコ専門と取れる言い方は避け「機械」と言う\",\"source\":\"ユーザー「ナギバク研究所はパチンコ研究所じゃなくて普通の研究所だけどメカニックのバクはパチンコ大好きみたいな設定や」\",\"date\":\"2026-11-22\"}"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.8e5dbbea": {
+   "key": "production.8e5dbbea",
+   "category": "production",
+   "subject": "{\"category\":\"d",
+   "value": "{\"category\":\"decision\",\"text\":\"今は完成度より本数を優先して出す方針。",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611230221.md",
+    "date": "2026-11-29",
+    "quote": "{\"category\":\"decision\",\"text\":\"今は完成度より本数を優先して出す方針。"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "{\"category\":\"decision\",\"text\":\"今は完成度より本数を優先して出す方針。",
+     "source": {
+      "surface": "memo:claude-202611230221.md",
+      "date": "2026-11-29",
+      "quote": "{\"category\":\"decision\",\"text\":\"今は完成度より本数を優先して出す方針。"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "style.33fd632e": {
+   "key": "style.33fd632e",
+   "category": "style",
+   "subject": "初登場",
+   "value": "初登場は休憩室#1\",\"source\":\"ユーザー「パチンコのとこのアニメーションもうちょいころうや 発明品っぽくもしてほしい」\",\"date\":\"2026-11-23\"}",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611230707.md",
+    "date": "2026-11-29",
+    "quote": "初登場は休憩室#1\",\"source\":\"ユーザー「パチンコのとこのアニメーションもうちょいころうや 発明品っぽくもしてほしい」\",\"date\":\"2026-11-23\"}"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "初登場は休憩室#1\",\"source\":\"ユーザー「パチンコのとこのアニメーションもうちょいころうや 発明品っぽくもしてほしい」\",\"date\":\"2026-11-23\"}",
+     "source": {
+      "surface": "memo:claude-202611230707.md",
+      "date": "2026-11-29",
+      "quote": "初登場は休憩室#1\",\"source\":\"ユーザー「パチンコのとこのアニメーションもうちょいころうや 発明品っぽくもしてほしい」\",\"date\":\"2026-11-23\"}"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "style.9ef9059d": {
+   "key": "style.9ef9059d",
+   "category": "style",
+   "subject": "いらない",
+   "value": "いらないのは、セリフの単語をなぞる文字や、話に合わせて装置を一挙一動させること\",\"source\":\"ユーザー「他の演出でもな、図解とかイラストにしてるアニメーションはいいと思うで」\",\"date\":\"2026-11-23\"}",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "memo:claude-202611230708b.md",
+    "date": "2026-11-29",
+    "quote": "いらないのは、セリフの単語をなぞる文字や、話に合わせて装置を一挙一動させること\",\"source\":\"ユーザー「他の演出でもな、図解とかイラストにしてるアニメーションはいいと思うで」\",\"date\":\"2026-11-23\"}"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "いらないのは、セリフの単語をなぞる文字や、話に合わせて装置を一挙一動させること\",\"source\":\"ユーザー「他の演出でもな、図解とかイラストにしてるアニメーションはいいと思うで」\",\"date\":\"2026-11-23\"}",
+     "source": {
+      "surface": "memo:claude-202611230708b.md",
+      "date": "2026-11-29",
+      "quote": "いらないのは、セリフの単語をなぞる文字や、話に合わせて装置を一挙一動させること\",\"source\":\"ユーザー「他の演出でもな、図解とかイラストにしてるアニメーションはいいと思うで」\",\"date\":\"2026-11-23\"}"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.0ed9c025": {
+   "key": "decision.0ed9c025",
+   "category": "decision",
+   "subject": "Shortsシリーズ",
+   "value": "YouTube Shorts専用シリーズ「30秒ナギバク研究所」を開始（1080×1920・25〜35秒・OP/挨拶/長いEDなし、冒頭0秒からバクのセリフ＋大きいテーマ文字でフック、上＝テーマ／中央＝研究所の分析モニター／下＝ナギとバク、白・青・紺基調）。第1回は「なんで継続率90％は駆け抜けるの？」",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "ナギバクのYouTube Shorts専用シリーズ「30秒ナギバク研究所」の第1回を制作してください"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "YouTube Shorts専用シリーズ「30秒ナギバク研究所」を開始（1080×1920・25〜35秒・OP/挨拶/長いEDなし、冒頭0秒からバクのセリフ＋大きいテーマ文字でフック、上＝テーマ／中央＝研究所の分析モニター／下＝ナギとバク、白・青・紺基調）。第1回は「なんで継続率90％は駆け抜けるの？」",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "ナギバクのYouTube Shorts専用シリーズ「30秒ナギバク研究所」の第1回を制作してください"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "style.ab052822": {
+   "key": "style.ab052822",
+   "category": "style",
+   "subject": "Shortsの登録誘導",
+   "value": "30秒ナギバク研究所の最後にチャンネル登録の誘導を入れる（台本にないセリフは足さず、オチ後の短い画面演出で）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "チャンネル登録の誘導もな"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "30秒ナギバク研究所の最後にチャンネル登録の誘導を入れる（台本にないセリフは足さず、オチ後の短い画面演出で）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "チャンネル登録の誘導もな"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "render.shorts": {
+   "key": "render.shorts",
+   "category": "production",
+   "subject": "Shortsの制作基盤",
+   "value": "Shortsは横型と分けて shorts/（Remotion・ブランチ feat/shorts-lab、ワークフロー shorts.yml）で作る。台本・声・episode.json（顔・モニター種類・間）を差し替えて量産する",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "「30秒ナギバク研究所」の共通制作基盤として実装する"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "Shortsは横型と分けて shorts/（Remotion・ブランチ feat/shorts-lab、ワークフロー shorts.yml）で作る。台本・声・episode.json（顔・モニター種類・間）を差し替えて量産する",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "「30秒ナギバク研究所」の共通制作基盤として実装する"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45": {
+   "key": "series.nagi45",
+   "category": "decision",
+   "subject": "Shortsシリーズ名と構成",
+   "value": "Shortsシリーズは「30秒ナギバク研究所」から「ナギの45秒解析」に変更（45秒は30・60でない違和感を狙った数字なので変えない）。1080×1920、全体60〜75秒、導入→解析開始→45秒間の解析→解析完了→オチ。尺のために解説を削りすぎない。冒頭の挨拶・長いOP/ED・チャンネル登録の呼びかけは入れない",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "シリーズ名を「30秒ナギバク研究所」から「ナギの45秒解析」に変更する"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "Shortsシリーズは「30秒ナギバク研究所」から「ナギの45秒解析」に変更（45秒は30・60でない違和感を狙った数字なので変えない）。1080×1920、全体60〜75秒、導入→解析開始→45秒間の解析→解析完了→オチ。尺のために解説を削りすぎない。冒頭の挨拶・長いOP/ED・チャンネル登録の呼びかけは入れない",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "シリーズ名を「30秒ナギバク研究所」から「ナギの45秒解析」に変更する"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.timer": {
+   "key": "series.nagi45.timer",
+   "category": "decision",
+   "subject": "45秒タイマー",
+   "value": "ナギの45秒解析の象徴は45秒カウントダウンタイマー（デジタル表示＋円形ゲージ）。ナギの「解析開始」と同時に中央に大きく起動→上部に縮小、残り30秒で電子音、10秒でオレンジ、5秒で赤＋カウント音、00:00で「解析完了」＋専用ジングル。動画の時間と正確に同期させ、解析区間にバクのリアクションも含める。声は不自然な早口にせず45秒に収める",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "45秒のカウントダウンタイマーを実装する"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "ナギの45秒解析の象徴は45秒カウントダウンタイマー（デジタル表示＋円形ゲージ）。ナギの「解析開始」と同時に中央に大きく起動→上部に縮小、残り30秒で電子音、10秒でオレンジ、5秒で赤＋カウント音、00:00で「解析完了」＋専用ジングル。動画の時間と正確に同期させ、解析区間にバクのリアクションも含める。声は不自然な早口にせず45秒に収める",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "45秒のカウントダウンタイマーを実装する"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.edit": {
+   "key": "series.nagi45.edit",
+   "category": "style",
+   "subject": "Shortsの編集方針",
+   "value": "Shortsは編集の派手さを解禁：研究所はおしゃれ、キャラはかわいい、解説は真面目、編集はバカ。極端な顔面ズーム・画面振動・巨大字幕・スピード線・コミカルな爆発・大げさなリアクション・一時的な変形・ドヤ顔とキラキラ・コミカルSE・唐突な無音・オチで即暗転。ただし常に騒がしくせず、ナギの淡々とした説明とバクの派手なリアクションでメリハリ。読みやすさ・聞き取りやすさは維持",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "研究所はおしゃれ、キャラクターはかわいい、解説は真面目、編集はバカ"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "Shortsは編集の派手さを解禁：研究所はおしゃれ、キャラはかわいい、解説は真面目、編集はバカ。極端な顔面ズーム・画面振動・巨大字幕・スピード線・コミカルな爆発・大げさなリアクション・一時的な変形・ドヤ顔とキラキラ・コミカルSE・唐突な無音・オチで即暗転。ただし常に騒がしくせず、ナギの淡々とした説明とバクの派手なリアクションでメリハリ。読みやすさ・聞き取りやすさは維持",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "研究所はおしゃれ、キャラクターはかわいい、解説は真面目、編集はバカ"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.bgm": {
+   "key": "series.nagi45.bgm",
+   "category": "style",
+   "subject": "ナギの45秒解析のBGM",
+   "value": "ナギの45秒解析の固定BGMはユーザーがGeminiで作ったコミカルな電子音の曲（2026-11-25に渡した 1000010960.mp4 の音）。長いイントロは避けリズムが入る所（約7秒目）から使い、セリフを邪魔しない音量、オチで止める。BGM・タイマー起動音・解析完了音はシリーズ共通素材として管理",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "このBGMを「ナギの45秒解析」の固定BGMとして今後も使用する予定"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "ナギの45秒解析の固定BGMはユーザーがGeminiで作ったコミカルな電子音の曲（2026-11-25に渡した 1000010960.mp4 の音）。長いイントロは避けリズムが入る所（約7秒目）から使い、セリフを邪魔しない音量、オチで止める。BGM・タイマー起動音・解析完了音はシリーズ共通素材として管理",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "このBGMを「ナギの45秒解析」の固定BGMとして今後も使用する予定"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.theme_rule": {
+   "key": "series.nagi45.theme_rule",
+   "category": "production",
+   "subject": "Shortsのテーマ選び",
+   "value": "Shortsのテーマは「視聴者が知るべきこと」ではなく「視聴者が知りたくなること」で選ぶ。冒頭1〜3秒はバクの顔面ドアップ＋視聴者の疑問・不満のセリフで始め、タイトル紹介や研究所の説明から始めない。横動画への導線はあるが、Shorts内で答えを出し惜しみしない",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "「視聴者が知るべきこと」ではなく、「視聴者が知りたくなること」をテーマ選定の基準とする"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "Shortsのテーマは「視聴者が知るべきこと」ではなく「視聴者が知りたくなること」で選ぶ。冒頭1〜3秒はバクの顔面ドアップ＋視聴者の疑問・不満のセリフで始め、タイトル紹介や研究所の説明から始めない。横動画への導線はあるが、Shorts内で答えを出し惜しみしない",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "「視聴者が知るべきこと」ではなく、「視聴者が知りたくなること」をテーマ選定の基準とする"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.chars": {
+   "key": "series.nagi45.chars",
+   "category": "character",
+   "subject": "ナギの45秒解析でのキャラ",
+   "value": "ナギは終始冷静・淡々、自分から笑いを取りにいかず、事実を返した結果ツッコミになる（毎回反応しなくてよい）。バクは感情・体感重視でユーザーの疑問を代弁、リアクションは大げさでよいが理不尽キャラにしない。オチは本気で画期的な案を思いついたつもりのドヤ顔バクに、無表情のナギが事実で返す温度差",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "満面のドヤ顔のバクに対し、ナギが無表情で「それ、虚偽のスペックだよ」と返す温度差を重視する"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "ナギは終始冷静・淡々、自分から笑いを取りにいかず、事実を返した結果ツッコミになる（毎回反応しなくてよい）。バクは感情・体感重視でユーザーの疑問を代弁、リアクションは大げさでよいが理不尽キャラにしない。オチは本気で画期的な案を思いついたつもりのドヤ顔バクに、無表情のナギが事実で返す温度差",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "満面のドヤ顔のバクに対し、ナギが無表情で「それ、虚偽のスペックだよ」と返す温度差を重視する"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.ep1": {
+   "key": "series.nagi45.ep1",
+   "category": "decision",
+   "subject": "ナギの45秒解析 第1回",
+   "value": "第1回「なんで継続率90％は駆け抜けるの？」の確定台本は episodes/nagi45_001/script/n01.txt（feat/shorts-lab）。データ：平均10連・中央値7連・最頻値1連、1連10％・2連9％・3連8.1％、7連以下約52.2％、10連以上約38.7％、20連以上約13.5％、30連以上約4.7％、RUSH10回で一度以上駆け抜け 1−0.9^10≒65.1％（初当たり＝1連目・毎回独立90％の理論モデル、画面に注釈）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "第1回「なんで継続率90％は駆け抜けるの？」"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "第1回「なんで継続率90％は駆け抜けるの？」の確定台本は episodes/nagi45_001/script/n01.txt（feat/shorts-lab）。データ：平均10連・中央値7連・最頻値1連、1連10％・2連9％・3連8.1％、7連以下約52.2％、10連以上約38.7％、20連以上約13.5％、30連以上約4.7％、RUSH10回で一度以上駆け抜け 1−0.9^10≒65.1％（初当たり＝1連目・毎回独立90％の理論モデル、画面に注釈）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "第1回「なんで継続率90％は駆け抜けるの？」"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.template": {
+   "key": "series.nagi45.template",
+   "category": "production",
+   "subject": "ナギの45秒解析の制作基盤",
+   "value": "制作は shorts/（Remotion、ブランチ feat/shorts-lab、ワークフロー shorts.yml）。台本・解析データ（monitor）・演出指示（fx：顔面ズーム・振動・巨大字幕・爆発・判子・変形・キラキラ等をパラメータで呼ぶ）を shorts/episodes/<id>/episode.json で差し替え、shorts/scripts/build45.py が声を45秒に収めてタイムラインを作る。横動画の環境とは分離",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "次回以降は台本と解析データ、演出指示を差し替えることで制作できるようにする"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "制作は shorts/（Remotion、ブランチ feat/shorts-lab、ワークフロー shorts.yml）。台本・解析データ（monitor）・演出指示（fx：顔面ズーム・振動・巨大字幕・爆発・判子・変形・キラキラ等をパラメータで呼ぶ）を shorts/episodes/<id>/episode.json で差し替え、shorts/scripts/build45.py が声を45秒に収めてタイムラインを作る。横動画の環境とは分離",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "次回以降は台本と解析データ、演出指示を差し替えることで制作できるようにする"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.clock_ui": {
+   "key": "series.nagi45.clock_ui",
+   "category": "decision",
+   "subject": "45秒解析の時計UI（固定）",
+   "value": "45秒解析の時計UIのデザインを2026-11-25にアニメ調（v2：金の枠・アイボリーの文字盤・スケルトンの歯車・ローマ数字・赤橙の秒針・シアンの発光・青い研究所UI、肉球やうさぎのアイコン入り）に変更。素材は shorts/assets_src/analysis_clock_design.png（写実版v1は analysis_clock_design_v1_realistic.png に保存）。動き・同期・共通コンポーネント（AnalysisClock.tsx）と変更禁止のルールは同じ",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:50+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-25",
+    "quote": "時計のデザインこれに変えて"
+   },
+   "history": [
+    {
+     "date": "2026-11-25",
+     "value": "ナギの45秒解析の時計UIは2026-11-25採用の機械式懐中時計デザイン（真鍮ゴールドの枠・アイボリーの文字盤・スケルトンの歯車・ローマ数字・赤い秒針・シアンの発光・ダークネイビー、キャラは入れない）で固定。共通コンポーネント shorts/src/AnalysisClock.tsx（素材 public/series/nagi45/clock/、元画像 shorts/assets_src/analysis_clock_design.png、切り出し shorts/scripts/make_clock_assets.py、feat/shorts-lab）を毎回使い、作り直さない。秒針は1秒ごと、60秒で一周の文字盤で残り45秒＝9時→反時計回り→0秒＝12時、デジタル表示と外周ゲージも同期、残り5秒で発光が赤、0秒で歯車停止・停止音・解析完了。明示的な指示なしにデザイン・配色・基本演出を変えない",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "ユーザーから明示的な変更指示がない限り、時計のデザイン・配色・基本演出を変更してはならない"
+     },
+     "change": "created"
+    },
+    {
+     "date": "2026-11-25",
+     "value": "45秒解析の時計UIのデザインを2026-11-25にアニメ調（v2：金の枠・アイボリーの文字盤・スケルトンの歯車・ローマ数字・赤橙の秒針・シアンの発光・青い研究所UI、肉球やうさぎのアイコン入り）に変更。素材は shorts/assets_src/analysis_clock_design.png（写実版v1は analysis_clock_design_v1_realistic.png に保存）。動き・同期・共通コンポーネント（AnalysisClock.tsx）と変更禁止のルールは同じ",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-25",
+      "quote": "時計のデザインこれに変えて"
+     },
+     "change": "updated",
+     "previous": "ナギの45秒解析の時計UIは2026-11-25採用の機械式懐中時計デザイン（真鍮ゴールドの枠・アイボリーの文字盤・スケルトンの歯車・ローマ数字・赤い秒針・シアンの発光・ダークネイビー、キャラは入れない）で固定。共通コンポーネント shorts/src/AnalysisClock.tsx（素材 public/series/nagi45/clock/、元画像 shorts/assets_src/analysis_clock_design.png、切り出し shorts/scripts/make_clock_assets.py、feat/shorts-lab）を毎回使い、作り直さない。秒針は1秒ごと、60秒で一周の文字盤で残り45秒＝9時→反時計回り→0秒＝12時、デジタル表示と外周ゲージも同期、残り5秒で発光が赤、0秒で歯車停止・停止音・解析完了。明示的な指示なしにデザイン・配色・基本演出を変えない"
+    }
+   ]
+  },
+  "nagi.reading.kanji": {
+   "key": "nagi.reading.kanji",
+   "category": "correction",
+   "subject": "ナギの読みは漢字のまま渡す",
+   "value": "AivisSpeech（コハク）に用語・数字をひらがなで渡すと行全体のイントネーションが崩れる。よみは原則付けず漢字のまま渡し、読み違えた語だけ漢字の言い換えかカタカナで直して kana.json で確認する",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-27",
+    "quote": "ナギのイントネーションおかしい"
+   },
+   "history": [
+    {
+     "date": "2026-11-27",
+     "value": "AivisSpeech（コハク）に用語・数字をひらがなで渡すと行全体のイントネーションが崩れる。よみは原則付けず漢字のまま渡し、読み違えた語だけ漢字の言い換えかカタカナで直して kana.json で確認する",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-27",
+      "quote": "ナギのイントネーションおかしい"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.analysis_baku": {
+   "key": "series.nagi45.analysis_baku",
+   "category": "style",
+   "subject": "解析中のバク",
+   "value": "ナギの45秒解析の解析中は、バクの表情・うなずき等の動きを入れない（解析開始で普通の顔にして固定）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-27",
+    "quote": "バクの顔解析中動かさんで"
+   },
+   "history": [
+    {
+     "date": "2026-11-27",
+     "value": "ナギの45秒解析の解析中は、バクの表情・うなずき等の動きを入れない（解析開始で普通の顔にして固定）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-27",
+      "quote": "バクの顔解析中動かさんで"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.ending": {
+   "key": "series.nagi45.ending",
+   "category": "style",
+   "subject": "オチ後の余韻と誘導",
+   "value": "オチの直後にBGMを止め、絵を約1.3秒残す余韻のあと暗転→ナギバク研究所＋チャンネル登録→横動画（本編）への抽象的な誘導（横長の再生アイコン＋「研究の続きは本編で」、特定の動画は出さない・声なし）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-27",
+    "quote": "オチの後もうちょい余韻くれ、その後チャンネル登録への誘導／横動画への誘導も、抽象的な感じで"
+   },
+   "history": [
+    {
+     "date": "2026-11-27",
+     "value": "オチの直後にBGMを止め、絵を約1.3秒残す余韻のあと暗転→ナギバク研究所＋チャンネル登録→横動画（本編）への抽象的な誘導（横長の再生アイコン＋「研究の続きは本編で」、特定の動画は出さない・声なし）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-27",
+      "quote": "オチの後もうちょい余韻くれ、その後チャンネル登録への誘導／横動画への誘導も、抽象的な感じで"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.hook_text": {
+   "key": "series.nagi45.hook_text",
+   "category": "style",
+   "subject": "冒頭の巨大字幕",
+   "value": "冒頭の巨大字幕は読みやすさ優先（白文字＋紺の太フチ、強調行だけオレンジ、後ろのモニターは空にして重ねない）。冒頭のバクは泣き顔にしない。ボーダー回の冒頭字幕は「パチンコのボーダーって結局なに？」",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-27",
+    "quote": "最初の文字は「パチンコのボーダーって結局なに？」にして、読みにくいから読みやすくして"
+   },
+   "history": [
+    {
+     "date": "2026-11-27",
+     "value": "冒頭の巨大字幕は読みやすさ優先（白文字＋紺の太フチ、強調行だけオレンジ、後ろのモニターは空にして重ねない）。冒頭のバクは泣き顔にしない。ボーダー回の冒頭字幕は「パチンコのボーダーって結局なに？」",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-27",
+      "quote": "最初の文字は「パチンコのボーダーって結局なに？」にして、読みにくいから読みやすくして"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.de71c116": {
+   "key": "production.de71c116",
+   "category": "production",
+   "subject": "ホログラムSE",
+   "value": "ホログラム（解析モニター・データ表示など）が出るときは、generator/assets/se/hologram/ の標準セットを使う：チャージ holo_charge → 出現 holo_appear（B2：ガラスのベル・やや重め）→ データ表示 holo_data → 消える holo_disappear。表示中のハム音 holo_hum_loop_4s は任意でごく小さく。A/B/C案からB、さらにB2を採用（2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "B2いいかもな"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ホログラム（解析モニター・データ表示など）が出るときは、generator/assets/se/hologram/ の標準セットを使う：チャージ holo_charge → 出現 holo_appear（B2：ガラスのベル・やや重め）→ データ表示 holo_data → 消える holo_disappear。表示中のハム音 holo_hum_loop_4s は任意でごく小さく。A/B/C案からB、さらにB2を採用（2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "B2いいかもな"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "preference.f4c7b1f5": {
+   "key": "preference.f4c7b1f5",
+   "category": "style",
+   "subject": "ヒキのある編集",
+   "value": "もっとヒキのある編集にしたい（横動画・Shortsどちらも）。効果音、特にホログラムが出た瞬間の音がしっくり来ていなかった",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "もうちょいヒキのある編集にしたいねんなー／ホログラム出た瞬間の音とかさ"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "もっとヒキのある編集にしたい（横動画・Shortsどちらも）。効果音、特にホログラムが出た瞬間の音がしっくり来ていなかった",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "もうちょいヒキのある編集にしたいねんなー／ホログラム出た瞬間の音とかさ"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.75857e0e": {
+   "key": "production.75857e0e",
+   "category": "production",
+   "subject": "読み：はくしょ",
+   "value": "AivisSpeech（ナギ）に《白書|はくしょ》とひらがなで渡すと「は」を助詞と読んで「ワクショ」になる。カタカナ《レジャー白書|レジャーハクショ》で渡す（ニュース回#03・2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "AivisSpeech（ナギ）に《白書|はくしょ》とひらがなで渡すと「は」を助詞と読んで「ワクショ」になる。カタカナ《レジャー白書|レジャーハクショ》で渡す（ニュース回#03・2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.3a24e5e0": {
+   "key": "production.3a24e5e0",
+   "category": "production",
+   "subject": "読み：活動拠点",
+   "value": "AivisSpeech（ナギ）は「活動拠点」を「カウドオキョテン」と崩す。《活動拠点|かつどうきょてん》で渡す（2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "AivisSpeech（ナギ）は「活動拠点」を「カウドオキョテン」と崩す。《活動拠点|かつどうきょてん》で渡す（2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.93a15706": {
+   "key": "production.93a15706",
+   "category": "production",
+   "subject": "読み：バクの新台・短い相づち",
+   "value": "Irodori（バク s53）は「新台」が「シンラ／ネダイ」に聞こえやすい→《新台|しんだい》で渡す。『ほう？』のような1〜2音だけの台詞は崩れやすく（後ろに長い「おー」など）、読み《ほう？|ほお？》で作り、余分な尻尾を切って使った。『なんでや？』は『なんでよ』と読みがち→《なんでや？|ナンデヤ？》で合格（2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "Irodori（バク s53）は「新台」が「シンラ／ネダイ」に聞こえやすい→《新台|しんだい》で渡す。『ほう？』のような1〜2音だけの台詞は崩れやすく（後ろに長い「おー」など）、読み《ほう？|ほお？》で作り、余分な尻尾を切って使った。『なんでや？』は『なんでよ』と読みがち→《なんでや？|ナンデヤ？》で合格（2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.3580c3c9": {
+   "key": "correction.3580c3c9",
+   "category": "correction",
+   "subject": "読み：行って（おこなう）",
+   "value": "ナギ（AivisSpeech コハク）は「〜を行ってきた」の「行って」を「いって」と読む。台本で《行ってきた|おこなってきた》と書く（ニュース回#03 04_chigai-005・ユーザー指摘 2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "行（おこな）っていたね"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ナギ（AivisSpeech コハク）は「〜を行ってきた」の「行って」を「いって」と読む。台本で《行ってきた|おこなってきた》と書く（ニュース回#03 04_chigai-005・ユーザー指摘 2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "行（おこな）っていたね"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.363d871c": {
+   "key": "correction.363d871c",
+   "category": "correction",
+   "subject": "読み：他の",
+   "value": "ナギは「他の」を「たの」と読む。《他の|ほかの》と書く（ニュース回#03 05_genjou-008・2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ナギは「他の」を「たの」と読む。《他の|ほかの》と書く（ニュース回#03 05_genjou-008・2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.1cfe180c": {
+   "key": "decision.1cfe180c",
+   "category": "decision",
+   "subject": "ニュース回の画面",
+   "value": "ニュース回は指示書に「研究所」とあっても、前回のニュース回（News02・キャッシュレス回）と同じ画面で作る：スタジオ・報道台・白パネル・見出しバー・ティッカー・章アイキャッチ・15秒OP（2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "前回ニュース作ったやろ、それの画面にしろや"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ニュース回は指示書に「研究所」とあっても、前回のニュース回（News02・キャッシュレス回）と同じ画面で作る：スタジオ・報道台・白パネル・見出しバー・ティッカー・章アイキャッチ・15秒OP（2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "前回ニュース作ったやろ、それの画面にしろや"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.6ba80ac9": {
+   "key": "decision.6ba80ac9",
+   "category": "decision",
+   "subject": "公式画像",
+   "value": "YOUTOPYA回にハルルナ・YOUTOPYAの公式画像（キュインPORTAL・©HEIWA）を入れる。画面にクレジット表示（2026-11-27）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "画像入れてや、ハルルナの／あとユートピアも"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "YOUTOPYA回にハルルナ・YOUTOPYAの公式画像（キュインPORTAL・©HEIWA）を入れる。画面にクレジット表示（2026-11-27）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "画像入れてや、ハルルナの／あとユートピアも"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.a27f2dfb": {
+   "key": "decision.a27f2dfb",
+   "category": "decision",
+   "subject": "バクの立ち絵",
+   "value": "バクの立ち絵は 2026-11-28 にユーザーが渡した新しい絵（上半身・片手を挙げた笑顔・両耳あり）に変更。今後の立ち絵はこれ。白背景を抜いた版を remotion/public/baku_stand.png に置いた（前の baku.png は耳が片方ない）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "ごめんバクの絵これに変えて、耳が片方ないからさ 今後立ち絵はこれね"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクの立ち絵は 2026-11-28 にユーザーが渡した新しい絵（上半身・片手を挙げた笑顔・両耳あり）に変更。今後の立ち絵はこれ。白背景を抜いた版を remotion/public/baku_stand.png に置いた（前の baku.png は耳が片方ない）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "ごめんバクの絵これに変えて、耳が片方ないからさ 今後立ち絵はこれね"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.6efa2a5d": {
+   "key": "decision.6efa2a5d",
+   "category": "decision",
+   "subject": "全動画共通のED",
+   "value": "EDは全シリーズ共通で、ユーザー指定の絵（ナギバク研究所の看板・チャンネル登録ボタン「よろしくね！」・椅子でくつろぐナギとバク）＋ユーザーがGeminiで作った曲にする（2026-11-28）。部品は ky792/pachinko-reaction-vide の remotion/src/common/NagibakuEnding.tsx（絵 remotion/public/common/ending.png、曲 remotion/public/common/ending_bgm.wav＝原曲の頭90秒、サビ20.68秒）。本編の後に10秒のエンドカード、曲は最後の台詞の下から流してカードでサビ",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "ED全動画共通でこれにして、BGMはこれね"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "EDは全シリーズ共通で、ユーザー指定の絵（ナギバク研究所の看板・チャンネル登録ボタン「よろしくね！」・椅子でくつろぐナギとバク）＋ユーザーがGeminiで作った曲にする（2026-11-28）。部品は ky792/pachinko-reaction-vide の remotion/src/common/NagibakuEnding.tsx（絵 remotion/public/common/ending.png、曲 remotion/public/common/ending_bgm.wav＝原曲の頭90秒、サビ20.68秒）。本編の後に10秒のエンドカード、曲は最後の台詞の下から流してカードでサビ",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "ED全動画共通でこれにして、BGMはこれね"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.b45cb1b9": {
+   "key": "decision.b45cb1b9",
+   "category": "decision",
+   "subject": "ニュース回のOP曲",
+   "value": "ニュース回#03からOP曲をユーザー提供の曲（Gemini「TOP OF THE HOUR」）に変更（2026-11-28）。15秒に切り出した remotion/public/news_open_v2.wav（原曲5.31〜20.31秒）で、OPアニメ remotion/src/NewsOpening03.tsx はこの曲のドロップ・BPM150に合わせてある。#02 の OP（news_open.wav）は元のまま",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "OPこれに変えてみて"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ニュース回#03からOP曲をユーザー提供の曲（Gemini「TOP OF THE HOUR」）に変更（2026-11-28）。15秒に切り出した remotion/public/news_open_v2.wav（原曲5.31〜20.31秒）で、OPアニメ remotion/src/NewsOpening03.tsx はこの曲のドロップ・BPM150に合わせてある。#02 の OP（news_open.wav）は元のまま",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "OPこれに変えてみて"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "thumbnail": {
+   "key": "thumbnail",
+   "category": "character",
+   "subject": "サムネ",
+   "value": "サムネ案（文章）は不要だが、頼まれたらサムネ画像そのものは作る。#03 は remotion/src/NewsThumb03.tsx（1280×720・見出し＋登場VTuberの公式画像＋左下にナギとバク）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "サムネ作って／画像を入れ込んで"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "サムネ案（文章）は不要だが、頼まれたらサムネ画像そのものは作る。#03 は remotion/src/NewsThumb03.tsx（1280×720・見出し＋登場VTuberの公式画像＋左下にナギとバク）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "サムネ作って／画像を入れ込んで"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "bgm.news_bed": {
+   "key": "bgm.news_bed",
+   "category": "decision",
+   "subject": "ニュース回の本編BGM",
+   "value": "ニュース回#03から本編BGMをユーザー提供の曲（Gemini「The Morning Brief」）に変更（2026-11-28）。原曲20.91〜112.54秒（110BPM・42小節）をループにした remotion/public/news_bed_v2.wav。音量は前の news_bed.wav（スクリプト合成の曲）と同じ -19.2 LUFS にそろえてある",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "これに変えて、何度も変更してごめん"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ニュース回#03から本編BGMをユーザー提供の曲（Gemini「The Morning Brief」）に変更（2026-11-28）。原曲20.91〜112.54秒（110BPM・42小節）をループにした remotion/public/news_bed_v2.wav。音量は前の news_bed.wav（スクリプト合成の曲）と同じ -19.2 LUFS にそろえてある",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "これに変えて、何度も変更してごめん"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.b43cd784": {
+   "key": "correction.b43cd784",
+   "category": "correction",
+   "subject": "曲の区切り",
+   "value": "OP曲などを短く切り出すときは、途中でフェードアウトさせず、曲のフレーズの切れ目（次のフレーズの頭の一発）で締める。#03のOPは8小節フレーズが一周して締まるよう16秒にした",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:45+09:00",
+   "updated": "2026-11-29T11:20:45+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "あとOPもいいとこで区切ってな"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "OP曲などを短く切り出すときは、途中でフェードアウトさせず、曲のフレーズの切れ目（次のフレーズの頭の一発）で締める。#03のOPは8小節フレーズが一周して締まるよう16秒にした",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "あとOPもいいとこで区切ってな"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.d72be40a": {
+   "key": "decision.d72be40a",
+   "category": "decision",
+   "subject": "共通EDの動き",
+   "value": "共通EDのエンドカードは1枚絵を固定（ズームしない）で、部分ごとに少しだけ動かす：ナギ・バクの呼吸（バクは笑って肩が揺れる）、チャンネル登録ボタンの脈打ち、吹き出し「よろしくね！」のぴょこっ、キラキラ線の点滅、ライト・ホログラムの光のゆらぎ、窓の星のまたたき、マグカップの湯気、看板ネオンのチカッ（2026-11-28）。remotion/src/common/NagibakuEnding.tsx",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "最後の画像、1枚絵で固定して、ちょい動くみたいな感じのアレにできないかな"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "共通EDのエンドカードは1枚絵を固定（ズームしない）で、部分ごとに少しだけ動かす：ナギ・バクの呼吸（バクは笑って肩が揺れる）、チャンネル登録ボタンの脈打ち、吹き出し「よろしくね！」のぴょこっ、キラキラ線の点滅、ライト・ホログラムの光のゆらぎ、窓の星のまたたき、マグカップの湯気、看板ネオンのチカッ（2026-11-28）。remotion/src/common/NagibakuEnding.tsx",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "最後の画像、1枚絵で固定して、ちょい動くみたいな感じのアレにできないかな"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "youtube.tags": {
+   "key": "youtube.tags",
+   "category": "production",
+   "subject": "YouTubeのタグ",
+   "value": "YouTubeのタグは限界まで付ける（タグ欄は合計500文字まで。区切りのカンマも数え、空白入りのタグは前後の\"の2文字も数えるので、計算して490〜500文字に収める）。概要欄のハッシュタグは15個まで。動画と関係ないタグは入れない（規約違反になる）（2026-11-28）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "タグは限界までつけよう、これメモに加えて"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "YouTubeのタグは限界まで付ける（タグ欄は合計500文字まで。区切りのカンマも数え、空白入りのタグは前後の\"の2文字も数えるので、計算して490〜500文字に収める）。概要欄のハッシュタグは15個まで。動画と関係ないタグは入れない（規約違反になる）（2026-11-28）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "タグは限界までつけよう、これメモに加えて"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "decision.7b676a79": {
+   "key": "decision.7b676a79",
+   "category": "decision",
+   "subject": "新台解説の背景",
+   "value": "新台解説の背景はユーザー提供の研究所の絵（左に脳タンク・中央奥にパチンコ実機・右に大型モニター・手前にデスクとウサギのマグカップ）。remotion/public/labui/shinkai_bg.png（2026-11-28）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "これが新台解説の背景ね"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "新台解説の背景はユーザー提供の研究所の絵（左に脳タンク・中央奥にパチンコ実機・右に大型モニター・手前にデスクとウサギのマグカップ）。remotion/public/labui/shinkai_bg.png（2026-11-28）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "これが新台解説の背景ね"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "preference.d48ea646": {
+   "key": "preference.d48ea646",
+   "category": "style",
+   "subject": "新台解説のUI",
+   "value": "新台解説はUIも凝る（研究所UI・LAB OSをベースに、章レール・背景の絵の中のモニターや実機液晶へのUI重ね・光の粒など）（2026-11-28）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "新台解説はUIも凝ってね"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "新台解説はUIも凝る（研究所UI・LAB OSをベースに、章レール・背景の絵の中のモニターや実機液晶へのUI重ね・光の粒など）（2026-11-28）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "新台解説はUIも凝ってね"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "preference.dd22f770": {
+   "key": "preference.dd22f770",
+   "category": "production",
+   "subject": "サンプル不要",
+   "value": "台本の方針が決まったら、短いサンプルで方向確認せず一気に完成まで作る（2026-11-28 シャンフロ回）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "サンプル要らんから一気に作って"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "台本の方針が決まったら、短いサンプルで方向確認せず一気に完成まで作る（2026-11-28 シャンフロ回）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "サンプル要らんから一気に作って"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.b12bcb31": {
+   "key": "correction.b12bcb31",
+   "category": "correction",
+   "subject": "読み：賢明",
+   "value": "ナギ（AivisSpeech コハク）は「賢明だね」を「けむだね」のように読む → 《賢明|けんめい》と書く（シャンフロ回 v2 08_matome-009・2026-11-28 関門で検出）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ナギ（AivisSpeech コハク）は「賢明だね」を「けむだね」のように読む → 《賢明|けんめい》と書く（シャンフロ回 v2 08_matome-009・2026-11-28 関門で検出）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "dialogue.structure_v2": {
+   "key": "dialogue.structure_v2",
+   "category": "decision",
+   "subject": "掛け合いの制作方針（会話構造版）",
+   "value": "大喜利的な回答・奇抜な比喩・単発の小ボケ・ワードセンス頼みのツッコミを笑いの中心にしない。6〜20往復の会話全体で面白さを作る（論点の発生、反論と再反論、価値観の露出、相手の発言を使った論理展開、感情の段階的変化、数ターン前の発言の回収、二人は真剣なのに第三者から見ると面白い状況）。個々のセリフが面白くなくても会話全体で面白ければ採用、面白いセリフが多くても会話のつながりが弱ければ不採用。参考は囲碁将棋・エバース・オズワルド・おぎやはぎ・POISON GIRL BAND・ブラックマヨネーズ・セトウツミの『仕組みだけ』（ネタ・口調の模倣は禁止）。実際に参照できたものと未視聴のものは区別する。規則の正本はClaude Docs『ナギバク専用・会話脚本制作規則 v2（会話構造版）』https://claude.ai/artifact/LJ9AmJL4easiUUYVSL4LSt（2026-11-29）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "大喜利的な回答・奇抜な比喩・単発の小ボケ・ワードセンス頼みのツッコミを笑いの中心にしない。6〜20往復の会話全体で面白さを作る（論点の発生、反論と再反論、価値観の露出、相手の発言を使った論理展開、感情の段階的変化、数ターン前の発言の回収、二人は真剣なのに第三者から見ると面白い状況）。個々のセリフが面白くなくても会話全体で面白ければ採用、面白いセリフが多くても会話のつながりが弱ければ不採用。参考は囲碁将棋・エバース・オズワルド・おぎやはぎ・POISON GIRL BAND・ブラックマヨネーズ・セトウツミの『仕組みだけ』（ネタ・口調の模倣は禁止）。実際に参照できたものと未視聴のものは区別する。規則の正本はClaude Docs『ナギバク専用・会話脚本制作規則 v2（会話構造版）』https://claude.ai/artifact/LJ9AmJL4easiUUYVSL4LSt（2026-11-29）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "production.rules_v1": {
+   "key": "production.rules_v1",
+   "category": "decision",
+   "subject": "動画制作ルール・実装指示書 Ver.1.0",
+   "value": "台本・TTS・編集・組み立て共通の上位規格としてきょうじが提示（2026-11-29）。要点：均等な1〜2文ラリー禁止（長いターン8〜20秒／通常2〜6秒／高速ラリー0.5〜2秒／沈黙0.6〜0.8秒）。横動画は冒頭30秒フック・中盤の議論ピーク・終盤の結論の3つの山場に熱量を集中し他は引き算。終盤のスペック復唱禁止（数字から何が分かったかを言う）。オチは『期待→数字で否定→ボヤき』を連発せずA〜G（現実的指摘／理不尽な再反論／立場逆転／ナギの意外なこだわり／意見一致／発言回収／言葉を使わないオチ）を使い分け、同じ動画で繰り返さない。セリフ間の無音はセリフごとに指定（一律禁止、全体の読み上げ速度の一律アップ禁止、TTS由来の無音と二重にしない）。セリフごとに id/section/speaker/text/dialogue_mode/emotion/pause_after_ms/expression/motion/bgm_action/sfx/visual/subtitle/peak を持たせる（既存構造があればそちらに統合）。字幕を音声より先に出さない。承認済み台本は無断で変えず修正案は別途提示。",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "台本・TTS・編集・組み立て共通の上位規格としてきょうじが提示（2026-11-29）。要点：均等な1〜2文ラリー禁止（長いターン8〜20秒／通常2〜6秒／高速ラリー0.5〜2秒／沈黙0.6〜0.8秒）。横動画は冒頭30秒フック・中盤の議論ピーク・終盤の結論の3つの山場に熱量を集中し他は引き算。終盤のスペック復唱禁止（数字から何が分かったかを言う）。オチは『期待→数字で否定→ボヤき』を連発せずA〜G（現実的指摘／理不尽な再反論／立場逆転／ナギの意外なこだわり／意見一致／発言回収／言葉を使わないオチ）を使い分け、同じ動画で繰り返さない。セリフ間の無音はセリフごとに指定（一律禁止、全体の読み上げ速度の一律アップ禁止、TTS由来の無音と二重にしない）。セリフごとに id/section/speaker/text/dialogue_mode/emotion/pause_after_ms/expression/motion/bgm_action/sfx/visual/subtitle/peak を持たせる（既存構造があればそちらに統合）。字幕を音声より先に出さない。承認済み台本は無断で変えず修正案は別途提示。",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "series.nagi45.length": {
+   "key": "series.nagi45.length",
+   "category": "decision",
+   "subject": "ナギの45秒解析の尺",
+   "value": "全体約90秒に変更（0〜20秒 導入・フック／20〜65秒 45秒解析／65〜90秒 掛け合い・結論・本編誘導）。従来の60〜75秒から変更（2026-11-29）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "全体約90秒に変更（0〜20秒 導入・フック／20〜65秒 45秒解析／65〜90秒 掛け合い・結論・本編誘導）。従来の60〜75秒から変更（2026-11-29）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "style.shorts_vs_long": {
+   "key": "style.shorts_vs_long",
+   "category": "decision",
+   "subject": "Shortsと横動画の演出の違い",
+   "value": "Shortsは『編集はバカ』（派手さ解禁）のまま。Ver.1.0 8章『派手な転換より小さな動きの積み重ね』は横動画に適用（2026-11-29）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:20:46+09:00",
+   "updated": "2026-11-29T11:20:46+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": ""
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "Shortsは『編集はバカ』（派手さ解禁）のまま。Ver.1.0 8章『派手な転換より小さな動きの積み重ね』は横動画に適用（2026-11-29）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": ""
      },
      "change": "created"
     }
