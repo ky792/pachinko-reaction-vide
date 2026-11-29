@@ -1,0 +1,397 @@
+{
+ "_note": "ナギの45秒解析 #3 シャンフロ（2026-11-29 ユーザー確定台本）。セリフは台本（voice_episode/script）が正。ここは顔・カメラ・モニター・演出・間だけ。monitor.at は声の切れ目（秒）",
+ "id": "n45_003",
+ "series": "nagi45",
+ "no": 3,
+ "title": "eシャングリラ・\nフロンティア",
+ "voice_episode": "episodes/nagi45_003",
+ "script": "n03",
+ "tempo": 1.0,
+ "gap": 0.25,
+ "timer": {
+  "start_after": "n03-005",
+  "first": "n03-006",
+  "last": "n03-012",
+  "seconds": 45,
+  "lead": 0.3,
+  "tail": 0.3,
+  "max_tempo": 1.0,
+  "hold_target": 0.4
+ },
+ "timer_end_fx": [
+  {
+   "type": "flash",
+   "dur": 0.2,
+   "color": "#bff4ff",
+   "op": 0.5
+  }
+ ],
+ "note": "※出玉は払い出し",
+ "bgm": {
+  "file": "series/nagi45/bgm.m4a",
+  "start": 7.0,
+  "loop_end": 62.0,
+  "gain": 0.09
+ },
+ "black_after": 0.9,
+ "black_hold": 0.3,
+ "bgm_cut_after": 0.6,
+ "cta": {
+  "dur": 4.5,
+  "thumb": "n45_003/img/thumb_center.jpg",
+  "text": "詳しいスペック分析は\n関連動画へ！",
+  "icon": "series/channel_icon.png",
+  "name": "ナギバク研究所"
+ },
+ "lines": [
+  {
+   "id": "n03-001",
+   "fx": [
+    {
+     "type": "bigcap",
+     "text": "神ゲーか、\nクソゲーか。",
+     "until": "n03-004",
+     "extra": 0.1,
+     "y": 176,
+     "size": 118,
+     "rot": -3,
+     "color": "white",
+     "stroke": "#0a1a3f",
+     "stroke_w": 18,
+     "line_colors": [
+      null,
+      "orange"
+     ]
+    }
+   ],
+   "face": "excited",
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.15,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "machine"
+   }
+  },
+  {
+   "id": "n03-002",
+   "fx": [],
+   "face": "normal",
+   "cam": {
+    "focus": "nagi",
+    "zoom": 1.2,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "machine",
+    "cont": true
+   }
+  },
+  {
+   "id": "n03-003",
+   "fx": [],
+   "face": "smug",
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.25,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "machine",
+    "cont": true,
+    "meter": true
+   },
+   "react": {
+    "who": "nagi",
+    "face": "sweat",
+    "at_end": 0.4
+   }
+  },
+  {
+   "id": "n03-004",
+   "fx": [],
+   "face": "normal",
+   "tap": true,
+   "cam": {
+    "focus": "center",
+    "zoom": 1.0,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "scan",
+    "label": "ANALYZING",
+    "text": "eシャングリラ・フロンティア\nスペック解析"
+   }
+  },
+  {
+   "id": "n03-005",
+   "fx": [],
+   "face": "happy",
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.3,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "scan",
+    "label": "ANALYZING",
+    "text": "eシャングリラ・フロンティア\nスペック解析"
+   }
+  },
+  {
+   "id": "n03-006",
+   "fx": [],
+   "face": "normal",
+   "tap": true,
+   "hold": 0.15,
+   "cam": {
+    "focus": "monitor",
+    "zoom": 1.05,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "specs",
+    "at": [
+     0.1,
+     2.6,
+     4.7
+    ]
+   }
+  },
+  {
+   "id": "n03-007",
+   "fx": [],
+   "face": "normal",
+   "tap": true,
+   "hold": 0.25,
+   "gap": 0.2,
+   "cam": {
+    "focus": "monitor",
+    "zoom": 1.07,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "split",
+    "big": "4500発以上",
+    "big_at_end": 1.6,
+    "big_at_end_only": true
+   },
+   "react": {
+    "who": "baku",
+    "face": "surprised",
+    "at_end": 0.2
+   }
+  },
+  {
+   "id": "n03-008",
+   "fx": [],
+   "face": "surprised",
+   "hold": 0.15,
+   "gap": 0.25,
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.2,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "bias"
+   }
+  },
+  {
+   "id": "n03-009",
+   "fx": [
+    {
+     "type": "flash",
+     "at": 3.2,
+     "dur": 0.25,
+     "color": "#fff2c0",
+     "op": 0.55
+    },
+    {
+     "type": "shake",
+     "amp": 8,
+     "at": 3.2,
+     "dur": 0.3
+    }
+   ],
+   "face": "normal",
+   "tap": true,
+   "hold": 0.15,
+   "gap": 0.25,
+   "cam": {
+    "focus": "monitor",
+    "zoom": 1.08,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "boostIn",
+    "at": [
+     2.0,
+     3.2
+    ]
+   }
+  },
+  {
+   "id": "n03-010",
+   "fx": [
+    {
+     "type": "shake",
+     "amp": 12,
+     "dur": 0.35,
+     "sound": "se/thump.wav",
+     "vol": 0.5
+    },
+    {
+     "type": "speed",
+     "who": "baku",
+     "dur": "line",
+     "extra": 0.2
+    }
+   ],
+   "face": "surprised",
+   "gap": 0.15,
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.4,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "boostIn",
+    "cont": true
+   }
+  },
+  {
+   "id": "n03-011",
+   "fx": [],
+   "face": "normal",
+   "tap": true,
+   "hold": 0.3,
+   "gap": 0.3,
+   "cam": {
+    "focus": "monitor",
+    "zoom": 1.06,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "boostStack",
+    "at": [
+     0.1,
+     1.4,
+     2.4,
+     3.4,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "n03-012",
+   "fx": [],
+   "face": "smug",
+   "hold": 0.0,
+   "gap": 0.25,
+   "cam": {
+    "focus": "center",
+    "zoom": 1.0,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "ichigeki"
+   }
+  },
+  {
+   "id": "n03-013",
+   "fx": [],
+   "face": "normal",
+   "pre": 1.2,
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.25,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "versus",
+    "label": "",
+    "a": {
+     "label": "1500発に偏る",
+     "value": "1500"
+    },
+    "b": {
+     "label": "4500発に偏る",
+     "value": "4500"
+    },
+    "sign": "⇔"
+   }
+  },
+  {
+   "id": "n03-014",
+   "fx": [],
+   "face": "happy",
+   "cam": {
+    "focus": "nagi",
+    "zoom": 1.2,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "recap"
+   }
+  },
+  {
+   "id": "n03-015",
+   "fx": [
+    {
+     "type": "deform",
+     "kind": "tilt",
+     "who": "baku",
+     "deg": 8,
+     "dur": "line"
+    }
+   ],
+   "face": "confused",
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.35,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "judge"
+   }
+  },
+  {
+   "id": "n03-016",
+   "fx": [],
+   "face": "smug",
+   "cam": {
+    "focus": "nagi",
+    "zoom": 1.3,
+    "mode": "snap"
+   },
+   "monitor": {
+    "type": "thumb"
+   }
+  },
+  {
+   "id": "n03-017",
+   "fx": [
+    {
+     "type": "deform",
+     "kind": "deflate",
+     "who": "baku",
+     "dur": "line",
+     "extra": 0.3
+    }
+   ],
+   "face": "despair",
+   "gap": 0.3,
+   "cam": {
+    "focus": "baku",
+    "zoom": 1.4,
+    "mode": "push"
+   },
+   "monitor": {
+    "type": "thumb",
+    "cont": true
+   }
+  }
+ ]
+}

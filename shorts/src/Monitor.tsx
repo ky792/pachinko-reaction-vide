@@ -1,6 +1,7 @@
 import React from 'react';
 import {interpolate, spring} from 'remotion';
 import {C, EN, JP, OUT, clamp, Monitor} from './theme';
+import {SHANFRO_PANELS, shanfroSounds} from './MonitorShanfro';
 
 // 研究所の大型分析モニター。panel の type ごとに中身を差し替える（新しい回は type を足すか、既存の type を数字だけ変えて使う）
 // f＝そのセリフが始まってからのフレーム、dur＝セリフの長さ、bigAt＝大きい数字を出すフレーム（セリフ開始からの相対）
@@ -644,7 +645,7 @@ const HoldLamps: React.FC<P> = ({m, f, dur}) => (
 );
 
 const PANELS: Record<string, React.FC<P>> = {hook: Hook, scan: Scan, icons: Icons, formula: Formula, steps: Steps, glitch: Glitch, clean: Clean,
-  qa: Qa, dist: Dist, versus: Versus, warn: Warn, balance: Balance, calc: Calc, cost: Cost, accum: Accum, border: Border, hold: HoldLamps};
+  qa: Qa, dist: Dist, versus: Versus, warn: Warn, balance: Balance, calc: Calc, cost: Cost, accum: Accum, border: Border, hold: HoldLamps, ...SHANFRO_PANELS};
 
 export const MonitorBody: React.FC<P> = (p) => {
   const Comp = PANELS[p.m.type];
@@ -654,6 +655,7 @@ export const MonitorBody: React.FC<P> = (p) => {
 
 // パネルの細かい動きに合わせた効果音（声ではない）。at はセリフ開始からのフレーム
 export const panelSounds = (m: Monitor, dur: number): {at: number; src: string; vol: number}[] => {
+  if (m.type in SHANFRO_PANELS) return shanfroSounds(m, dur);
   if (m.type === 'icons') return Array.from({length: m.count}, (_, i) => ({at: 6 + i * 3, src: 'pop', vol: 0.22}));
   if (m.type === 'formula') return [{at: Math.round(dur * 0.08), src: 'res', vol: 0.3}, {at: Math.round(dur * 0.38), src: 'res', vol: 0.3},
     {at: Math.round(dur * 0.38) + 4, src: 'pop', vol: 0.3}];

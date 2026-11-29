@@ -336,6 +336,30 @@ const Cta45: React.FC<{ep: Episode}> = ({ep}) => {
   const press = a > 24 && a < 31;
   const done = a >= 28;
   const ring = interpolate(a, [28, 44], [0, 1], clamp);
+  if (c.thumb) {
+    // 本編のサムネを大きく＋「詳しいスペック分析は関連動画へ！」（声なし）。右のボタン列・下の説明欄に掛からない範囲
+    const ts = spring({frame: a - 6, fps, config: {damping: 14}});
+    return (
+      <AbsoluteFill style={{background: C.navy}}>
+        <Img src={staticFile('bg/lab_v.jpg')} style={{position: 'absolute', inset: 0, width: 1080, height: 1920, opacity: 0.35}} />
+        <div style={{position: 'absolute', left: 40, right: 140, top: 330, textAlign: 'center', fontFamily: JP, fontWeight: 900, fontSize: 76, lineHeight: 1.25,
+          color: '#fff', WebkitTextStroke: `12px ${C.navy}`, paintOrder: 'stroke fill', opacity: s, translate: `0 ${(1 - s) * 40}px`}}>
+          {String(c.text ?? '詳しいスペック分析は\n関連動画へ！').split('\n').map((r: string, i: number) => (
+            <div key={i} style={i === 1 ? {color: C.orange} : undefined}>{r}</div>
+          ))}
+        </div>
+        <div style={{position: 'absolute', left: 40, top: 600, width: 860, height: 484, borderRadius: 18, overflow: 'hidden',
+          boxShadow: `0 0 0 8px #fff, 0 0 46px ${C.cyan}`, opacity: a < 6 ? 0 : ts, scale: `${interpolate(ts, [0, 1], [0.85, 1]) * (1 + a * 0.0006)}`}}>
+          <Img src={staticFile(c.thumb)} style={{width: 860, height: 484}} />
+        </div>
+        <div style={{position: 'absolute', left: 40, width: 860, top: 1130, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 22,
+          opacity: interpolate(a, [16, 24], [0, 1], clamp)}}>
+          <Img src={staticFile(c.icon ?? 'series/channel_icon.png')} style={{width: 96, height: 96, borderRadius: 999, boxShadow: '0 0 0 4px #fff'}} />
+          <div style={{fontFamily: JP, fontWeight: 900, fontSize: 54, color: '#fff'}}>{c.name ?? 'ナギバク研究所'}</div>
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{background: '#000', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 54}}>
       {/* チャンネルのアイコンと名前（ナギバク研究所） */}
