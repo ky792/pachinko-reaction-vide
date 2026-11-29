@@ -191,9 +191,9 @@ const BoostIn: React.FC<P> = ({m, f, fps}) => {
   const aB = m.cont ? 999 : f - at(m, 1, fps, 3.2);
   return (
     <>
-      <Head f={f}>RUSH中の大当たり</Head>
+      {aB < 0 && <Head f={f}>RUSH中の大当たり</Head>}
       <div style={{position: 'absolute', left: 60, top: 104, display: 'grid', gridTemplateColumns: 'repeat(20, 34px)', gap: 6,
-        opacity: aB >= 0 ? interpolate(aB, [0, 8], [1, 0.25], clamp) : 1}}>
+        opacity: aB >= 0 ? interpolate(aB, [0, 6], [1, 0], clamp) : 1}}>
         {Array.from({length: 100}, (_, i) => {
           const lit = i >= 98 && a2 >= 0;
           return <div key={i} style={{width: 34, height: 34, borderRadius: 6, background: lit ? GOLD : 'rgba(95,212,255,0.22)',
@@ -208,14 +208,14 @@ const BoostIn: React.FC<P> = ({m, f, fps}) => {
           <div style={{position: 'absolute', inset: 0}}>
             <div style={{position: 'absolute', inset: 0, background: '#fff', opacity: m.cont ? 0 : interpolate(aB, [0, 1, 6], [0, 0.6, 0], clamp)}} />
             {/* 実機の画面（超神ゲーBOOST突入） */}
-            <div style={{position: 'absolute', left: 256, top: 76, width: 460, height: 376, borderRadius: 14, overflow: 'hidden',
+            <div style={{position: 'absolute', left: 266, top: 40, width: 440, height: 360, borderRadius: 14, overflow: 'hidden',
               boxShadow: `0 0 0 5px ${GOLD}, 0 0 ${18 + 8 * Math.sin(f / 6)}px rgba(255,210,90,0.8)`,
               scale: `${interpolate(s, [0, 1], [1.6, 1]) * (1 + Math.sin(f / 9) * 0.01)}`, opacity: interpolate(aB, [0, 2], [0, 1], clamp)}}>
-              <Img src={staticFile(`${IMG}/boost_01.png`)} style={{width: 460, height: 376, objectFit: 'cover'}} />
+              <Img src={staticFile(`${IMG}/boost_01.png`)} style={{width: 440, height: 360, objectFit: 'cover'}} />
             </div>
-            <div style={{position: 'absolute', left: 0, right: 0, top: 476, display: 'flex', justifyContent: 'center', ...pop(aB - 4, fps)}}>
+            <div style={{position: 'absolute', left: 0, right: 0, top: 430, display: 'flex', justifyContent: 'center', ...pop(aB - 4, fps)}}>
               <div style={{padding: '4px 26px', borderRadius: 999, background: 'rgba(40,20,0,0.75)', border: `3px solid ${GOLD}`,
-                fontFamily: JP, fontWeight: 900, fontSize: 34, color: GOLD}}>超神ゲーBOOST　RUSH中の当たりの約2％</div>
+                fontFamily: JP, fontWeight: 900, fontSize: 44, color: GOLD}}>超神ゲーBOOST 約2％</div>
             </div>
             <PicCredit />
           </div>
