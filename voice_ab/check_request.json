@@ -1,1 +1,1 @@
-{"episode": "episodes/shanfro2", "model": "large-v3-turbo", "trim": true, "trim_only": ["01_gensaku-001", "02_kihon-006", "05_boost-011", "06_waku-008"]}
+{"episode": "episodes/shanfro2", "model": "large-v3-turbo", "trim": false}
