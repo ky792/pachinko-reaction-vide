@@ -35,9 +35,9 @@
   "text": "信頼解説する前から負けさすなや!"
  },
  "01_gensaku-001": {
-  "sha1": "9f6d76e701b52971a47921aa7c7c7db86159247b",
+  "sha1": "3101bd9b39e9314a1ab1ecbd4884bbb3f54994f9",
   "model": "large-v3-turbo",
-  "text": "い、サングリラ、クロンティア"
+  "text": "え?シャンガリラフランティア"
  },
  "01_gensaku-002": {
   "sha1": "02cca40f4b7672864af4f09f94402e845dbea061",
@@ -105,9 +105,9 @@
   "text": "それ以外はログインチャレンジで突入を決める"
  },
  "02_kihon-006": {
-  "sha1": "c3a31775a83693ff9d0ab1f250960fa2e2268800",
+  "sha1": "033c8851b1e9e3cd2fc60f92cc77f043e9da2ca1",
   "model": "large-v3-turbo",
-  "text": "でも3級引いて通常やとまだ何も始まってへん気すんねんな"
+  "text": "でも399引いて通常やとまだ何も始まってへん気すんねんな"
  },
  "02_kihon-007": {
   "sha1": "01ebecd1e81d3d4af02018ff478b2dcbf263df31",
@@ -235,9 +235,9 @@
   "text": "平均でも約7300個取れる"
  },
  "05_boost-011": {
-  "sha1": "f1b20818aeac9784cd812caf4ba7f3d03edf3ec2",
+  "sha1": "565712d7caba5d59b07a21c0ec4650650f3ee973",
   "model": "large-v3-turbo",
-  "text": "神ゲーヤン!神ゲーヤン!"
+  "text": "神ゲーやん!"
  },
  "05_boost-012": {
   "sha1": "1bc7c250691cf8fe19bbb24a134cef8d5f344d4c",
@@ -295,9 +295,9 @@
   "text": "あとイヤホンジャックもついた"
  },
  "06_waku-008": {
-  "sha1": "a1f9df494597cdd86672fda7dca40e1466f3c218",
+  "sha1": "2727106205f74dfc073dcef43f059ba6d972eb25",
   "model": "large-v3-turbo",
-  "text": "隣のサキバレ機関で住むのはありがたいなぁ"
+  "text": "隣の先晴れ機関で住むのはありがたいな"
  },
  "06_waku-009": {
   "sha1": "dbe41f66161513e5aa7cab48a6d3f31e033c192e",
