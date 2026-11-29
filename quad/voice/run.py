@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[2]
 def main():
     rq = json.load(open(sys.argv[1], encoding="utf-8"))
     cid, repo = sys.argv[2], Path(sys.argv[3]).resolve()
+    if cid not in rq["characters"]:
+        print("この回は", cid, "なし"); return
     ch = rq["characters"][cid]
     out = ROOT / "quad" / "voice" / "candidates" / cid
     out.mkdir(parents=True, exist_ok=True)
