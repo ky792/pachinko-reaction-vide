@@ -3,7 +3,7 @@
 ナギバク制作に関わるAI（Claude・Claude Code・Codex・ChatGPT）はこの内容に従う。
 ここにない設定は推測で決めず、ここと矛盾する指示が来たら確認する。追加・変更の手順は memory/README.md。
 
-最終更新：2026-11-22T03:50:43+09:00　件数：33　未解決の矛盾：0
+最終更新：2026-11-29T11:18:15+09:00　件数：34　未解決の矛盾：0
 
 ## キャラ設定
 
@@ -29,6 +29,7 @@
 
 ## 制作方針
 
+- {"category":"decision","text":"今は完成度より本数を優先して出す方針。（2026-11-29・memo:claude-202611230221.md・`production.8e5dbbea`）
 - 企業案件も狙うので、台本でメーカー等をあまり下げず敵を作らない（2026-10-26・claude-chat・`script.no_enemies`）
 - 昔の台は今の基準と照らし合わせて語る（今は1/399が普通なので初代の1/397を「重い」と言わない）（2026-10-21・CLAUDE.md（feat/kyu001-voice）・`script.history_context`）
 - 公開時期で古くなる言い回し（初日取れるかな・導入予定・今の新台など）は使わない（2026-10-21・CLAUDE.md（feat/kyu001-voice）・`script.no_timely_phrases`）
