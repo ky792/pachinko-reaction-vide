@@ -1,6 +1,6 @@
 @chapter 03 RUSHの中身
 @show flow:rush
-ナギ: RUSHは1/98を134回転のST。
+ナギ: 《RUSH|ラッシュ》は1/98を134回転のST。
 ナギ: 継続率は約75%だね。
 @show bar:rushhit
 ナギ: 振り分けは1500個と4500個がほぼ半々。
