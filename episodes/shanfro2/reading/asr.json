@@ -35,9 +35,9 @@
   "text": "信頼解説する前から負けさすなや!"
  },
  "01_gensaku-001": {
-  "sha1": "d4f42307d6c26ebae26c5aa321607c301348fa72",
+  "sha1": "9f6d76e701b52971a47921aa7c7c7db86159247b",
   "model": "large-v3-turbo",
-  "text": "い?サングリラフロンティア…"
+  "text": "い、サングリラ、クロンティア"
  },
  "01_gensaku-002": {
   "sha1": "02cca40f4b7672864af4f09f94402e845dbea061",
@@ -45,9 +45,9 @@
   "text": "2026年12月デビューのサミーのスマパチだね"
  },
  "01_gensaku-003": {
-  "sha1": "6cb3d8d8ab0a01fa8fd96bf671ac9e85d2126c06",
+  "sha1": "029d5513b017d330b88263047f28f1683b019823",
   "model": "large-v3-turbo",
-  "text": "鳥のかぶりもんした、半裸の兄ちゃんのやつやろ?"
+  "text": "鳥のかぶりもんした、ハンラの兄ちゃんのやつやろ?"
  },
  "01_gensaku-004": {
   "sha1": "ef1ef4fd88638c139937bca6ecf423adda6e2d5a",
@@ -65,9 +65,9 @@
   "text": "本命のリーチは上左衛門やろ"
  },
  "01_gensaku-007": {
-  "sha1": "ee77bebf67d469c6d287009bcad31d76504e73f4",
+  "sha1": "6f802cb3e7b85d7979e35cd05fadbae0fb3bb090",
   "model": "large-v3-turbo",
-  "text": "あれ弱かったらうちオプルで"
+  "text": "あれ弱かったらうち怒るで"
  },
  "01_gensaku-008": {
   "sha1": "93b8ca3e1fe738d256213b5eee3844cfd3b96b42",
@@ -80,7 +80,7 @@
   "text": "うちらは釘悪かったら帰るからな"
  },
  "02_kihon-001": {
-  "sha1": "be4641056b0694a5bbd2303e75af80deee5fb2c9",
+  "sha1": "27a1faa1f07c922d894ced59650f015456cba244",
   "model": "large-v3-turbo",
   "text": "図柄揃いは399分の1ラッシュ突入は約54%"
  },
@@ -95,24 +95,24 @@
   "text": "通常でも1500あるのはええな"
  },
  "02_kihon-004": {
-  "sha1": "dabb7b1ad770897dfa8f50078bc5dedba9d4374e",
+  "sha1": "abfb0b47575e0a4543e794bab853db71d18fa16b",
   "model": "large-v3-turbo",
   "text": "七揃いならチョクラッシュ"
  },
  "02_kihon-005": {
-  "sha1": "d951f83b4279390401364afaf20395c173e00728",
+  "sha1": "422dd9686d49338cf312a9e048224e54eec7ae86",
   "model": "large-v3-turbo",
   "text": "それ以外はログインチャレンジで突入を決める"
  },
  "02_kihon-006": {
-  "sha1": "a9fde28b4d479fb5ad82b7852a5397a3a8db52ed",
+  "sha1": "c3a31775a83693ff9d0ab1f250960fa2e2268800",
   "model": "large-v3-turbo",
-  "text": "でも390引いて通常やとまだ何も始まってへん気すんねんな"
+  "text": "でも3級引いて通常やとまだ何も始まってへん気すんねんな"
  },
  "02_kihon-007": {
-  "sha1": "6c68f6a0c6f513117bd52702ab82a7c872318153",
+  "sha1": "01ebecd1e81d3d4af02018ff478b2dcbf263df31",
   "model": "large-v3-turbo",
-  "text": "当たったばかりなのに次の399も話してる"
+  "text": "当たったばかりなのに次の399の話してる"
  },
  "02_kihon-008": {
   "sha1": "7924ba579adbce7499e1b1d90b75a879c62cea17",
@@ -120,7 +120,7 @@
   "text": "考えたないわ"
  },
  "03_rush-001": {
-  "sha1": "4287805d0d4571b76c3063a6b772ca9c67d48228",
+  "sha1": "b1c51357bf168ec210df477b37122c43fd896544",
   "model": "large-v3-turbo",
   "text": "ダッシュは98分の1を134回転のST。"
  },
@@ -190,9 +190,9 @@
   "text": "ここからが超神ゲープースト"
  },
  "05_boost-002": {
-  "sha1": "bbb7f0e30befce272860eb316e9d4757a99d5e92",
+  "sha1": "c1de70bab1325763df4f084cc2d65093a4dd4494",
   "model": "large-v3-turbo",
-  "text": "脱出中のあたりの約2%で発動する"
+  "text": "ダッシュ中のあたりの約2%で発動する"
  },
  "05_boost-003": {
   "sha1": "e0c0b551a422af83ec1f1da68a0b5bdf62593729",
@@ -235,9 +235,9 @@
   "text": "平均でも約7300個取れる"
  },
  "05_boost-011": {
-  "sha1": "565712d7caba5d59b07a21c0ec4650650f3ee973",
+  "sha1": "f1b20818aeac9784cd812caf4ba7f3d03edf3ec2",
   "model": "large-v3-turbo",
-  "text": "神ゲーやん"
+  "text": "神ゲーヤン!神ゲーヤン!"
  },
  "05_boost-012": {
   "sha1": "1bc7c250691cf8fe19bbb24a134cef8d5f344d4c",
@@ -250,7 +250,7 @@
   "text": "ウナ先発もくれるやつに厳しくする理由ないやろ"
  },
  "05_boost-014": {
-  "sha1": "193cc0a79dd0692e50a3e7ccb63489746eea6278",
+  "sha1": "234bb4d043b63bfa7b4b5b1f86ed6a072aa67b5f",
   "model": "large-v3-turbo",
   "text": "ダッシュ18回に1回くらいしか入らないけどね"
  },
@@ -260,9 +260,9 @@
   "text": "くっそゲーやん!"
  },
  "06_waku-001": {
-  "sha1": "c5530158581f5d491a8a2bfe783198b2ef6ada5b",
+  "sha1": "79634f75bd5cfae569bdb25a6c58d07695ba8954",
   "model": "large-v3-turbo",
-  "text": "状態はサミーの新しいアクセル枠"
+  "text": "筐体はサミーの新しいアクセル枠"
  },
  "06_waku-002": {
   "sha1": "8e5cdfcac8c6d106900c589aa128b5071a883bf8",
@@ -270,9 +270,9 @@
   "text": "この台が第1弾だね"
  },
  "06_waku-003": {
-  "sha1": "b474d73e3325fecba6dee1f192c9631344c80819",
+  "sha1": "ab575b4946967dfd45b29ddebc2a61498889a675",
   "model": "large-v3-turbo",
-  "text": "押す、効く、振動の3つが入ったアクセルギア。"
+  "text": "押す、効く、振動の3つが入ったアクセル、ギア"
  },
  "06_waku-004": {
   "sha1": "a5fc585fe609fc1d594ce5b632c910d8f08d55f9",
@@ -295,9 +295,9 @@
   "text": "あとイヤホンジャックもついた"
  },
  "06_waku-008": {
-  "sha1": "039df99976e887a86d3470f64a06dfbd8be3cf5f",
+  "sha1": "a1f9df494597cdd86672fda7dca40e1466f3c218",
   "model": "large-v3-turbo",
-  "text": "隣の先ばれ、帰還で済むのはありがたいな"
+  "text": "隣のサキバレ機関で住むのはありがたいなぁ"
  },
  "06_waku-009": {
   "sha1": "dbe41f66161513e5aa7cab48a6d3f31e033c192e",
@@ -310,9 +310,9 @@
   "text": "隣ばっかりなるからな"
  },
  "07_enshutsu-001": {
-  "sha1": "f7aa2fea056fc914454681773c79c5b60e0214a5",
+  "sha1": "f84a228c3e8042fc1f5ad846799b527ff70ad6a7",
   "model": "large-v3-turbo",
-  "text": "予想通り本命はウェザイモン"
+  "text": "予想通り婚姻は上左衛門"
  },
  "07_enshutsu-002": {
   "sha1": "ac92fd7f8084d8ef5a0761435a8e0703e64a0df7",
@@ -320,7 +320,7 @@
   "text": "ナンパー"
  },
  "07_enshutsu-003": {
-  "sha1": "565768c62e67140624ada575391997d140aff244",
+  "sha1": "fe83c21ab30736fec2af0ddd48e326b668886d68",
   "model": "large-v3-turbo",
   "text": "上左衛門スペシャルは約86%"
  },
@@ -340,9 +340,9 @@
   "text": "外れたらあるんだ"
  },
  "07_enshutsu-007": {
-  "sha1": "9e9b3930f9b33d0fa56a891b64da586d89da163e",
+  "sha1": "7209d3718429161647596ef4dd7ea085b2771096",
   "model": "large-v3-turbo",
-  "text": "リュカオンスペシャルは約66%"
+  "text": "リュカオンスペシャル早く66%"
  },
  "07_enshutsu-008": {
   "sha1": "d1cd2be5a11b3ceffc442dc7b43c8f5845021416",
@@ -365,9 +365,9 @@
   "text": "うちは九州やな無駄に期待してないねん"
  },
  "07_enshutsu-012": {
-  "sha1": "695e1e586d0b3b6cf4b92b499a6beafcda5118a1",
+  "sha1": "3ec0affe72b15b50d680ff66a8bd6467917b359b",
   "model": "large-v3-turbo",
-  "text": "脱出にも髪毛ランプっていう告知があるよ"
+  "text": "脱出中にも髪毛ランプっていう告知があるよ"
  },
  "07_enshutsu-013": {
   "sha1": "33c61cea8b2188e9a23544d42d013ed0e1122e5d",
@@ -385,14 +385,14 @@
   "text": "通常時は早当たれ右は終わるな別や!"
  },
  "08_matome-001": {
-  "sha1": "d207a00ff8c40dd85e9c78dcea9dd359cb974283",
+  "sha1": "54f7775563bb699dd7f8a68020e3c7de739ef594",
   "model": "large-v3-turbo",
-  "text": "図柄揃いは399分の1初当たりは1500個"
+  "text": "図柄揃いは3級9分の1、初当たりは1500個。"
  },
  "08_matome-002": {
-  "sha1": "5e233bce0e6af04569343553e135706af7c47a49",
+  "sha1": "9a75d28d8051916d5761244d90d024970315493e",
   "model": "large-v3-turbo",
-  "text": "脱出突入は約54%"
+  "text": "ダッシュ突入は約54%"
  },
  "08_matome-003": {
   "sha1": "1bee5b046360a750f55a46426d655ea3f9f1677c",
