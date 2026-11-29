@@ -1,6 +1,6 @@
 {
  "episode": "episodes/_probe_n453",
  "model": "large-v3-turbo",
- "trim": false,
- "_run": "probe-013"
+ "trim": true,
+ "_run": "probe-2"
 }
