@@ -1,6 +1,6 @@
 {
  "_note": "QUAD（クアッド）キャラボイス候補。ナギバクとは別管理。参照音声なし（キャプションのみ）で声を作る。run2はレンだけ6パターン",
- "_run": 6,
+ "_run": 7,
  "characters": {
   "rei": {
    "name": "九条レイ",
@@ -13,33 +13,23 @@
    ],
    "variants": [
     {
-     "name": "r3_1参照_s301",
+     "name": "r4_参照-2半音_s301",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft.m4a",
-     "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
+     "ref": "quad/voice/cast/rei/ref_draft_m2.m4a",
+     "caption": "10代後半の女性。低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
      "extra": [
       "--seed",
       "301"
      ]
     },
     {
-     "name": "r3_1参照_s7",
+     "name": "r4_参照-3半音_s301",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft.m4a",
-     "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
+     "ref": "quad/voice/cast/rei/ref_draft_m3.m4a",
+     "caption": "10代後半の女性。低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
      "extra": [
       "--seed",
-      "7"
-     ]
-    },
-    {
-     "name": "r3_1参照_s19",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft.m4a",
-     "caption": "10代後半の女性。やや低めで凛とした声。発音が明瞭で歯切れがよく、落ち着いて自信のある話し方。感情は抑えめだが冷たすぎない。",
-     "extra": [
-      "--seed",
-      "19"
+      "301"
      ]
     }
    ]
