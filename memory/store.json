@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22T03:50:43+09:00",
+ "updated": "2026-11-29T11:18:03+09:00",
  "entries": {
   "nagi.base": {
    "key": "nagi.base",
@@ -855,6 +855,58 @@
       "surface": "claude-chat",
       "date": "2026-10-29",
       "quote": "1本に時間をかけすぎず、やりながら改善する本数重視"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "correction.2eecf5b7": {
+   "key": "correction.2eecf5b7",
+   "category": "correction",
+   "subject": "小オチと大オチ",
+   "value": "小オチで使ったネタを大オチで繰り返さない。小オチをフリにして、大オチは別の角度（キャラの日常・世界観・その回の設定）でウィットを効かせてひねる",
+   "status": "confirmed",
+   "created": "2026-11-29T11:18:03+09:00",
+   "updated": "2026-11-29T11:18:03+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "小オチをフリにしてるなら大オチはもっとウィットに富ませなアカン"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "小オチで使ったネタを大オチで繰り返さない。小オチをフリにして、大オチは別の角度（キャラの日常・世界観・その回の設定）でウィットを効かせてひねる",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "小オチをフリにしてるなら大オチはもっとウィットに富ませなアカン"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "character.9efe3a70": {
+   "key": "character.9efe3a70",
+   "category": "character",
+   "subject": "バクの研究サボり",
+   "value": "バクは研究をサボりがち（休憩室で喋っていただけ、など）。オチのネタに使える",
+   "status": "confirmed",
+   "created": "2026-11-29T11:18:03+09:00",
+   "updated": "2026-11-29T11:18:03+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "バクの研究サボりとかそっち系でいいんちゃう"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクは研究をサボりがち（休憩室で喋っていただけ、など）。オチのネタに使える",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "バクの研究サボりとかそっち系でいいんちゃう"
      },
      "change": "created"
     }
