@@ -15,8 +15,8 @@
   "seconds": 45,
   "lead": 0.3,
   "tail": 0.3,
-  "max_tempo": 1.03,
-  "hold_target": 0.2
+  "max_tempo": 1.0,
+  "hold_target": 0.4
  },
  "timer_end_fx": [
   {
@@ -144,7 +144,7 @@
    "fx": [],
    "face": "normal",
    "tap": true,
-   "hold": 0.15,
+   "hold": 0.1,
    "cam": {
     "focus": "monitor",
     "zoom": 1.05,
@@ -154,8 +154,8 @@
     "type": "specs",
     "at": [
      0.05,
-     3.59,
-     7.0
+     3.9,
+     7.15
     ]
    }
   },
@@ -164,8 +164,8 @@
    "fx": [],
    "face": "normal",
    "tap": true,
-   "hold": 0.25,
-   "gap": 0.15,
+   "hold": 0.35,
+   "gap": 0.2,
    "cam": {
     "focus": "monitor",
     "zoom": 1.07,
@@ -174,7 +174,7 @@
    "monitor": {
     "type": "split",
     "big": "4500発以上",
-    "big_at_end": 2.2,
+    "big_at_end": 1.9,
     "big_at_end_only": true
    },
    "react": {
@@ -187,8 +187,8 @@
    "id": "n03-008",
    "fx": [],
    "face": "surprised",
-   "hold": 0.15,
-   "gap": 0.2,
+   "hold": 0.1,
+   "gap": 0.25,
    "cam": {
     "focus": "baku",
     "zoom": 1.2,
@@ -203,7 +203,7 @@
    "fx": [
     {
      "type": "flash",
-     "at": 3.88,
+     "at": 3.48,
      "dur": 0.25,
      "color": "#fff2c0",
      "op": 0.55
@@ -211,14 +211,14 @@
     {
      "type": "shake",
      "amp": 8,
-     "at": 3.88,
+     "at": 3.48,
      "dur": 0.3
     }
    ],
    "face": "normal",
    "tap": true,
-   "hold": 0.15,
-   "gap": 0.2,
+   "hold": 0.3,
+   "gap": 0.25,
    "cam": {
     "focus": "monitor",
     "zoom": 1.08,
@@ -227,8 +227,8 @@
    "monitor": {
     "type": "boostIn",
     "at": [
-     2.9,
-     3.88
+     2.3,
+     3.48
     ]
    }
   },
@@ -250,7 +250,7 @@
     }
    ],
    "face": "surprised",
-   "gap": 0.12,
+   "gap": 0.15,
    "cam": {
     "focus": "baku",
     "zoom": 1.4,
@@ -266,8 +266,8 @@
    "fx": [],
    "face": "normal",
    "tap": true,
-   "hold": 0.3,
-   "gap": 0.2,
+   "hold": 0.35,
+   "gap": 0.25,
    "cam": {
     "focus": "monitor",
     "zoom": 1.06,
@@ -277,10 +277,10 @@
     "type": "boostStack",
     "at": [
      0.05,
-     2.13,
-     3.38,
-     4.51,
-     7.37
+     2.07,
+     3.3,
+     4.46,
+     7.17
     ]
    }
   },
@@ -288,8 +288,8 @@
    "id": "n03-012",
    "fx": [],
    "face": "smug",
-   "hold": 0.0,
-   "gap": 0.2,
+   "hold": 0,
+   "gap": 0.25,
    "cam": {
     "focus": "center",
     "zoom": 1.0,
