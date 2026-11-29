@@ -2628,7 +2628,7 @@
   {
    "surface": "全日遊連",
    "yomi": "ゼンニチユウレン",
-   "cat": "用語",
+   "cat": "団体",
    "status": "ok",
    "note": "ニュース第7回"
   },
@@ -3341,6 +3341,16 @@
    "for": "baku",
    "action": "バク：送る前に 研究所 → ケンキュウジョ",
    "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-11-30",
+   "surface": "全日遊連",
+   "yomi": "ゼンニチユウレン",
+   "heard": "ゼンジツユウレン",
+   "line": "news07:02_keii-001",
+   "for": "nagi",
+   "action": "ナギ：ユーザー辞書 全日遊連 → ゼンニチユウレン（アクセント 5）",
+   "note": "ニュース第7回"
   }
  ],
  "aivis_words": [
@@ -3600,6 +3610,15 @@
    "surface": "実地調査",
    "pronunciation": "ジッチチョウサ",
    "accent_type": 4,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "全日遊連",
+   "pronunciation": "ゼンニチユウレン",
+   "accent_type": 5,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",
