@@ -10,23 +10,8 @@
  "speed": 0.95,
  "intonation": 0.65,
  "kana_only": false,
- "_run": 13,
+ "_run": 14,
  "only": [
-  "01_gensaku-001",
-  "02_kihon-001",
-  "02_kihon-004",
-  "02_kihon-005",
-  "02_kihon-007",
-  "03_rush-001",
-  "05_boost-002",
-  "05_boost-014",
-  "06_waku-001",
-  "06_waku-003",
-  "07_enshutsu-001",
-  "07_enshutsu-003",
-  "07_enshutsu-007",
-  "07_enshutsu-012",
-  "08_matome-001",
-  "08_matome-002"
+  "01_gensaku-001"
  ]
 }
