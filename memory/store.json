@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22T03:50:43+09:00",
+ "updated": "2026-11-29T11:17:55+09:00",
  "entries": {
   "nagi.base": {
    "key": "nagi.base",
@@ -859,7 +859,72 @@
      "change": "created"
     }
    ]
+  },
+  "production.2e06a12d": {
+   "key": "production.2e06a12d",
+   "category": "production",
+   "subject": "言い直しの蓄積",
+   "value": "ユーザーが指摘した声の崩れ・読み間違い・細かい言い直しは、直したら必ず記録して蓄積し、次の回からは声を作る前に避ける（リポジトリの voice/tts_pitfalls.json に登録し、precheck で事前に警告）",
+   "status": "confirmed",
+   "created": "2026-11-29T11:17:55+09:00",
+   "updated": "2026-11-29T11:17:55+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "こういう細かい言い直しもメモしとってな、だんだん蓄積されていって修正が少なくなる"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "ユーザーが指摘した声の崩れ・読み間違い・細かい言い直しは、直したら必ず記録して蓄積し、次の回からは声を作る前に避ける（リポジトリの voice/tts_pitfalls.json に登録し、precheck で事前に警告）",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "こういう細かい言い直しもメモしとってな、だんだん蓄積されていって修正が少なくなる"
+     },
+     "change": "created"
+    }
+   ]
+  },
+  "baku.voice": {
+   "key": "baku.voice",
+   "category": "correction",
+   "subject": "バクの「ちょっと」",
+   "value": "バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える",
+   "status": "confirmed",
+   "created": "2026-11-29T11:17:55+09:00",
+   "updated": "2026-11-29T11:17:55+09:00",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "最初、ちょっっツになってるで"
+   },
+   "history": [
+    {
+     "date": "2026-11-29",
+     "value": "バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える",
+     "source": {
+      "surface": "claude",
+      "date": "2026-11-29",
+      "quote": "最初、ちょっっツになってるで"
+     },
+     "change": "created"
+    }
+   ]
   }
  },
- "conflicts": []
+ "conflicts": [
+  {
+   "key": "baku.voice",
+   "current": "バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える",
+   "proposed": "バクの短い一言（「即クビ。」「甘い。」「いや。」など）は最後に台本にない声が付きやすいので、一文足して長くする",
+   "source": {
+    "surface": "claude",
+    "date": "2026-11-29",
+    "quote": "あとなんか「チュー」みたいなセリフあったやろハルシネーションや"
+   },
+   "category": "correction",
+   "noted": "2026-11-29T11:17:55+09:00"
+  }
+ ]
 }

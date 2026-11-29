@@ -3,7 +3,7 @@
 ナギバク制作に関わるAI（Claude・Claude Code・Codex・ChatGPT）はこの内容に従う。
 ここにない設定は推測で決めず、ここと矛盾する指示が来たら確認する。追加・変更の手順は memory/README.md。
 
-最終更新：2026-11-22T03:50:43+09:00　件数：33　未解決の矛盾：0
+最終更新：2026-11-29T11:17:55+09:00　件数：35　未解決の矛盾：1
 
 ## キャラ設定
 
@@ -34,6 +34,7 @@
 - 公開時期で古くなる言い回し（初日取れるかな・導入予定・今の新台など）は使わない（2026-10-21・CLAUDE.md（feat/kyu001-voice）・`script.no_timely_phrases`）
 - 1本に時間をかけすぎず、やりながら改善する本数重視（2026-10-29・claude-chat・`workflow.volume`）
 - キャラの表情素材など過去に渡した素材を、再度用意するよう頼まない（2026-11-21・claude-chat・`assets.no_reask`）
+- ユーザーが指摘した声の崩れ・読み間違い・細かい言い直しは、直したら必ず記録して蓄積し、次の回からは声を作る前に避ける（リポジトリの voice/tts_pitfalls.json に登録し、precheck で事前に警告）（2026-11-29・claude・`production.2e06a12d`）
 - 台本の書き直し・声の作り直し・演出・書き出しは承認を待たずに最後まで進め、できたものを見せる（公開・削除などはしない）（2026-10-22・CLAUDE.md（feat/kyu001-voice）・`workflow.less_confirm`）
 - キャラの声は台本どおりのTTS音声だけを使い、台本にない声（叫び・笑い・相づち等）は入れない。書き出し前に全行を文字起こしで照合し、合格した声だけを使う（2026-11-22・claude-chat・`voice.hallucination`）
 
@@ -41,6 +42,7 @@
 
 - お金・決済・換金の言葉は正確に。章をキャラの教訓で締めない（2026-11-05・docs/NAGIBAKU_LESSONS.md（feat/kyu001-voice）・`script.money_words`）
 - 「負けた」場面でバクを笑っているように見せない（号泣・笑いすぎの絵は使わず、あたふた・涙目）（2026-11-22・claude-chat・`kyu.ochi_face`）
+- バクの声（Irodori）は「ちょっと」の促音が「ちょっっツ」と崩れるので、バクの台詞では「ちょっと」を使わず言い換える（2026-11-29・claude・`baku.voice`）
 - ホールの設備と打ち手の動きは、今のホールで実際にどうなっているかから書く。もっともらしい便利さ・不便さを想像で作らない（2026-11-05・docs/NAGIBAKU_LESSONS.md（feat/kyu001-voice）・`script.hall_reality`）
 - 整理できる疑問と視聴者が知りたい疑問は別。打っている人が気にしているかで企画を選ぶ。タイトルは口に出して気持ちいい言葉にする（2026-11-05・docs/NAGIBAKU_LESSONS.md（feat/kyu001-voice）・`script.real_questions`）
 - 打ち手らしい会話にする（俗っぽくてよい）。作り物っぽい台詞はNG（2026-10-23・claude-chat・`script.natural_talk`）
