@@ -43,7 +43,7 @@ jobs:
         run: |
           D=quad/voice/candidates/${{ matrix.character }}
           [ -d "$D" ] || exit 0
-          find "$D" -name '*.wav' | while read f; do ffmpeg -v error -y -i "$f" -c:a aac -b:a 128k "${f%.wav}.m4a" && rm "$f"; done
+          find "$D" -name '*.wav' | while read f; do ffmpeg -nostdin -v error -y -i "$f" -c:a aac -b:a 128k "${f%.wav}.m4a" && rm "$f"; done
           sed -i 's/\.wav"/.m4a"/g' "$D"/*.json 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
