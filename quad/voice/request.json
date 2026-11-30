@@ -1,6 +1,6 @@
 {
  "_note": "QUAD（クアッド）キャラボイス候補。ナギバクとは別管理。参照音声なし（キャプションのみ）で声を作る。run2はレンだけ6パターン",
- "_run": 10,
+ "_run": 11,
  "characters": {
   "shion": {
    "name": "御影シオン",
@@ -13,9 +13,9 @@
    ],
    "variants": [
     {
-     "name": "r3_3参照_s527",
+     "name": "r4_1参照＋3の話し方_s527",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/shion/ref_draft.m4a",
+     "ref": "quad/voice/cast/shion/ref_draft_v1.m4a",
      "caption": "知的で爽やかな若い男性。中音で澄んだ柔らかい声。話し方は穏やかだが、知識を話すときは生き生きと少し早口になる。",
      "extra": [
       "--seed",
@@ -23,9 +23,9 @@
      ]
     },
     {
-     "name": "r3_3参照_s7",
+     "name": "r4_1参照＋3の話し方_s7",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/shion/ref_draft.m4a",
+     "ref": "quad/voice/cast/shion/ref_draft_v1.m4a",
      "caption": "知的で爽やかな若い男性。中音で澄んだ柔らかい声。話し方は穏やかだが、知識を話すときは生き生きと少し早口になる。",
      "extra": [
       "--seed",
@@ -33,13 +33,13 @@
      ]
     },
     {
-     "name": "r3_3参照_s19",
+     "name": "r4_1参照＋1の指定_s501",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/shion/ref_draft.m4a",
-     "caption": "知的で爽やかな若い男性。中音で澄んだ柔らかい声。話し方は穏やかだが、知識を話すときは生き生きと少し早口になる。",
+     "ref": "quad/voice/cast/shion/ref_draft_v1.m4a",
+     "caption": "10代後半の男性。温かみのある柔らかい中音の声で、穏やかにゆっくり、包み込むように優しく話す。好きな話題では少し楽しそうになる。",
      "extra": [
       "--seed",
-      "19"
+      "501"
      ]
     }
    ]
