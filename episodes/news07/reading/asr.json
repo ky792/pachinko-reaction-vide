@@ -1,0 +1,372 @@
+{
+ "01_hairi-001": {
+  "sha1": "112fc4b0ed994e4c78c06458daa4ae80728a2bd6",
+  "model": "large-v3-turbo",
+  "text": "視聴者の皆さんこんばんは"
+ },
+ "01_hairi-002": {
+  "sha1": "e92eb5d80853ab9e3fba53b0096cd4e0152d1d89",
+  "model": "large-v3-turbo",
+  "text": "パチンコ店の景品の値段の上限上げてほしいって業界が警察庁にお願いしたらしいで"
+ },
+ "01_hairi-003": {
+  "sha1": "c4a1ce9edc086bca69b7092ecee60d7d2a8cce43",
+  "model": "large-v3-turbo",
+  "text": "2026年10月26日、コールの協会団体4つが警察庁に3つの要望を出した。"
+ },
+ "01_hairi-004": {
+  "sha1": "cb7b5e1ecaf4fa6808c7536a61afc1d59de8fa36",
+  "model": "large-v3-turbo",
+  "text": "その一つは商品の値段の上限の引き上げ今は9600円に消費税を足した額まで"
+ },
+ "01_hairi-005": {
+  "sha1": "f6017e8b29ed173eb19c796934583f70470ddbc7",
+  "model": "large-v3-turbo",
+  "text": "え?景品ってそんな上限あったん?カウンターで見るのお菓子と洗剤ばっかりやけど"
+ },
+ "01_hairi-006": {
+  "sha1": "0cea6412aa9f2137183d34febd98fec959842997",
+  "model": "large-v3-turbo",
+  "text": "そう、商品は一個ずつ、この額を超えちゃいけない決まり。"
+ },
+ "01_hairi-007": {
+  "sha1": "4f72e5b98413fd5f91286299ed6e258804e55187",
+  "model": "large-v3-turbo",
+  "text": "問いは2つそもそもなんで景品に上限があるんか"
+ },
+ "01_hairi-008": {
+  "sha1": "19fc454e2bab411cab3fd7fd70bef56aa51a4165",
+  "model": "large-v3-turbo",
+  "text": "ほんで上限が上がったらうちら内側に何が変わるんか"
+ },
+ "01_hairi-009": {
+  "sha1": "82c2d3a7d0cac50937b8b2e461ade1c0663fd88b",
+  "model": "large-v3-turbo",
+  "text": "教会紙の記事と前に国へ出された提案への警察庁の回答をもとに整理していく"
+ },
+ "02_keii-001": {
+  "sha1": "b64eeb214072c231ffe6afcd8f817f94649d7bb2",
+  "model": "large-v3-turbo",
+  "text": "話の始まりは、2026年7月、前日幽連が加盟するホールから警察庁への要望を集めた。"
+ },
+ "02_keii-002": {
+  "sha1": "857865a6fdd4b1a852481422b76f0c2cda6658ee",
+  "model": "large-v3-turbo",
+  "text": "特価が上がってるのに、商品の上限は長いこと背置きって声が多かったらしい。"
+ },
+ "02_keii-003": {
+  "sha1": "7d770a5c4a19224678a25153c9eb73b4516ab86d",
+  "model": "large-v3-turbo",
+  "text": "そらそうやわお菓子も洗剤も毎年じわじわ高鳴ってるもん"
+ },
+ "02_keii-004": {
+  "sha1": "3e01659eecd64f9f7ca96a70c7c0ce428d60e399",
+  "model": "large-v3-turbo",
+  "text": "その時はユエンパチンコと20Sロットの貸し玉の料金を見直す話も出てた"
+ },
+ "02_keii-005": {
+  "sha1": "2d56eaeffa60d1528c43b5c9575ae7235359d243",
+  "model": "large-v3-turbo",
+  "text": "貸玉の値上げは勘弁してや1000円で回る数が減ってまうやん"
+ },
+ "02_keii-006": {
+  "sha1": "fc319ba26e161517e19781842ddb647c66e498b9",
+  "model": "large-v3-turbo",
+  "text": "教会団体も打つ人の負担が増えるから慎重にって言ってた"
+ },
+ "02_keii-007": {
+  "sha1": "996fe433507a55aa455b5deada19fef611008986",
+  "model": "large-v3-turbo",
+  "text": "最後に出した要望は3つ1つ、商品の値段の上限の引き上げ"
+ },
+ "02_keii-008": {
+  "sha1": "d6f9819a4d395ebd1da27a4ecd16779a22bc6029",
+  "model": "large-v3-turbo",
+  "text": "2つ、商品の交換のオンライン化。3つ、デジタルの商品。"
+ },
+ "02_keii-009": {
+  "sha1": "b8a46bb0664a2dec85ea397252d1fba493a85632",
+  "model": "large-v3-turbo",
+  "text": "かし玉の話は入ってへんのやなそれはひと安心やわ"
+ },
+ "02_keii-010": {
+  "sha1": "e87b81b82a21e395ddc3d26e21781dfb93a16230",
+  "model": "large-v3-turbo",
+  "text": "そう、3つとも出す商品の方の話"
+ },
+ "02_keii-011": {
+  "sha1": "d93ea8c20f6a2036858f633bbe646b6dbfab0d33",
+  "model": "large-v3-turbo",
+  "text": "え?増減はなんぼにしてくれって言うたん?"
+ },
+ "02_keii-012": {
+  "sha1": "fe378e5736c7121384a4ba23896b027d11dfb554",
+  "model": "large-v3-turbo",
+  "text": "具体的な金額は出してない 例えばテレビゲームのような商品を出せるようにしてほしいって伝えたらしい"
+ },
+ "02_keii-013": {
+  "sha1": "0d2fe9aad766afeecdfce4bac0a65e7ebdc8f840",
+  "model": "large-v3-turbo",
+  "text": "ゲーム機が景品カウンターに並ぶんかそれは一回見てみたいわ"
+ },
+ "02_keii-014": {
+  "sha1": "6701e964afd5cd1839b931899bfcfd776a1741c0",
+  "model": "large-v3-turbo",
+  "text": "ただ、2026年11月20日の時点で警察庁からの返事はまだ、話し合いも始まってないって。"
+ },
+ "02_keii-015": {
+  "sha1": "b8e837c3f75a9248283f6e4b86a8db8ff4c59900",
+  "model": "large-v3-turbo",
+  "text": "なんや出しただけで止まってるんかい"
+ },
+ "03_riyuu-001": {
+  "sha1": "e2192e42981a97f9402e3182d7e210626f5a60aa",
+  "model": "large-v3-turbo",
+  "text": "そもそもなんで景品に上限なんかあるん?"
+ },
+ "03_riyuu-002": {
+  "sha1": "d92891c1ec87d6c4efbc700e44a94333e123f71f",
+  "model": "large-v3-turbo",
+  "text": "実は前にも上限を上げてって提案が国に出されたことがある"
+ },
+ "03_riyuu-003": {
+  "sha1": "7f56d069b5ae214a8f4a59b10278f429a887c69a",
+  "model": "large-v3-turbo",
+  "text": "構造改革特区っていう国の制度で上限を3万円にしてほしいっていう提案"
+ },
+ "03_riyuu-004": {
+  "sha1": "d896f7d0fa0e688ea81e546f5f1e3d3c4278dece",
+  "model": "large-v3-turbo",
+  "text": "サンマンって思い切ったなぁ!それ、通ったん?"
+ },
+ "03_riyuu-005": {
+  "sha1": "33fc18dd79ca83346bb6db76e5ea2421311682ed",
+  "model": "large-v3-turbo",
+  "text": "警察庁の答えは認められない。理由は二つ書いてある。"
+ },
+ "03_riyuu-006": {
+  "sha1": "dd70de0b770f0ef74d893b524231d0f528835b74",
+  "model": "large-v3-turbo",
+  "text": "一つは客の車高心を著しくそそる恐れがあること。"
+ },
+ "03_riyuu-007": {
+  "sha1": "da56593ff7ea7a840c09ef7c5e80a54e8aed2eec",
+  "model": "large-v3-turbo",
+  "text": "車高心って一発当てたろって気持ちのことやんな"
+ },
+ "03_riyuu-008": {
+  "sha1": "62e5d2e321aa9da080893cb25a2cda88c6d6bfd3",
+  "model": "large-v3-turbo",
+  "text": "そうもう一つは賭博罪に当たることをしてると見られる恐れがあること"
+ },
+ "03_riyuu-009": {
+  "sha1": "c267a5d2732757b96a2f2653b765f65947524a0e",
+  "model": "large-v3-turbo",
+  "text": "うわ、警察庁の答えにそこまで書いてあるんや"
+ },
+ "03_riyuu-010": {
+  "sha1": "3c05a0061fb3a6d594b4891cab78703677d75b2a",
+  "model": "large-v3-turbo",
+  "text": "パチンコはあくまで遊戯。商品に条件があるから掛け事とは違うって言える。そういう考え方だね。"
+ },
+ "03_riyuu-011": {
+  "sha1": "e6a180b467fa07c1a1b3c1e49fd81216b97a9cf3",
+  "model": "large-v3-turbo",
+  "text": "上限ってパチンコが遊びでおるための船なんや"
+ },
+ "03_riyuu-012": {
+  "sha1": "dca115509e932a3466292c50d4ccdecb0f93754f",
+  "model": "large-v3-turbo",
+  "text": "ちなみにその提案の書類には上限の昔の話も載ってる"
+ },
+ "03_riyuu-013": {
+  "sha1": "97c67d89a063547a6dd94a88d5a5109856ce7f40",
+  "model": "large-v3-turbo",
+  "text": "平成2年1990年にそれまでの3000円から1万円に上がったって"
+ },
+ "03_riyuu-014": {
+  "sha1": "65b1fb6d4d14e58c366bcde1b25bf0195705bd5f",
+  "model": "large-v3-turbo",
+  "text": "昔は一番高い景品でも3000円やったんか"
+ },
+ "03_riyuu-015": {
+  "sha1": "47f7909822b7f59852453e2197021e17761124f4",
+  "model": "large-v3-turbo",
+  "text": "今は9600円に消費税を足した額消費税が10%なら1560円"
+ },
+ "03_riyuu-016": {
+  "sha1": "1d120f89b7f6f6289f4adacb9222d568ca760a91",
+  "model": "large-v3-turbo",
+  "text": "ほな、1990年からほぼ1万円のままってことやん"
+ },
+ "03_riyuu-017": {
+  "sha1": "266ca2868497c1573cea0c4c43772a3c385a2f58",
+  "model": "large-v3-turbo",
+  "text": "同じ提案にあった貸玉を1個5円にする案も、社交信を理由に認められてない。"
+ },
+ "04_kawaru-001": {
+  "sha1": "006fbbabaa5acc1f8efabce5494dcd154deb4588",
+  "model": "large-v3-turbo",
+  "text": "でもし上限が上がったらうちら内側には何が変わるん?"
+ },
+ "04_kawaru-002": {
+  "sha1": "333e91c7f06263b3151c468b1684d5cc0a168433",
+  "model": "large-v3-turbo",
+  "text": "正直今すぐは何も変わらない まだ要望で返事も来てないから"
+ },
+ "04_kawaru-003": {
+  "sha1": "26164904892a599b920b176a0090b291c9347f56",
+  "model": "large-v3-turbo",
+  "text": "それに貸玉の料金は要望に入ってない玉一個の値段はそのまま"
+ },
+ "04_kawaru-004": {
+  "sha1": "f689248d380169a632a4fe2fb182851e8ce7f116",
+  "model": "large-v3-turbo",
+  "text": "ほな勝った負けたの額が変わる話やないやな"
+ },
+ "04_kawaru-005": {
+  "sha1": "c966a1ea1a3ae5c81c59a9a5e77a83c22275f1f6",
+  "model": "large-v3-turbo",
+  "text": "そうだね、変わるとしたら選べる商品の幅だと思う"
+ },
+ "04_kawaru-006": {
+  "sha1": "39f19f0852e6330c0b1285a4cdc14ee83255bfca",
+  "model": "large-v3-turbo",
+  "text": "今は1560円を超えるものは一個の商品としては出せない"
+ },
+ "04_kawaru-007": {
+  "sha1": "e0a5d3106629547ab459f63481e18ef5b1f973ee",
+  "model": "large-v3-turbo",
+  "text": "上限が上がればゲーム機みたいなものも一個の商品として出せるようになる"
+ },
+ "04_kawaru-008": {
+  "sha1": "a5aad2c590cd51dbfdd36926321e040f76554ec5",
+  "model": "large-v3-turbo",
+  "text": "勝った日にゲーム機抱えて帰れるんかそれやったら家族にも言い訳しやすいわ"
+ },
+ "04_kawaru-009": {
+  "sha1": "74ccfbab23bf9dd36e5f50acce5fac5b132d772a",
+  "model": "large-v3-turbo",
+  "text": "言い訳に使うのはどうかと思う"
+ },
+ "04_kawaru-010": {
+  "sha1": "cfa7e97dca9e46caa05f3507a8c79a3e9a2bde57",
+  "model": "large-v3-turbo",
+  "text": "残りの2つ、オンライン化とデジタルの商品は上限よりハードルが高いって協会団体も言ってる。"
+ },
+ "04_kawaru-011": {
+  "sha1": "3b647b904389f9db00f6a9526d8de8ab63c31de8",
+  "model": "large-v3-turbo",
+  "text": "教会団体のトップはCDやカセットが消えていくみたいに時代に合わせたいって説明してる"
+ },
+ "04_kawaru-012": {
+  "sha1": "8f2403884afb724c994567449f9ffbbdf20ed971",
+  "model": "large-v3-turbo",
+  "text": "景品でゲームのダウンロードの番号とか選べたら若い子は喜びそうやな"
+ },
+ "04_kawaru-013": {
+  "sha1": "a8e886b874e438479f22a6e3f553882d15b59c98",
+  "model": "large-v3-turbo",
+  "text": "オンライン化は大手だけができて、抽象が厳しくなる形にはしたくないとも言ってる。"
+ },
+ "04_kawaru-014": {
+  "sha1": "81c01915d9ffdccf9a1454376f7fd7cf5232bc8a",
+  "model": "large-v3-turbo",
+  "text": "小さい店が置いていかれたら近所の店がなくなってまうもんな"
+ },
+ "04_kawaru-015": {
+  "sha1": "63d1c8953213d3c2c1156424c4173133b58e8e1e",
+  "model": "large-v3-turbo",
+  "text": "でも上限を上げたらまた社交信がどうこうって言われへん?"
+ },
+ "04_kawaru-016": {
+  "sha1": "48fcca7272c5385a7a4e7c67a6e303c16297f7a4",
+  "model": "large-v3-turbo",
+  "text": "そこが一番の壁だろうね。前の提案はまさにその理由で断られてる。"
+ },
+ "04_kawaru-017": {
+  "sha1": "db8c872e091015323f21fa4c167934f566d349cb",
+  "model": "large-v3-turbo",
+  "text": "ただ今回はどっかだかを受けて警察庁が教会の要望を聞く姿勢を見せたって報じられてる"
+ },
+ "04_kawaru-018": {
+  "sha1": "698a014db6e29d54f14ec2ce5a05614f563b9249",
+  "model": "large-v3-turbo",
+  "text": "前とは空気が違うかもしれんってことか"
+ },
+ "04_kawaru-019": {
+  "sha1": "8a1b6a709ab97857901f92554d88937fbe11a660",
+  "model": "large-v3-turbo",
+  "text": "それは返事が来てみないとわからない"
+ },
+ "05_matome-001": {
+  "sha1": "7ffa0878a949dc1b3dcfd6f2946ccc9914f16c30",
+  "model": "large-v3-turbo",
+  "text": "まとめ、2026年10月26日、ホールの協会団体4つは警察庁に商品の上限の引上げなど3つの要望を出した。"
+ },
+ "05_matome-002": {
+  "sha1": "c3733b265f423fd0e537d223184a7079963c2a23",
+  "model": "large-v3-turbo",
+  "text": "一つ目の答え上限は社交信を煽りすぎず掛け事と見られへんための線前に警察庁がそう答えてる"
+ },
+ "05_matome-003": {
+  "sha1": "f90180da5a0916949912e446ef3ea66c6260ae1a",
+  "model": "large-v3-turbo",
+  "text": "2つ目の答え変わるかもしれんことは3つや"
+ },
+ "05_matome-004": {
+  "sha1": "dc45e7af22539661eb81ad611f14e9cf03340e43",
+  "model": "large-v3-turbo",
+  "text": "一つ、商品の上限が9600円と消費税から上がるかもしれない。"
+ },
+ "05_matome-005": {
+  "sha1": "b19a9fb8aa969694c6fff6a5198b59e38472011b",
+  "model": "large-v3-turbo",
+  "text": "2つ、商品の交換がオンラインでできるかもしれない。"
+ },
+ "05_matome-006": {
+  "sha1": "82facccb25780e5df440849b034aa992269cbcdd",
+  "model": "large-v3-turbo",
+  "text": "3つデジタルの商品が出せるかもしれない"
+ },
+ "05_matome-007": {
+  "sha1": "7de614563453d3b653d4e42ecb6acd8078ac22b4",
+  "model": "large-v3-turbo",
+  "text": "どれもまだ要望貸し玉の料金はそのまま"
+ },
+ "05_matome-008": {
+  "sha1": "7db025491949bddd7bd0ddc3efdf3ef2b83e8409",
+  "model": "large-v3-turbo",
+  "text": "ほな上限が上がったら研究所の新しい機材景品でもらってこよ"
+ },
+ "05_matome-009": {
+  "sha1": "6c949e2c996af45f46248dbbac4b71a554e65a79",
+  "model": "large-v3-turbo",
+  "text": "研究費をパチンコで稼ぐ前提にしないで"
+ },
+ "99_ed-001": {
+  "sha1": "fd24962a8ada971c1a334ee85eda4190eb8fb81d",
+  "model": "large-v3-turbo",
+  "text": "ここまで見てくれてありがとう"
+ },
+ "99_ed-002": {
+  "sha1": "a7737cb82d52d20c1157091c8286ee40edb48184",
+  "model": "large-v3-turbo",
+  "text": "景品カウンターにあったら嬉しい景品コメントで教えてよ"
+ },
+ "99_ed-003": {
+  "sha1": "d12fdeba303f0fd378ab479122b58bd7e5b24f92",
+  "model": "large-v3-turbo",
+  "text": "よかったら高評価とチャンネル登録お願いします"
+ },
+ "99_ed-004": {
+  "sha1": "979ce8e1ad3f7983437b1783d09fb7401ef10e3a",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ },
+ "99_ed-005": {
+  "sha1": "03b51ff623f7071fbd995be0f88c295c61ada152",
+  "model": "large-v3-turbo",
+  "text": "また次回。おやすみ。"
+ }
+}
