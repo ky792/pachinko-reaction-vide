@@ -1,6 +1,6 @@
 {
  "_note": "QUAD（クアッド）キャラボイス候補。ナギバクとは別管理。参照音声なし（キャプションのみ）で声を作る。run2はレンだけ6パターン",
- "_run": 18,
+ "_run": 19,
  "characters": {
   "rei": {
    "name": "九条レイ",
@@ -15,9 +15,9 @@
    ],
    "variants": [
     {
-     "name": "scene1_レイD_1本目参照＋かなり低い",
+     "name": "scene1_レイG_F1本目参照_s301",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft_1-1.m4a",
+     "ref": "quad/voice/cast/rei/ref_draft_F1.m4a",
      "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
      "extra": [
       "--seed",
@@ -25,22 +25,13 @@
      ]
     },
     {
-     "name": "scene1_レイE_4本参照＋かなり低い",
+     "name": "scene1_レイG_F1本目参照_s7",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft.m4a",
+     "ref": "quad/voice/cast/rei/ref_draft_F1.m4a",
      "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
      "extra": [
       "--seed",
-      "301"
-     ]
-    },
-    {
-     "name": "scene1_レイF_参照なし＋かなり低い",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
-     "extra": [
-      "--seed",
-      "301"
+      "7"
      ]
     }
    ]
