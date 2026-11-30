@@ -44,10 +44,10 @@ jobs:
           D=quad/voice/candidates/${{ matrix.character }}
           [ -d "$D" ] || exit 0
           find "$D" -name '*.wav' | while read f; do ffmpeg -v error -y -i "$f" -c:a aac -b:a 128k "${f%.wav}.m4a" && rm "$f"; done
-          sed -i 's/\.wav"/.m4a"/g' "$D/index.json" 2>/dev/null || true
+          sed -i 's/\.wav"/.m4a"/g' "$D"/*.json 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "$D"
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -m "quad voice: ${{ matrix.character }} candidates"
-          for i in 1 2 3 4 5; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && break; sleep $((RANDOM % 10 + 5)); done
+          for i in 1 2 3 4 5; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 10 + 5)); done; echo "push失敗"; exit 1

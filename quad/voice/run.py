@@ -54,8 +54,9 @@ def main():
             print(cid, v["name"], i, line, flush=True)
         with wave.open(str(out / f"{v['name']}.wav"), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(b"".join(pcm))
-        index.append({"file": f"{v['name']}.wav", **v, "lines": ch["lines"], "sec": round(time.time() - t0)})
-        json.dump(index, open(out / "index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        # 変種ごとに設定の控えを残す（並行実行で index.json が衝突しないように）
+        json.dump({"file": f"{v['name']}.wav", **v, "lines": ch["lines"], "sec": round(time.time() - t0)},
+                  open(out / f"{v['name']}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
