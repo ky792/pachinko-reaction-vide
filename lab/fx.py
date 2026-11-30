@@ -4176,7 +4176,7 @@ def _youbou3(cv, t, fx):
         x0 = W / 2 - gap - 230 * base + shift; x1 = W / 2 + gap + 230 * base + shift
         d.rounded_rectangle((x0, 236, x1, 806), 40, outline=PRIZE_C + (int(255 * k),), width=6)
         cv.alpha_composite(fade(lay, a))
-        _put(cv, "どれも「出す賞品」の話", 44, (x0 + x1) / 2, 860, a * k, color=PRIZE_C, glow=PRIZE_C, glow_a=0.35)
+        _put(cv, "どれも「出す賞品」の話", 44, (x0 + x1) / 2, 206, a * k, color=PRIZE_C, glow=PRIZE_C, glow_a=0.35)
 
 
 def _kotowari(cv, t, fx):
@@ -4206,8 +4206,8 @@ def _kotowari(cv, t, fx):
         if t >= m_a:
             tl = t - m_a
             kb = ease_out_back(min(1, tl / 0.3))
-            _pput(cv, _stamp("認められない", RED_C, 58).rotate(8, resample=Image.BICUBIC, expand=True), W / 2 - 520, 690, ay * min(1, tl / 0.12), 1.6 - 0.6 * kb)
-            _put(cv, "警察庁の回答", 30, W / 2 - 520, 845, ay * min(1, tl / 0.3), color=RED_C, glow=RED_C, glow_a=0.2, weight="bold")
+            _pput(cv, _stamp("認められない", RED_C, 58).rotate(8, resample=Image.BICUBIC, expand=True), W / 2 - 520, 680, ay * min(1, tl / 0.12), 1.6 - 0.6 * kb)
+            _put(cv, "警察庁の回答", 28, W / 2 - 520, 768, ay * min(1, tl / 0.3), color=RED_C, glow=RED_C, glow_a=0.2, weight="bold")
             if tl < 0.5:
                 cv.alpha_composite(fade(_edge(RED_C), 0.25 * a * math.exp(-tl / 0.35)))
         # 右：理由2つ
@@ -4237,12 +4237,12 @@ def _kotowari(cv, t, fx):
         return
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     d.rectangle((160, 200, W - 160, 520), fill=(30, 70, 130, int(120 * k)))
-    d.rectangle((160, 560, W - 160, 860), fill=(120, 30, 30, int(110 * k)))
+    d.rectangle((160, 560, W - 160, 835), fill=(120, 30, 30, int(110 * k)))
     cv.alpha_composite(fade(lay, a))
     _put(cv, "遊技", 120, W / 2, 360, a * k, color=(150, 200, 255), glow=(60, 150, 255), glow_a=0.4)
     _put(cv, "賞品に上限がある遊び", 34, W / 2, 460, a * k, color=(210, 228, 255), glow=(60, 150, 255), glow_a=0.1, weight="bold")
-    _put(cv, "賭博", 120, W / 2, 710, a * k * 0.8, color=(255, 170, 160), glow=RED_C, glow_a=0.3)
-    _put(cv, "刑法の賭博罪", 34, W / 2, 810, a * k * 0.8, color=(255, 210, 200), glow=RED_C, glow_a=0.1, weight="bold")
+    _put(cv, "賭博", 120, W / 2, 680, a * k * 0.8, color=(255, 170, 160), glow=RED_C, glow_a=0.3)
+    _put(cv, "刑法の賭博罪", 34, W / 2, 785, a * k * 0.8, color=(255, 210, 200), glow=RED_C, glow_a=0.1, weight="bold")
     glow = 0.0
     if m_s is not None and t >= m_s:
         glow = math.exp(-(t - m_s) / 0.6)
