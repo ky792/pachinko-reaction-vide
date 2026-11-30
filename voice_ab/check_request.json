@@ -1,6 +1,14 @@
 {
  "episode": "episodes/news07",
  "model": "large-v3-turbo",
- "_run": "news07-all-1",
- "_try": 1
+ "_run": "news07-fix-1",
+ "_try": 2,
+ "only": [
+  "02_keii-001",
+  "01_hairi-008",
+  "02_keii-011",
+  "04_kawaru-001",
+  "04_kawaru-004",
+  "99_ed-002"
+ ]
 }
