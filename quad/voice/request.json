@@ -1,6 +1,6 @@
 {
  "_note": "QUAD（クアッド）キャラボイス候補。ナギバクとは別管理。参照音声なし（キャプションのみ）で声を作る。run2はレンだけ6パターン",
- "_run": 20,
+ "_run": 21,
  "characters": {
   "rei": {
    "name": "九条レイ",
@@ -15,22 +15,10 @@
    ],
    "variants": [
     {
-     "name": "scene1_レイH_速さ0.9",
+     "name": "scene1_レイI_新指定＋今の参照_0.82",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft_F1.m4a",
-     "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
-     "extra": [
-      "--seed",
-      "301",
-      "--duration-scale",
-      "0.9"
-     ]
-    },
-    {
-     "name": "scene1_レイH_速さ0.82",
-     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft_F1.m4a",
-     "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
+     "ref": "quad/voice/cast/rei/ref.m4a",
+     "caption": "凛とした大人の女性。芯のある低めの声で、ハキハキと力強く話している。自信に満ちた頼もしい口調で、キレのある明瞭な話し方。",
      "extra": [
       "--seed",
       "301",
@@ -39,10 +27,20 @@
      ]
     },
     {
-     "name": "scene1_レイH_早口指定",
+     "name": "scene1_レイI_新指定のみ_0.82",
      "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
-     "ref": "quad/voice/cast/rei/ref_draft_F1.m4a",
-     "caption": "10代後半の女性。かなり低いアルトの声で、凛として落ち着いている。友達と議論しているように、自然な抑揚で、テンポよく少し早口に話す。驚き・苛立ち・悔しさは素直に声に出る。棒読みにならない。",
+     "caption": "凛とした大人の女性。芯のある低めの声で、ハキハキと力強く話している。自信に満ちた頼もしい口調で、キレのある明瞭な話し方。",
+     "extra": [
+      "--seed",
+      "301",
+      "--duration-scale",
+      "0.82"
+     ]
+    },
+    {
+     "name": "scene1_レイI_新指定のみ_速さ標準",
+     "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+     "caption": "凛とした大人の女性。芯のある低めの声で、ハキハキと力強く話している。自信に満ちた頼もしい口調で、キレのある明瞭な話し方。",
      "extra": [
       "--seed",
       "301"
