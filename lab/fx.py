@@ -4420,12 +4420,12 @@ def _kensu(cv, t, fx):
     m_b = _m(fx, "bai")
     hd = ease_out(prog(t, s0, 0.4))
     _put(cv, "広告宣伝ガイドラインの是正勧告の件数", 36, W / 2, 128, a * hd, color=(225, 230, 240), glow=AD_C, glow_a=0.12, weight="bold")
-    yb, hmax = 760, 470
+    yb, hmax = 760, 340
     scale = hmax / 626
     # 左：全体
     lx = [W / 2 - 560, W / 2 - 300]
     show_l = ease_out(prog(t, s0 + 0.2, 0.4))
-    _put(cv, "全体", 44, W / 2 - 430, 205, a * show_l, color=AD_C, glow=AD_C, glow_a=0.3)
+    _put(cv, "全体", 44, W / 2 - 430, 190, a * show_l, color=AD_C, glow=AD_C, glow_a=0.3)
     for i, (lab, v, tt, col) in enumerate((("2025年\n下半期", 626, m6, (150, 165, 190)), ("2026年\n上半期", 404, m4, AD_C))):
         if t < tt - 0.3:
             continue
@@ -4438,7 +4438,7 @@ def _kensu(cv, t, fx):
     if t >= m_g:
         tl = t - m_g
         k = ease_out_back(min(1, tl / 0.35))
-        _mput(cv, "約35%減", 70, W / 2 - 430, 300, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=AD_C, glow_a=0.6)
+        _mput(cv, "約35%減", 64, W / 2 - 430, 280, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=AD_C, glow_a=0.6)
         # 下向き矢印
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         x0, y0, x1, y1 = lx[0] + 80, yb - 626 * scale - 10, lx[1] - 80, yb - 404 * scale - 10
@@ -4452,26 +4452,26 @@ def _kensu(cv, t, fx):
         return
     rx = [W / 2 + 300, W / 2 + 560]
     ks = ease_out(prog(t, m_s - 0.2, 0.4))
-    _put(cv, "第三者取材など", 44, W / 2 + 430, 205, a * ks, color=SHUZAI_C, glow=SHUZAI_C, glow_a=0.3)
+    _put(cv, "第三者取材など", 44, W / 2 + 430, 190, a * ks, color=SHUZAI_C, glow=SHUZAI_C, glow_a=0.3)
     m98 = m_98 if m_98 is not None else m_s + 1.0
     for i, (lab, v, tt, col) in enumerate((("2025年\n下半期", 57, m_s, (190, 170, 160)), ("2026年\n上半期", 98, m98, SHUZAI_C))):
         if t < tt - 0.2:
             continue
         k = ease_out(min(1, max(0, (t - tt + 0.2) / 0.6)))
-        hh = v * scale * 2.6   # 取材は目盛りを2.6倍に（右の枠の中で見えるように）
+        hh = v * scale * 2.8   # 取材は目盛りを2.6倍に（右の枠の中で見えるように）
         _barv(cv, rx[i], yb, 150, hh, k, col, a, glow=0.6 if i == 1 else 0)
         n = int(round(v * k))
         _mnum(cv, f"{n}", 64, rx[i], yb - hh * k - 48, a * min(1, (t - tt + 0.2) / 0.2), base=col if i else (225, 215, 205))
         for j, ln in enumerate(lab.split("\n")):
             _put(cv, ln, 28, rx[i], yb + 34 + j * 34, a, color=(210, 215, 230), glow=SHUZAI_C, glow_a=0.05, weight="bold")
-    _put(cv, "※右の棒は目盛りを拡大", 22, W / 2 + 430, 850, a * ks * 0.9, color=(170, 175, 190), glow=SHUZAI_C, glow_a=0.0, weight="bold")
+    _put(cv, "※こちらの棒は目盛りを拡大", 22, W / 2 + 430, 232, a * ks * 0.9, color=(170, 175, 190), glow=SHUZAI_C, glow_a=0.0, weight="bold")
     if m_b is not None and t >= m_b:
         tl = t - m_b
         k = ease_out_back(min(1, tl / 0.35))
-        _mput(cv, "約1.7倍", 70, W / 2 + 430, 300, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=SHUZAI_C, glow_a=0.6)
+        _mput(cv, "約1.7倍", 64, W / 2 + 430, 280, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=SHUZAI_C, glow_a=0.6)
         if tl < 0.6:
             cv.alpha_composite(fade(_edge(SHUZAI_C), 0.25 * a * math.exp(-tl / 0.4)))
-            _sparks(cv, rx[1], yb - 98 * scale * 2.6, tl, a, n=40, seed=21, color=(255, 200, 150), grav=500, dur=0.9)
+            _sparks(cv, rx[1], yb - 98 * scale * 2.8, tl, a, n=40, seed=21, color=(255, 200, 150), grav=500, dur=0.9)
 
 
 def _k4icon(kind, size, col):
@@ -4652,7 +4652,7 @@ def _renmark(cv, t, fx):
             f = min(1, n - i - 0.0) if i + 1 > n - 1 else 1
             d.line((x0, y0, x0 + (x1 - x0) * f, y0 + (y1 - y0) * f), fill=(255, 210, 90, 230), width=6)
         cv.alpha_composite(fade(lay, a))
-        _put(cv, "日替わりに見える", 40, W / 2 + 470, 860, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.35)
+        _put(cv, "→ 日替わりに見える", 40, gx0 + cols * cw / 2 + 60, gy0 + rows * ch + 125, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.35)
     if m_nio is not None and t >= m_nio:
         tl = t - m_nio
         k = ease_out(min(1, tl / 0.4))
@@ -4663,7 +4663,7 @@ def _renmark(cv, t, fx):
         cv.alpha_composite(fade(lay, a))
         if tl > 0.4:
             kb = ease_out_back(min(1, (tl - 0.4) / 0.3))
-            _pput(cv, _stamp("是正勧告", RED_C, 60).rotate(-8, resample=Image.BICUBIC, expand=True), (px + gx0) / 2 + 40, py - 120, a * min(1, (tl - 0.4) / 0.15), 1.5 - 0.5 * kb)
+            _pput(cv, _stamp("是正勧告", RED_C, 76).rotate(-8, resample=Image.BICUBIC, expand=True), gx0 + cols * cw / 2 - 40, gy0 + rows * ch / 2, a * min(1, (tl - 0.4) / 0.15), 1.5 - 0.5 * kb)
             if tl < 0.9:
                 cv.alpha_composite(fade(_edge(RED_C), 0.3 * a * math.exp(-(tl - 0.4) / 0.35)))
 
@@ -4732,8 +4732,8 @@ def _soto(cv, t, fx):
     if t < m_out - 0.1:
         return
     k = ease_out(prog(t, m_out - 0.1, 0.4))
-    _pput(cv, _stamp("検討中", (255, 210, 90), 40).rotate(-6, resample=Image.BICUBIC, expand=True), 1400, 240, a * k, 1.2 - 0.2 * k)
-    _put(cv, "建物の外", 40, 1400, 330, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.3)
+    _pput(cv, _stamp("検討中", (255, 210, 90), 40).rotate(-6, resample=Image.BICUBIC, expand=True), 1560, 205, a * k, 1.2 - 0.2 * k)
+    _put(cv, "建物の外", 44, 1290, 205, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.3)
     # 外へ向かう点線
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     for i in range(10):
@@ -4745,22 +4745,22 @@ def _soto(cv, t, fx):
     if m_ph is None or t < m_ph - 0.2:
         return
     kp = ease_out_back(min(1, max(0, (t - m_ph + 0.2) / 0.45)))
-    _pput(cv, _phone(230, 400, DATA_C, 0.7), 1440, 560, a * min(1, (t - m_ph + 0.2) / 0.25), 0.8 + 0.2 * kp)
-    _put(cv, "スマホ・パソコンで見るデータ", 30, 1440, 800, a * kp, color=(220, 240, 235), glow=DATA_C, glow_a=0.1, weight="bold")
+    _pput(cv, _phone(200, 340, DATA_C, 0.7), 1380, 455, a * min(1, (t - m_ph + 0.2) / 0.25), 0.8 + 0.2 * kp)
+    _put(cv, "スマホ・パソコンで見るデータ", 30, 1380, 660, a * kp, color=(220, 240, 235), glow=DATA_C, glow_a=0.1, weight="bold")
     if t >= m_ph + 0.4:
         tl = t - m_ph - 0.4
         kq = ease_out_back(min(1, tl / 0.35))
-        _mput(cv, "？", 150, 1440, 560, a * min(1, tl / 0.2), 0.6 + 0.4 * kq, base=(255, 210, 90), glow_a=0.6)
-        _put(cv, "中身・範囲・時期は　まだ示されていない", 30, 1440, 860, a * min(1, tl / 0.3), color=(255, 225, 160), glow=(255, 210, 90), glow_a=0.1, weight="bold")
+        _mput(cv, "？", 140, 1380, 455, a * min(1, tl / 0.2), 0.6 + 0.4 * kq, base=(255, 210, 90), glow_a=0.6)
+        _put(cv, "中身・対象・時期は　まだ示されていない", 30, 1380, 708, a * min(1, tl / 0.3), color=(255, 225, 160), glow=(255, 210, 90), glow_a=0.1, weight="bold")
     if m_ans is not None and t >= m_ans:
         tl = t - m_ans
         k = ease_out(min(1, tl / 0.4))
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         for i in range(6):
-            x = 1180 + ((i * 160 - tl * 420) % 960)
-            d.rounded_rectangle((x - 60, 900, x + 60, 960), 10, fill=(60, 80, 110, int(160 * k)))
+            x = 1130 + ((i * 160 - tl * 420) % 500)
+            d.rounded_rectangle((x - 60, 755, x + 60, 805), 10, fill=(60, 80, 110, int(160 * k)))
         cv.alpha_composite(fade(lay, a))
-        _put(cv, "帰ってからの答え合わせ", 30, 1440, 930, a * k, color=(230, 235, 245), glow=AD_C, glow_a=0.1, weight="bold")
+        _put(cv, "帰ってからの答え合わせ", 30, 1380, 780, a * k, color=(230, 235, 245), glow=AD_C, glow_a=0.1, weight="bold")
 
 
 DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _inazuma3, "door": _door3,
