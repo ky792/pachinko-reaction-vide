@@ -1,0 +1,332 @@
+{
+ "01_hairi-001": {
+  "sha1": "155c5071cf4dacbfc7dd954226abc15b141fd42f",
+  "model": "large-v3-turbo",
+  "text": "視聴者の皆さんこんばんは"
+ },
+ "01_hairi-002": {
+  "sha1": "3bab21832874dc8804a9bb003432a763df0f3a7e",
+  "model": "large-v3-turbo",
+  "text": "パチンコ店の広告のルールまた見直すらしいでしかも今度はデータの話まで入ってる"
+ },
+ "01_hairi-003": {
+  "sha1": "5e25367c27d86807698fca5036f4f0db0c6a92e0",
+  "model": "large-v3-turbo",
+  "text": "2026年11月26日、教会団体の日遊居が広告宣伝ガイドラインの第4班の改定の進み具合を報告した。"
+ },
+ "01_hairi-004": {
+  "sha1": "8fcbe11c52b82191c2661c6776d59f65318fad96",
+  "model": "large-v3-turbo",
+  "text": "検討していることの中に有利の結果のデータを店の建物の外で公開するのを制限する話が入ってる"
+ },
+ "01_hairi-005": {
+  "sha1": "81fa2b35042cfd77e456b7548937e6f226402337",
+  "model": "large-v3-turbo",
+  "text": "え、家でダイのデータ見られへんようになるん?帰ってからの答え合わせ毎回してるんやけど"
+ },
+ "01_hairi-006": {
+  "sha1": "9848843027a67b7b6dd54825c8dcfc65643b0784",
+  "model": "large-v3-turbo",
+  "text": "そこはまだ何も決まってない 中身も対象も示されてない"
+ },
+ "01_hairi-007": {
+  "sha1": "4145a507d26b6e378e566ee7c32a7421eba30935",
+  "model": "large-v3-turbo",
+  "text": "問いは二つ広告の違反は減ったらしいのになんでまだルールを足すんか"
+ },
+ "01_hairi-008": {
+  "sha1": "cb04980e87d9da1b01e064b455d423af6f1fbe3c",
+  "model": "large-v3-turbo",
+  "text": "ほんで店の外のデータが制限されたらうちら撃つ方に何が変わるんか"
+ },
+ "01_hairi-009": {
+  "sha1": "f61516f3f8c5bd1e3276567c87d56118a750f17f",
+  "model": "large-v3-turbo",
+  "text": "教会紙の報道と、教会団体が出した是正勧告の事例をもとに整理していく。"
+ },
+ "02_keii-001": {
+  "sha1": "34cdb79c1f0266417d1e564bc453b666aed71652",
+  "model": "large-v3-turbo",
+  "text": "広告宣伝ガイドラインはコールの協会団体4つが作った広告の自主ルール。"
+ },
+ "02_keii-002": {
+  "sha1": "44477214f88b8a2a445df8a76b4a474d1db965ac",
+  "model": "large-v3-turbo",
+  "text": "今の第3版では、2025年7月からの広告は是正韓国の対象になった。"
+ },
+ "02_keii-003": {
+  "sha1": "dc526e64ce31b874f0c16eac81e0d53b7397113b",
+  "model": "large-v3-turbo",
+  "text": "おすすめは、7日以上出すとか、取材の告知がどうとか、細かく決めたやつやな。"
+ },
+ "02_keii-004": {
+  "sha1": "910623424823d0b9999298bb33220ef54a25f578",
+  "model": "large-v3-turbo",
+  "text": "その是正韓国の数は前の年の下半期が626件それが2026年の上半期は404件で約35%減った"
+ },
+ "02_keii-005": {
+  "sha1": "382886998d85425d9e8d47103281791a3a19ad41",
+  "model": "large-v3-turbo",
+  "text": "3分の1くらい減ったんか店の方もちゃんと直してきてるんやな"
+ },
+ "02_keii-006": {
+  "sha1": "adc64ee088f1dfc47441fdf4d70440f938694ca8",
+  "model": "large-v3-turbo",
+  "text": "ただ第三者取材に関する是正勧告は57件から98件に増えてる"
+ },
+ "02_keii-007": {
+  "sha1": "51fbbacecb8f34bd93efa6983bb94c236d681ac4",
+  "model": "large-v3-turbo",
+  "text": "全体は減ってんのに取材のとこだけ増えてるんかい"
+ },
+ "02_keii-008": {
+  "sha1": "9e8f8786ccc17fb7c7580b7e8f0526f5f0c355c0",
+  "model": "large-v3-turbo",
+  "text": "計算すると約1.7倍減った中でここだけ伸びてる"
+ },
+ "02_keii-009": {
+  "sha1": "d9db3c8e735dee51193e1bfcbe47993b1bbef546",
+  "model": "large-v3-turbo",
+  "text": "それで第4班では主に3つを検討している1つ特定の機種の第三者取材の判断の基準をかっきりさせる"
+ },
+ "02_keii-010": {
+  "sha1": "32d9183ef0bc7523f7682ab8c487358e2ed381fe",
+  "model": "large-v3-turbo",
+  "text": "2つ、有利の結果のデータを店の建物の外で公開するのを制限する。3つ、経営者への説明の要請。"
+ },
+ "02_keii-011": {
+  "sha1": "cb51c0bbe9c0a040885cf7a38d3d9c6e1cabf2ae",
+  "model": "large-v3-turbo",
+  "text": "一つ目と二つ目はどっちも取材とデータの話やな"
+ },
+ "02_keii-012": {
+  "sha1": "eac146af8a4785d3d2496d44aba12e80304acf45",
+  "model": "large-v3-turbo",
+  "text": "2026年11月19日にはデータを公開している事業者に向けた説明会も開いてる"
+ },
+ "02_keii-013": {
+  "sha1": "0e1b6d70bbda3cc0b0393ae0c1e8462a4378dcfa",
+  "model": "large-v3-turbo",
+  "text": "もう説明会までやってるんかそれ結構本気やん"
+ },
+ "02_keii-014": {
+  "sha1": "bf10c5324bce6b88d8ca8abab5b4c5efa35194fd",
+  "model": "large-v3-turbo",
+  "text": "ただ、どんな制限でどこまでが対象でいつからなのかはまだ示されてない。"
+ },
+ "03_naze-001": {
+  "sha1": "abe86c4ee3e41ec6da549f40ec9e2b942863bb6b",
+  "model": "large-v3-turbo",
+  "text": "そもそも第三者取材ってなんなん?店の告知でよう見る取材って書いてあるやつ?"
+ },
+ "03_naze-002": {
+  "sha1": "2d1cdb791fb1c6a7c5654caecd120f372e1106af",
+  "model": "large-v3-turbo",
+  "text": "店の外の媒体や会社が取材として店に来る。店はその来店を告知できる。"
+ },
+ "03_naze-003": {
+  "sha1": "2af4d1460011bfb4c499d03319f97da39d6fa928",
+  "model": "large-v3-turbo",
+  "text": "取材の告知そのものはガイドラインで認められてる"
+ },
+ "03_naze-004": {
+  "sha1": "ad7aaf80b362f0308018f4488627b7c431e059c8",
+  "model": "large-v3-turbo",
+  "text": "ほな、なんでそこで是正勧告が増える?"
+ },
+ "03_naze-005": {
+  "sha1": "93aa64f5d9fdd756359138b637cfd74b7dda5ff2",
+  "model": "large-v3-turbo",
+  "text": "2026年11月16日に出た是正韓国の事例集に、こんな例がある。店が月ごとの取材を告知してた。"
+ },
+ "03_naze-006": {
+  "sha1": "d6872c7a51b32503b09fefde11c78c8d4b1bcd98",
+  "model": "large-v3-turbo",
+  "text": "その取材と繋がったサイトで対番号ごとのマークがほぼ毎日ついてた"
+ },
+ "03_naze-007": {
+  "sha1": "01b31270e51cafcee29de783020898929b0dd9c0",
+  "model": "large-v3-turbo",
+  "text": "毎日どこかの台に巻くてそんなん見てたら何か意味あるんかなって思うわ"
+ },
+ "03_naze-008": {
+  "sha1": "c9fecc76aa38b6423bc94049038bc3cdec3bf488",
+  "model": "large-v3-turbo",
+  "text": "そう、断り書きがあってもマークの付き方から高い設定を順に回してるように見えるって判断された。"
+ },
+ "03_naze-009": {
+  "sha1": "882b180959e385de41bf2140c130089fd3d8fdb2",
+  "model": "large-v3-turbo",
+  "text": "店の中やなくて店の外のサイトで匂わせてたんか"
+ },
+ "03_naze-010": {
+  "sha1": "90e4385796d24ef385d8f481b1d3e9f707ef6165",
+  "model": "large-v3-turbo",
+  "text": "他にも難題文化の結果をまとめてSNSに載せた表示が是正韓国になってる"
+ },
+ "03_naze-011": {
+  "sha1": "336955922325fa6fc20cb2675a4fb431ed2bb100",
+  "model": "large-v3-turbo",
+  "text": "遊戯の結果の広告は、2023年の第一版からルールの項目の一つ、出玉のランキングみたいな広告はできるようになったって報じられてる。"
+ },
+ "03_naze-012": {
+  "sha1": "a88441659a80805554997366c814d63d12d53ee2",
+  "model": "large-v3-turbo",
+  "text": "結果を見せるのはええことになってたんや"
+ },
+ "03_naze-013": {
+  "sha1": "55c1a48dd33916ac2acf18f0c69c02210eb47c17",
+  "model": "large-v3-turbo",
+  "text": "うん、でも取材やサイトと組み合わさると結果の出し方が弱せに使える"
+ },
+ "03_naze-014": {
+  "sha1": "77fb371bca39252886c7e900b21755a01247e4d4",
+  "model": "large-v3-turbo",
+  "text": "店の外もデータの制限はその流れの中で出てきた話だと思う言うそのものはまだ説明されてない"
+ },
+ "03_naze-015": {
+  "sha1": "c4b2121b1a64f1cfb9042f53835264b548230b6d",
+  "model": "large-v3-turbo",
+  "text": "店の中を直したら今度は外で匂わせる追いかけっこやな"
+ },
+ "03_naze-016": {
+  "sha1": "110c0d8d7a45db7c10d388c626c8d01cd88788f3",
+  "model": "large-v3-turbo",
+  "text": "全体が減っても取材だけ増えてるだからそこに手を入れるってことだろうね"
+ },
+ "04_kawaru-001": {
+  "sha1": "6ca4bef3008c9339d9d331fc006ab3516fd74fb5",
+  "model": "large-v3-turbo",
+  "text": "で、店の外のデータが制限されたら、うちら撃つ方には何が変わるん?"
+ },
+ "04_kawaru-002": {
+  "sha1": "ecb1bbf6363afc7aeab9c7cb5aea487d568bca5f",
+  "model": "large-v3-turbo",
+  "text": "正直、今の時点では言えることは少ない。まだ検討で中身が出てないから。"
+ },
+ "04_kawaru-003": {
+  "sha1": "0e321c96991d36b5db2848754c51d2e841f84a4f",
+  "model": "large-v3-turbo",
+  "text": "はっきりしてるのは行動の言葉、営業所の建物の外での公開の制限。"
+ },
+ "04_kawaru-004": {
+  "sha1": "5081bc17c75680d640976b0b1f93cd63dbfe5529",
+  "model": "large-v3-turbo",
+  "text": "言葉通りに読むと、悲しは店の建物の外、台の上のデータの表示みたいな店の中のものの話ではないと思う。"
+ },
+ "04_kawaru-005": {
+  "sha1": "e62f83971720b440ea478bf4c1b41e6a5be2634b",
+  "model": "large-v3-turbo",
+  "text": "ほな、打ってる最中に台の上でデータを見るのはそのままってことか。"
+ },
+ "04_kawaru-006": {
+  "sha1": "c06555ea571d3e830ba6e0199bc20eecb5f329e2",
+  "model": "large-v3-turbo",
+  "text": "多分ね、変わるかもしれないのは家で見る方、スマホやパソコンで店の外から見るデータ。"
+ },
+ "04_kawaru-007": {
+  "sha1": "c60762212f9fe25c625ea8f8c96b3bc984673f8d",
+  "model": "large-v3-turbo",
+  "text": "帰りの電車で答え合わせするのうちの楽しみの一つなんやけどな"
+ },
+ "04_kawaru-008": {
+  "sha1": "0661035571ec04f64c4ee3e4cbaa8c283c1ea869",
+  "model": "large-v3-turbo",
+  "text": "研究所もデータの整理もそれくらい熱心にしてほしい"
+ },
+ "04_kawaru-009": {
+  "sha1": "b515b7682f58f41b33047e9526ce4bccffcb3ee8",
+  "model": "large-v3-turbo",
+  "text": "まだわからないことは3つどんな制限かどのデータが対象かいつからか"
+ },
+ "04_kawaru-010": {
+  "sha1": "f7f3eb198cabe8b03fccbb4b4ad5618b71b1ad03",
+  "model": "large-v3-turbo",
+  "text": "それ全部やんなんも決まってへんのにもう終わるって言うてる人もおるで"
+ },
+ "04_kawaru-011": {
+  "sha1": "09b69bae57e3675f2b429fcc2beb85b3509c1cd6",
+  "model": "large-v3-turbo",
+  "text": "終わるかどうかはまだ誰にもわからない言い切ってる話は鵜呑みにしない方がいい"
+ },
+ "04_kawaru-012": {
+  "sha1": "e47b50164730afdf6f84bf5a8c87de35f830a2d1",
+  "model": "large-v3-turbo",
+  "text": "はっきりしているのは、検討が進んでいることと、データを出す側への説明会がもう開かれていること。"
+ },
+ "04_kawaru-013": {
+  "sha1": "13b79b76bfe01d88f34ec76d8ca68e319a97dfa6",
+  "model": "large-v3-turbo",
+  "text": "ほな、第4版が出て中身を見るまでは待つしかないな。"
+ },
+ "04_kawaru-014": {
+  "sha1": "34743033554e71a1e507ade4331028c3431316a0",
+  "model": "large-v3-turbo",
+  "text": "寝たら何が変わるのかそこで確かめればいい"
+ },
+ "05_matome-001": {
+  "sha1": "b1f11f82d77a8b242ce6bebffeacbb25d4ea0616",
+  "model": "large-v3-turbo",
+  "text": "まとめ、2026年11月26日、日勇強が広告宣伝ガイドラインの第4波の改定の検討を報告した。"
+ },
+ "05_matome-002": {
+  "sha1": "456a207ffa76fec162af432c052132f37aeb80bf",
+  "model": "large-v3-turbo",
+  "text": "一つ目の答え全体の是正勧告が約35%減ったけど取材の是正勧告は増えただからそこを見直す"
+ },
+ "05_matome-003": {
+  "sha1": "8037d43d801ef5dd5082348655c3a5a6a445a969",
+  "model": "large-v3-turbo",
+  "text": "2つ目の答え店の外のデータは制限が検討されてるだけで中身はまだわからん"
+ },
+ "05_matome-004": {
+  "sha1": "edcdb434bf9d20c8a23c835dea821d31fa32b2e8",
+  "model": "large-v3-turbo",
+  "text": "検討していることは3つ1つ、特定の機種も第三者取材の判断の基準"
+ },
+ "05_matome-005": {
+  "sha1": "722bfbaab29ddb75f1a07c991385431f5bbd2837",
+  "model": "large-v3-turbo",
+  "text": "2つ、店の建物の外でのデータの公開の制限。3つ、経営者への説明の要請。"
+ },
+ "05_matome-006": {
+  "sha1": "15541667f36ec2fe77fd768dfa1753f367f38132",
+  "model": "large-v3-turbo",
+  "text": "数字で見ると減ったところより 増えたところに手が入ってる"
+ },
+ "05_matome-007": {
+  "sha1": "e5b10eedbd34f22f28e9e883ff3d82bb61394618",
+  "model": "large-v3-turbo",
+  "text": "ほなうちの負けた日のデータも研究所の外には出さんといてな"
+ },
+ "05_matome-008": {
+  "sha1": "e7ad73bf8722852d0dc10a4b3259736bc33fc9fc",
+  "model": "large-v3-turbo",
+  "text": "それは研究所の日誌にもう全部載ってる"
+ },
+ "99_ed-001": {
+  "sha1": "d8f416cc388c112c004bdc4a8b68c943a3bc6820",
+  "model": "large-v3-turbo",
+  "text": "ここまで見てくれてありがとう"
+ },
+ "99_ed-002": {
+  "sha1": "873ad5826bf5422a6eacc60b180b8043bcca2ebc",
+  "model": "large-v3-turbo",
+  "text": "店の外のデータどんな風に使ってるかコメントで教えてな"
+ },
+ "99_ed-003": {
+  "sha1": "c7f8e26ba8f8037f479b65cf48bdbb77058c79cd",
+  "model": "large-v3-turbo",
+  "text": "よかったら高評価とチャンネル登録お願いします。"
+ },
+ "99_ed-004": {
+  "sha1": "4e7b9001d3bcb0ce32e5470238b25d8b33883e3d",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ },
+ "99_ed-005": {
+  "sha1": "e981c1071de72e62c84042deb532a5478ff099ed",
+  "model": "large-v3-turbo",
+  "text": "また次回おやすみ"
+ }
+}
