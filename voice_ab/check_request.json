@@ -1,6 +1,11 @@
 {
  "episode": "episodes/news08",
  "model": "large-v3-turbo",
- "_run": "news08-all",
- "_try": 1
+ "_run": "news08-fix-1",
+ "_try": 2,
+ "only": [
+  "03_naze-004",
+  "03_naze-007",
+  "05_matome-002"
+ ]
 }
