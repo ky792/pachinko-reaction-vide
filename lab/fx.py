@@ -4395,8 +4395,9 @@ def _barv(cv, x, ybase, w, hmax, frac, col, a, glow=0.0):
         return
     h = hmax * frac
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle((x - w / 2, ybase - h, x + w / 2, ybase), 12, fill=col + (235,))
-    d.rounded_rectangle((x - w / 2 + 8, ybase - h + 8, x - w / 2 + 22, ybase - 8), 6, fill=(255, 255, 255, 60))
+    d.rounded_rectangle((x - w / 2, ybase - h, x + w / 2, ybase), min(12, h / 2), fill=col + (235,))
+    if h > 30:
+        d.rounded_rectangle((x - w / 2 + 8, ybase - h + 8, x - w / 2 + 22, ybase - 8), 6, fill=(255, 255, 255, 60))
     if glow > 0:
         cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(12)), a * glow))
     cv.alpha_composite(fade(lay, a))
