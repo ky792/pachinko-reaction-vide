@@ -312,6 +312,76 @@
  ],
  "rules": [
   {
+   "re": "第1版",
+   "to": "ダイイッパン",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "上半期",
+   "to": "カミハンキ",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "35%",
+   "to": "サンジュウゴパーセント",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "日誌",
+   "to": "ニッシ",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "説明会",
+   "to": "セツメイカイ",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "答え合わせ",
+   "to": "コタエアワセ",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "取材",
+   "to": "シュザイ",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "是正勧告",
+   "to": "ゼセイカンコク",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "第3版",
+   "to": "ダイサンパン",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "第4版",
+   "to": "ダイヨンハン",
+   "why": "ニュース第8回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
    "re": "研究所",
    "to": "ケンキュウジョ",
    "why": "ニュース第7回",
@@ -2652,6 +2722,66 @@
    "cat": "用語",
    "status": "ok",
    "note": "ニュース第7回"
+  },
+  {
+   "surface": "日遊協",
+   "yomi": "ニチユウキョウ",
+   "cat": "団体",
+   "status": "ok"
+  },
+  {
+   "surface": "第4版",
+   "yomi": "ダイヨンハン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "第3版",
+   "yomi": "ダイサンパン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "取材",
+   "yomi": "シュザイ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "答え合わせ",
+   "yomi": "コタエアワセ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "説明会",
+   "yomi": "セツメイカイ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "日誌",
+   "yomi": "ニッシ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "35%",
+   "yomi": "サンジュウゴパーセント",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "上半期",
+   "yomi": "カミハンキ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "第1版",
+   "yomi": "ダイイッパン",
+   "cat": "用語",
+   "status": "ok"
   }
  ],
  "history": [
@@ -3351,6 +3481,126 @@
    "for": "nagi",
    "action": "ナギ：ユーザー辞書 全日遊連 → ゼンニチユウレン（アクセント 5）",
    "note": "ニュース第7回"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "日遊協",
+   "yomi": "ニチユウキョウ",
+   "heard": "",
+   "line": "",
+   "for": "nagi",
+   "action": "ナギ：ユーザー辞書 日遊協 → ニチユウキョウ（アクセント 0）",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "第4版",
+   "yomi": "ダイヨンハン",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 第4版 → ダイヨンハン（アクセント 3） / バク：送る前に 第4版 → ダイヨンハン",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "第3版",
+   "yomi": "ダイサンパン",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 第3版 → ダイサンパン（アクセント 3） / バク：送る前に 第3版 → ダイサンパン",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "是正勧告",
+   "yomi": "ゼセイカンコク",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 是正勧告 → ゼセイカンコク",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "取材",
+   "yomi": "シュザイ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 取材 → シュザイ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "答え合わせ",
+   "yomi": "コタエアワセ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 答え合わせ → コタエアワセ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "説明会",
+   "yomi": "セツメイカイ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 説明会 → セツメイカイ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "日誌",
+   "yomi": "ニッシ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 日誌 → ニッシ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "匂わせ",
+   "yomi": "ニオワセ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 匂わせ → ニオワセ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "35%",
+   "yomi": "サンジュウゴパーセント",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 35% → サンジュウゴパーセント",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "上半期",
+   "yomi": "カミハンキ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 上半期 → カミハンキ",
+   "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-07",
+   "surface": "第1版",
+   "yomi": "ダイイッパン",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 第1版 → ダイイッパン（アクセント 3） / バク：送る前に 第1版 → ダイイッパン",
+   "note": "ニュース第8回（予防）"
   }
  ],
  "aivis_words": [
@@ -3619,6 +3869,42 @@
    "surface": "全日遊連",
    "pronunciation": "ゼンニチユウレン",
    "accent_type": 5,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "日遊協",
+   "pronunciation": "ニチユウキョウ",
+   "accent_type": 0,
+   "word_type": "PROPER_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "第4版",
+   "pronunciation": "ダイヨンハン",
+   "accent_type": 3,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "第3版",
+   "pronunciation": "ダイサンパン",
+   "accent_type": 3,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "第1版",
+   "pronunciation": "ダイイッパン",
+   "accent_type": 3,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",

@@ -23,6 +23,7 @@
   （ニュース第2回・図解のアニメ）lvmeter Lv.1〜Lv.4の札とメーター／flag 通常時が3つの部屋に分かれて玉が移る／hold4 保留4つ→やめどき→？
   （ニュース第6回・図解のアニメ）tesuryo 手数料の札2枚／kentei 検定3年→認定／nyukae 入替の流れ（承認のときの実地調査を一部省略）／keisan 20台で−1,500円
   （ニュース第7回・図解のアニメ）youbou3 要望3つの札と「貸玉の料金」は入っていない／kotowari 上限3万円の提案→「認められない」と理由2つ→遊技と賭博の線／haba 賞品の値段の目盛りと上限の線（10,560円）→上限が上がる（？）
+  （ニュース第8回・図解のアニメ）kensu 是正勧告の件数（全体 626→404件・取材 57→98件）／kentou3 第4版で検討3つ／renmark 取材の告知とつながったサイトの毎日のマーク→是正勧告／soto 店の建物の中と外（外のデータは検討中・？）
   （ニュース第3回・図解のアニメ）santen 三店方式で景品が一周する／jikagai 別会社の看板がはがれて中身が店とつながる／count19 2007→2026のカウントと「19年ぶり」
 """
 import colorsys
@@ -103,8 +104,13 @@ FX = {
     "youbou3": {"span": 4, "marks": {"c1": ["上限の引き上げ"], "c2": ["オンライン化"], "c3": ["デジタルの賞品"], "kashi": ["貸玉の話"], "shohin": ["出す賞品"]}},
     "kotowari": {"span": 7, "marks": {"ans": ["認められない"], "r1": ["射幸心を"], "kimochi": ["一発当てたろ"], "r2": ["賭博罪"], "yugi": ["あくまで遊技"], "sen": ["線なんや"]}},
     "haba": {"span": 4, "marks": {"now": ["1万560円"], "up": ["上限が上がれば"], "game": ["ゲーム機みたいな"], "kaeru": ["抱えて"], "iiwake": ["言い訳に使う"]}},
+    # ニュース第8回（広告宣伝ガイドライン第4版：是正勧告の件数・検討3つ・取材とサイトのマーク・店の外のデータ）
+    "kensu": {"span": 5, "marks": {"n404": ["404件"], "n626": ["626件"], "gen": ["35%"], "shuzai": ["第三者取材"], "n98": ["98件"], "bai": ["1.7倍"]}},
+    "kentou3": {"span": 3, "marks": {"k1": ["判断の基準"], "k2": ["店の建物の外"], "k3": ["経営者"], "k12": ["取材とデータ"]}},
+    "renmark": {"span": 5, "marks": {"poster": ["月ごとの取材"], "site": ["つながったサイト"], "mainichi": ["ほぼ毎日"], "jun": ["順に回して"], "nioi": ["匂わせ"]}},
+    "soto": {"span": 4, "marks": {"soto": ["建物の外"], "naka": ["打ってる最中"], "sumaho": ["スマホ"], "kotae": ["答え合わせ"]}},
 }
-NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba"}
+NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba", "kensu", "kentou3", "renmark", "soto"}
 
 
 # ---------------------------------------------------------------- 台本 → 時刻
@@ -348,6 +354,25 @@ def finish(fx, end, scene):
             add(g - 0.6 + 0.1 * i, "tick", 0.11)
         add(g, "impact", 0.2); add(_m(fx, "up"), "shu", 0.17); add(_m(fx, "game"), "piko", 0.16)
         add(_m(fx, "kaeru"), "pon", 0.14)
+    elif k == "kensu":
+        g = _m(fx, "n404", default=s0 + 0.6)
+        for i in range(8):
+            add(g - 0.9 + 0.1 * i, "tick", 0.1)
+        add(_m(fx, "gen"), "don", 0.24); add(_m(fx, "shuzai"), "pon", 0.15)
+        add(_m(fx, "n98"), "shu", 0.15); add(_m(fx, "bai"), "impact", 0.22)
+    elif k == "kentou3":
+        for nm in ("k1", "k2", "k3"):
+            add(_m(fx, nm), "pon", 0.16)
+        add(_m(fx, "k12"), "piko", 0.15)
+    elif k == "renmark":
+        add(_m(fx, "poster"), "pon", 0.15); add(_m(fx, "site"), "shu", 0.15)
+        md = _m(fx, "mainichi")
+        for i in range(7):
+            add(md + 0.22 * i if md is not None else None, "tick", 0.12)
+        add(_m(fx, "jun"), "piko", 0.15); add(_m(fx, "nioi"), "impact", 0.26)
+    elif k == "soto":
+        add(_m(fx, "soto"), "shu", 0.16); add(_m(fx, "naka"), "pon", 0.13)
+        add(_m(fx, "sumaho"), "piko", 0.15); add(_m(fx, "kotae"), "shu", 0.12)
     elif k == "keisan":
         g = _m(fx, "dai20", default=s0 + 0.2)
         for i in range(10):
@@ -4358,6 +4383,386 @@ def _haba(cv, t, fx):
                 _sparks(cv, gx, 590, t - m_g, a, n=40, seed=11, color=(190, 255, 220), grav=200, dur=1.1)
 
 
+# ---------------------------------------------------------------- ニュース第8回：広告宣伝ガイドライン第4版（図解のアニメ）
+AD_C = (110, 190, 255)       # 広告（全体）
+SHUZAI_C = (255, 150, 90)    # 取材
+DATA_C = (120, 230, 200)     # データ
+
+
+def _barv(cv, x, ybase, w, hmax, frac, col, a, glow=0.0):
+    """縦の棒（下から伸びる）"""
+    if a <= 0 or frac <= 0:
+        return
+    h = hmax * frac
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((x - w / 2, ybase - h, x + w / 2, ybase), 12, fill=col + (235,))
+    d.rounded_rectangle((x - w / 2 + 8, ybase - h + 8, x - w / 2 + 22, ybase - 8), 6, fill=(255, 255, 255, 60))
+    if glow > 0:
+        cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(12)), a * glow))
+    cv.alpha_composite(fade(lay, a))
+
+
+def _kensu(cv, t, fx):
+    """是正勧告の件数：左は全体（626件 → 404件、−約35%）、右は第三者取材等（57件 → 98件、約1.7倍）。
+    数字はカウントアップ。全体は縮み、取材は伸びる。数字は日遊協の報告（2026年12月4日の報道）"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m6 = _m(fx, "n626")
+    m4 = _m(fx, "n404", default=s0 + 0.6)
+    if m6 is None:
+        m6 = m4 - 0.9
+    m_g = _m(fx, "gen", default=m4 + 1.2)
+    m_s = _m(fx, "shuzai")
+    m_98 = _m(fx, "n98")
+    m_b = _m(fx, "bai")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "広告宣伝ガイドラインの是正勧告の件数", 36, W / 2, 128, a * hd, color=(225, 230, 240), glow=AD_C, glow_a=0.12, weight="bold")
+    yb, hmax = 760, 470
+    scale = hmax / 626
+    # 左：全体
+    lx = [W / 2 - 560, W / 2 - 300]
+    show_l = ease_out(prog(t, s0 + 0.2, 0.4))
+    _put(cv, "全体", 44, W / 2 - 430, 205, a * show_l, color=AD_C, glow=AD_C, glow_a=0.3)
+    for i, (lab, v, tt, col) in enumerate((("2025年\n下半期", 626, m6, (150, 165, 190)), ("2026年\n上半期", 404, m4, AD_C))):
+        if t < tt - 0.3:
+            continue
+        k = ease_out(min(1, max(0, (t - tt + 0.3) / 0.7)))
+        _barv(cv, lx[i], yb, 150, v * scale, k, col, a, glow=0.4 if i == 1 else 0)
+        n = int(round(v * k))
+        _mnum(cv, f"{n}", 64, lx[i], yb - v * scale * k - 48, a * min(1, (t - tt + 0.3) / 0.2), base=col if i else (210, 215, 230))
+        for j, ln in enumerate(lab.split("\n")):
+            _put(cv, ln, 28, lx[i], yb + 34 + j * 34, a, color=(210, 215, 230), glow=AD_C, glow_a=0.05, weight="bold")
+    if t >= m_g:
+        tl = t - m_g
+        k = ease_out_back(min(1, tl / 0.35))
+        _mput(cv, "約35%減", 70, W / 2 - 430, 300, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=AD_C, glow_a=0.6)
+        # 下向き矢印
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0, y0, x1, y1 = lx[0] + 80, yb - 626 * scale - 10, lx[1] - 80, yb - 404 * scale - 10
+        kk = ease_out(min(1, tl / 0.4))
+        d.line((x0, y0, x0 + (x1 - x0) * kk, y0 + (y1 - y0) * kk), fill=AD_C + (230,), width=8)
+        cv.alpha_composite(fade(lay, a))
+        if tl < 0.5:
+            cv.alpha_composite(fade(_edge(AD_C), 0.2 * a * math.exp(-tl / 0.4)))
+    # 右：第三者取材等
+    if m_s is None or t < m_s - 0.2:
+        return
+    rx = [W / 2 + 300, W / 2 + 560]
+    ks = ease_out(prog(t, m_s - 0.2, 0.4))
+    _put(cv, "第三者取材など", 44, W / 2 + 430, 205, a * ks, color=SHUZAI_C, glow=SHUZAI_C, glow_a=0.3)
+    m98 = m_98 if m_98 is not None else m_s + 1.0
+    for i, (lab, v, tt, col) in enumerate((("2025年\n下半期", 57, m_s, (190, 170, 160)), ("2026年\n上半期", 98, m98, SHUZAI_C))):
+        if t < tt - 0.2:
+            continue
+        k = ease_out(min(1, max(0, (t - tt + 0.2) / 0.6)))
+        hh = v * scale * 2.6   # 取材は目盛りを2.6倍に（右の枠の中で見えるように）
+        _barv(cv, rx[i], yb, 150, hh, k, col, a, glow=0.6 if i == 1 else 0)
+        n = int(round(v * k))
+        _mnum(cv, f"{n}", 64, rx[i], yb - hh * k - 48, a * min(1, (t - tt + 0.2) / 0.2), base=col if i else (225, 215, 205))
+        for j, ln in enumerate(lab.split("\n")):
+            _put(cv, ln, 28, rx[i], yb + 34 + j * 34, a, color=(210, 215, 230), glow=SHUZAI_C, glow_a=0.05, weight="bold")
+    _put(cv, "※右の棒は目盛りを拡大", 22, W / 2 + 430, 850, a * ks * 0.9, color=(170, 175, 190), glow=SHUZAI_C, glow_a=0.0, weight="bold")
+    if m_b is not None and t >= m_b:
+        tl = t - m_b
+        k = ease_out_back(min(1, tl / 0.35))
+        _mput(cv, "約1.7倍", 70, W / 2 + 430, 300, a * min(1, tl / 0.2), 0.7 + 0.3 * k, base=SHUZAI_C, glow_a=0.6)
+        if tl < 0.6:
+            cv.alpha_composite(fade(_edge(SHUZAI_C), 0.25 * a * math.exp(-tl / 0.4)))
+            _sparks(cv, rx[1], yb - 98 * scale * 2.6, tl, a, n=40, seed=21, color=(255, 200, 150), grav=500, dur=0.9)
+
+
+def _k4icon(kind, size, col):
+    """検討の札のアイコン：cam 取材（カメラの形）／web 店の外の画面（窓とグラフ）／desk 経営者（机と書類）"""
+    key = ("k4icon", kind, size, col)
+    if key not in _C:
+        s = size
+        im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        c = col + (255,); wd = max(3, s // 18)
+        if kind == "cam":
+            d.rounded_rectangle((s * 0.1, s * 0.3, s * 0.9, s * 0.82), s * 0.08, outline=c, width=wd)
+            d.rectangle((s * 0.34, s * 0.18, s * 0.6, s * 0.3), outline=c, width=wd)
+            d.ellipse((s * 0.34, s * 0.4, s * 0.66, s * 0.72), outline=c, width=wd)
+            d.ellipse((s * 0.74, s * 0.38, s * 0.82, s * 0.46), fill=c)
+        elif kind == "web":
+            d.rounded_rectangle((s * 0.08, s * 0.16, s * 0.92, s * 0.84), s * 0.06, outline=c, width=wd)
+            d.line((s * 0.08, s * 0.3, s * 0.92, s * 0.3), fill=c, width=wd)
+            for i, hh in enumerate((0.2, 0.36, 0.28, 0.44)):
+                x = s * (0.22 + 0.16 * i)
+                d.rectangle((x, s * (0.76 - hh), x + s * 0.09, s * 0.76), fill=c)
+        else:
+            d.rectangle((s * 0.08, s * 0.6, s * 0.92, s * 0.68), fill=c)
+            d.line((s * 0.18, s * 0.68, s * 0.18, s * 0.9), fill=c, width=wd); d.line((s * 0.82, s * 0.68, s * 0.82, s * 0.9), fill=c, width=wd)
+            d.polygon([(s * 0.3, s * 0.58), (s * 0.36, s * 0.2), (s * 0.66, s * 0.2), (s * 0.6, s * 0.58)], outline=c, width=wd)
+            for i in range(3):
+                y = s * (0.3 + 0.08 * i)
+                d.line((s * 0.42, y, s * 0.58, y), fill=c, width=max(2, wd - 1))
+        _C[key] = im
+    return _C[key]
+
+
+def _kcard(n, title, sub, kind, col, dim=1.0):
+    key = ("kcard08", n, title, sub, kind, col, round(dim, 2))
+    if key not in _C:
+        w, h = 470, 520
+        c = tuple(int(v * dim) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 30, fill=(16, 20, 30, 238), outline=c + (255,), width=5)
+        d.ellipse((w / 2 - 44, 26, w / 2 + 44, 114), fill=c + (255,))
+        d.text((w / 2, 71), str(n), font=ui.font("black", 60), fill=(20, 22, 30, 255), anchor="mm")
+        im.alpha_composite(_k4icon(kind, 170, c), (int(w / 2 - 85), 130))
+        f = ui.font("black", 40)
+        for i, ln in enumerate(title.split("\n")):
+            d.text((w / 2, 350 + i * 52), ln, font=f, fill=(240, 242, 250, 255), anchor="mm")
+        d.text((w / 2, 470), sub, font=ui.font("bold", 26), fill=c + (230,), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _kentou3(cv, t, fx):
+    """第4版で検討していること3つの札が順に立つ。2枚目（店の外のデータ）は少し大きく、緑の光。
+    「取材とデータ」で1枚目と2枚目を枠で囲む。上に「検討中」の帯"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.64 * a)
+    s0 = fx["start"]
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "広告宣伝ガイドライン 第4版の改訂で検討していること", 34, W / 2, 128, a * hd, color=(225, 230, 240), glow=AD_C, glow_a=0.12, weight="bold")
+    m1 = _m(fx, "k1", default=s0 + 0.8)
+    m2 = _m(fx, "k2", default=m1 + 1.6)
+    m3 = _m(fx, "k3", default=m2 + 1.4)
+    m12 = _m(fx, "k12")
+    cards = [(1, "特定の機種の\n第三者取材", "判断の基準をはっきり", "cam", SHUZAI_C, m1),
+             (2, "遊技の結果のデータ\n店の建物の外", "公開の制限", "web", DATA_C, m2),
+             (3, "経営者への\n説明の要請", "（報道の言葉どおり）", "desk", (190, 180, 255), m3)]
+    for i, (n, ti, su, kd, col, tt) in enumerate(cards):
+        if t < tt - 0.1:
+            continue
+        k = ease_out_back(min(1, max(0, (t - tt + 0.1) / 0.45)))
+        al = a * min(1, (t - tt + 0.1) / 0.25)
+        x = W / 2 + (i - 1) * 520
+        big = 1.06 if i == 1 else 1.0
+        if i == 1 and t >= m2 + 0.3:
+            pulse = 0.5 + 0.5 * math.sin((t - m2) * 4)
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((x - 250, 250, x + 250, 790), 36, fill=DATA_C + (int(60 + 50 * pulse),))
+            cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(24)), al))
+        _pput(cv, _kcard(n, ti, su, kd, col), x, 520 + 40 * (1 - k), al, (0.86 + 0.14 * k) * big)
+        tl = t - tt
+        if 0 < tl < 0.6:
+            _ring(cv, x, 290, 60 + 120 * ease_out(tl / 0.6), 4, col, al * (1 - tl / 0.6), 0.5)
+    if t >= m1:
+        tl = t - m1
+        kb = ease_out_back(min(1, tl / 0.3))
+        _pput(cv, _stamp("検討中", (255, 210, 90), 44).rotate(-6, resample=Image.BICUBIC, expand=True), W / 2 + 700, 210, a * min(1, tl / 0.15), 1.3 - 0.3 * kb)
+    if m12 is not None and t >= m12:
+        tl = t - m12
+        k = ease_out(min(1, tl / 0.4))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0 = W / 2 - 520 - 250; x1 = W / 2 + 250
+        d.rounded_rectangle((x0, 236, x1, 806), 40, outline=(255, 210, 90, int(255 * k)), width=6)
+        cv.alpha_composite(fade(lay, a))
+        _put(cv, "取材とデータ", 44, (x0 + x1) / 2, 206, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.35)
+
+
+def _poster(w, h):
+    """店の告知（ポスターの形。文字は一般的な「取材」だけ。実在の媒体名・ロゴは描かない）"""
+    key = ("poster08", w, h)
+    if key not in _C:
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 22, fill=(250, 244, 230, 245), outline=SHUZAI_C + (255,), width=6)
+        d.rectangle((20, 24, w - 20, 110), fill=SHUZAI_C + (255,))
+        d.text((w / 2, 67), "店の告知", font=ui.font("black", 40), fill=(255, 255, 255, 255), anchor="mm")
+        d.text((w / 2, 200), "月ごとの", font=ui.font("black", 46), fill=(60, 40, 30, 255), anchor="mm")
+        d.text((w / 2, 280), "取材", font=ui.font("black", 96), fill=(200, 60, 40, 255), anchor="mm")
+        d.text((w / 2, 370), "（どの台かは書いていない）", font=ui.font("bold", 24), fill=(90, 80, 70, 255), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _renmark(cv, t, fx):
+    """是正勧告の事例（第7集）の形を一般化した図：左に店の「月ごとの取材」の告知、右に取材とつながったサイトの表
+    （台番号×日付）。「ほぼ毎日」で赤いマークが日ごとに違う台に付いていき、「順に回して」で点が線でつながる（日替わりに見える）。
+    「匂わせ」で告知とサイトが線で結ばれ「是正勧告」のはんこ。台番号・機種・媒体の名前は出さない"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_p = _m(fx, "poster", default=s0 + 0.5)
+    m_site = _m(fx, "site")
+    m_day = _m(fx, "mainichi")
+    m_rot = _m(fx, "jun")
+    m_nio = _m(fx, "nioi")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "是正勧告になった例（2026年11月16日の事例集から・形を簡単にした図）", 30, W / 2, 128, a * hd, color=(225, 230, 240), glow=SHUZAI_C, glow_a=0.1, weight="bold")
+    # 左：店の告知
+    px, py = 440, 520
+    if t >= m_p - 0.2:
+        k = ease_out_back(min(1, max(0, (t - m_p + 0.2) / 0.45)))
+        _pput(cv, _poster(400, 420), px, py + 30 * (1 - k), a * min(1, (t - m_p + 0.2) / 0.25), 0.86 + 0.14 * k)
+        _put(cv, "店の中・店のSNS", 30, px, 770, a * k, color=(230, 220, 210), glow=SHUZAI_C, glow_a=0.1, weight="bold")
+    if m_site is None or t < m_site - 0.2:
+        return
+    # 右：サイトの表（台 8 × 日 7）
+    gx0, gy0, cw, ch = 900, 300, 100, 52
+    rows, cols = 8, 7
+    ks = ease_out(prog(t, m_site - 0.2, 0.45))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((gx0 - 130, gy0 - 120, gx0 + cols * cw + 30, gy0 + rows * ch + 30), 26, fill=(16, 20, 30, 238), outline=DATA_C + (255,), width=5)
+    d.rectangle((gx0 - 130, gy0 - 120, gx0 + cols * cw + 30, gy0 - 64), fill=DATA_C + (60,))
+    for r in range(rows + 1):
+        d.line((gx0, gy0 + r * ch, gx0 + cols * cw, gy0 + r * ch), fill=(90, 110, 130, 200), width=2)
+    for c in range(cols + 1):
+        d.line((gx0 + c * cw, gy0, gx0 + c * cw, gy0 + rows * ch), fill=(90, 110, 130, 200), width=2)
+    cv.alpha_composite(fade(lay, a * ks))
+    _put(cv, "取材とつながったサイト", 34, gx0 + cols * cw / 2 - 50, gy0 - 92, a * ks, color=DATA_C, glow=DATA_C, glow_a=0.3)
+    for c in range(cols):
+        _put(cv, f"{c + 1}日", 24, gx0 + c * cw + cw / 2, gy0 - 26, a * ks, color=(200, 210, 225), glow=DATA_C, glow_a=0.0, weight="bold")
+    for r in range(rows):
+        _put(cv, f"台 {chr(65 + r)}", 24, gx0 - 60, gy0 + r * ch + ch / 2, a * ks, color=(200, 210, 225), glow=DATA_C, glow_a=0.0, weight="bold")
+    # 日ごとに違う台にマーク
+    seq = [2, 5, 0, 6, 3, 7, 1]
+    md = m_day if m_day is not None else m_site + 1.2
+    pts = []
+    for c, r in enumerate(seq):
+        tt = md + 0.22 * c
+        if t < tt:
+            continue
+        k = ease_out_back(min(1, (t - tt) / 0.25))
+        cx = gx0 + c * cw + cw / 2; cy = gy0 + r * ch + ch / 2
+        pts.append((cx, cy))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        rr = 17 * k
+        d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=(235, 60, 50, 255))
+        cv.alpha_composite(fade(lay, a))
+    if len(pts) == len(seq) and t >= md + 0.22 * 7:
+        _put(cv, "マークが、ほぼ毎日", 30, gx0 + cols * cw / 2, gy0 + rows * ch + 70, a * ease_out(prog(t, md + 1.5, 0.3)), color=(255, 190, 180), glow=RED_C, glow_a=0.2, weight="bold")
+    if m_rot is not None and t >= m_rot and len(pts) > 1:
+        k = ease_out(min(1, (t - m_rot) / 0.9))
+        n = 1 + (len(pts) - 1) * k
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        for i in range(int(n)):
+            if i + 1 >= len(pts):
+                break
+            (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+            f = min(1, n - i - 0.0) if i + 1 > n - 1 else 1
+            d.line((x0, y0, x0 + (x1 - x0) * f, y0 + (y1 - y0) * f), fill=(255, 210, 90, 230), width=6)
+        cv.alpha_composite(fade(lay, a))
+        _put(cv, "日替わりに見える", 40, W / 2 + 470, 860, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.35)
+    if m_nio is not None and t >= m_nio:
+        tl = t - m_nio
+        k = ease_out(min(1, tl / 0.4))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0, x1 = px + 200, px + 200 + (gx0 - 130 - px - 200) * k
+        d.line((x0, py, x1, py), fill=RED_C + (255,), width=10)
+        cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(4)), a))
+        cv.alpha_composite(fade(lay, a))
+        if tl > 0.4:
+            kb = ease_out_back(min(1, (tl - 0.4) / 0.3))
+            _pput(cv, _stamp("是正勧告", RED_C, 60).rotate(-8, resample=Image.BICUBIC, expand=True), (px + gx0) / 2 + 40, py - 120, a * min(1, (tl - 0.4) / 0.15), 1.5 - 0.5 * kb)
+            if tl < 0.9:
+                cv.alpha_composite(fade(_edge(RED_C), 0.3 * a * math.exp(-(tl - 0.4) / 0.35)))
+
+
+def _phone(w, h, col, lit=1.0):
+    key = ("phone08", w, h, col, round(lit, 2))
+    if key not in _C:
+        c = tuple(int(v * lit) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 26, fill=(18, 22, 32, 245), outline=c + (255,), width=6)
+        d.rounded_rectangle((18, 40, w - 18, h - 50), 10, fill=(26, 34, 46, 255))
+        for i, hh in enumerate((0.3, 0.55, 0.4, 0.7, 0.5)):
+            x = 34 + i * (w - 68) / 5
+            d.rectangle((x, (h - 70) - (h - 140) * hh, x + (w - 68) / 5 - 10, h - 70), fill=c + (230,))
+        d.ellipse((w / 2 - 10, h - 38, w / 2 + 10, h - 18), outline=c + (255,), width=3)
+        _C[key] = im
+    return _C[key]
+
+
+def _soto(cv, t, fx):
+    """店の建物（左）の中に台とデータの表示、建物の外（右）にスマホの画面。報道の言葉は「営業所建物外での公開制限」。
+    「建物の外」で建物の壁の線が光り、外側に「検討中」の帯。「打ってる最中」で店の中の表示が光る（対象は外、と読める）。
+    「スマホ」で外のスマホに「？」。「答え合わせ」で電車の窓の帯が流れる。中身・範囲・時期は示されていない"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_out = _m(fx, "soto", default=s0 + 0.6)
+    m_in = _m(fx, "naka")
+    m_ph = _m(fx, "sumaho")
+    m_ans = _m(fx, "kotae")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "報道の言葉：遊技結果データの「営業所建物外」での公開制限（検討中）", 30, W / 2, 128, a * hd, color=(225, 230, 240), glow=DATA_C, glow_a=0.1, weight="bold")
+    # 建物
+    bx0, by0, bx1, by1 = 160, 260, 980, 820
+    kb = ease_out(prog(t, s0 + 0.1, 0.5))
+    glow = 0.0
+    if t >= m_out:
+        glow = 0.4 + 0.6 * math.exp(-(t - m_out) / 0.7)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.polygon([(bx0 - 30, by0), ((bx0 + bx1) / 2, by0 - 90), (bx1 + 30, by0)], fill=(30, 40, 60, 235), outline=AD_C + (255,))
+    d.rectangle((bx0, by0, bx1, by1), fill=(20, 26, 40, 230), outline=AD_C + (255,), width=int(6 + 6 * glow))
+    cv.alpha_composite(fade(lay, a * kb))
+    if glow > 0:
+        cv.alpha_composite(fade(lay.filter(ImageFilter.GaussianBlur(10)), a * glow * 0.8))
+    _put(cv, "店の建物の中", 36, (bx0 + bx1) / 2, by0 - 40, a * kb, color=AD_C, glow=AD_C, glow_a=0.3)
+    # 台と、台の上のデータの表示
+    lit_in = 1.0
+    if m_in is not None and t >= m_in:
+        lit_in = 1.0 + 0.6 * math.exp(-(t - m_in) / 0.8)
+    for i in range(4):
+        x = bx0 + 140 + i * 180
+        _pput(cv, _dai(96, AD_C, 1.0), x, 600, a * kb)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((x - 56, 400, x + 56, 470), 10, fill=(14, 40, 36, 240), outline=DATA_C + (int(min(255, 200 * lit_in)),), width=4)
+        for j in range(3):
+            hh = (0.4 + 0.25 * math.sin(i * 1.7 + j * 2.1)) * 40
+            d.rectangle((x - 40 + j * 28, 462 - hh, x - 22 + j * 28, 462), fill=DATA_C + (int(min(255, 200 * lit_in)),))
+        cv.alpha_composite(fade(lay, a * kb))
+    _put(cv, "台の上のデータの表示", 30, (bx0 + bx1) / 2, 730, a * kb, color=DATA_C, glow=DATA_C, glow_a=0.2 * lit_in, weight="bold")
+    if m_in is not None and t >= m_in:
+        k = ease_out(prog(t, m_in, 0.3))
+        _put(cv, "店の中のもの", 34, (bx0 + bx1) / 2, 785, a * k, color=(220, 240, 235), glow=DATA_C, glow_a=0.2, weight="bold")
+    # 外
+    if t < m_out - 0.1:
+        return
+    k = ease_out(prog(t, m_out - 0.1, 0.4))
+    _pput(cv, _stamp("検討中", (255, 210, 90), 40).rotate(-6, resample=Image.BICUBIC, expand=True), 1400, 240, a * k, 1.2 - 0.2 * k)
+    _put(cv, "建物の外", 40, 1400, 330, a * k, color=(255, 210, 90), glow=(255, 210, 90), glow_a=0.3)
+    # 外へ向かう点線
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for i in range(10):
+        x = bx1 + 20 + i * 28
+        if x > bx1 + 20 + 280 * k:
+            break
+        d.ellipse((x - 5, 545, x + 5, 555), fill=DATA_C + (220,))
+    cv.alpha_composite(fade(lay, a))
+    if m_ph is None or t < m_ph - 0.2:
+        return
+    kp = ease_out_back(min(1, max(0, (t - m_ph + 0.2) / 0.45)))
+    _pput(cv, _phone(230, 400, DATA_C, 0.7), 1440, 560, a * min(1, (t - m_ph + 0.2) / 0.25), 0.8 + 0.2 * kp)
+    _put(cv, "スマホ・パソコンで見るデータ", 30, 1440, 800, a * kp, color=(220, 240, 235), glow=DATA_C, glow_a=0.1, weight="bold")
+    if t >= m_ph + 0.4:
+        tl = t - m_ph - 0.4
+        kq = ease_out_back(min(1, tl / 0.35))
+        _mput(cv, "？", 150, 1440, 560, a * min(1, tl / 0.2), 0.6 + 0.4 * kq, base=(255, 210, 90), glow_a=0.6)
+        _put(cv, "中身・範囲・時期は　まだ示されていない", 30, 1440, 860, a * min(1, tl / 0.3), color=(255, 225, 160), glow=(255, 210, 90), glow_a=0.1, weight="bold")
+    if m_ans is not None and t >= m_ans:
+        tl = t - m_ans
+        k = ease_out(min(1, tl / 0.4))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        for i in range(6):
+            x = 1180 + ((i * 160 - tl * 420) % 960)
+            d.rounded_rectangle((x - 60, 900, x + 60, 960), 10, fill=(60, 80, 110, int(160 * k)))
+        cv.alpha_composite(fade(lay, a))
+        _put(cv, "帰ってからの答え合わせ", 30, 1440, 930, a * k, color=(230, 235, 245), glow=AD_C, glow_a=0.1, weight="bold")
+
+
 DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _inazuma3, "door": _door3,
         "bousou": _bousou, "flame": _flame, "knife": _knife, "yari": _yari, "kourin": _kourin, "omedetou": _omedetou,
         "lever": _lever, "rebabu": _rebabu, "honeycomb": _honeycomb, "emergency": _emergency, "spiral": _spiral,
@@ -4369,7 +4774,8 @@ DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _
         "okane": _okane, "wari": _wari, "busoku": _busoku,
         "nana": _nana, "wakaru": _wakaru, "youbou": _youbou,
         "tesuryo": _tesuryo, "kentei": _kentei, "nyukae": _nyukae, "keisan": _keisan,
-        "youbou3": _youbou3, "kotowari": _kotowari, "haba": _haba}
+        "youbou3": _youbou3, "kotowari": _kotowari, "haba": _haba,
+        "kensu": _kensu, "kentou3": _kentou3, "renmark": _renmark, "soto": _soto}
 
 
 NOTE = "※演出はイメージです。実機の演出ではありません"

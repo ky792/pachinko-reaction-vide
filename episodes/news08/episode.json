@@ -1,0 +1,8 @@
+{
+ "data": "../ken_full/data.json",
+ "data_patch": "data_patch.json",
+ "bgm": "bright_pop.wav",
+ "bgm_gain": 0.14,
+ "gap": 0.22,
+ "_note": "ニュース解説 第8回：広告宣伝ガイドライン第4版の改訂（2026年11月26日の日遊協の理事会で報告、12月4日報道）。是正勧告は626→404件（約35%減）、第三者取材の勧告は57→98件、検討3つ（取材の判断基準・遊技結果データの営業所建物外での公開制限・経営者への説明要請）。ネタ帳 docs/research/weekly/2026-12-07.md、提案 docs/proposals/news08_script.md。声は garo_history と同じ設定。画像は使わない（図解カードと演出のみ）"
+}
