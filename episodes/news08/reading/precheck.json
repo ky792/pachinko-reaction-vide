@@ -39,19 +39,6 @@
   "audio": "episodes/news08/voices/03_naze-010.wav"
  },
  {
-  "id": "03_naze-007",
-  "who": "baku",
-  "kind": "辞書にない固有名詞",
-  "where": "毎日",
-  "expect": "",
-  "reason": "辞書にない固有名詞。OpenJTalk の読み（参考・未確定）：マイニチ",
-  "level": "低",
-  "text": "毎日どこかの台にマークて、そんなん見てたら、何か意味あるんかなって思うわ。",
-  "speech": "毎日どこかの台にマークて、そんなん見てたら、何か意味あるんかなって思うわ。",
-  "kana": "マイニチドコカノダイニマークテ、ソンナンミテタラ、ナニカイミアルンカナッテオモウワ。",
-  "audio": "episodes/news08/voices/03_naze-007.wav"
- },
- {
   "id": "04_kawaru-005",
   "who": "baku",
   "kind": "辞書と違う",
