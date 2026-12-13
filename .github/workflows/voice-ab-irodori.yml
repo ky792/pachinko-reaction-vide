@@ -24,7 +24,10 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          git clone --depth 1 https://github.com/Aratako/Irodori-TTS.git ~/irodori
+          git clone --filter=blob:none https://github.com/Aratako/Irodori-TTS.git ~/irodori
+          # 依頼ファイルの irodori_before（日時）があれば、その時点の版に固定する（上流の引数の変更で声が変わらないように）
+          BEFORE=$(python3 -c "import json;print(json.load(open('voice_ab/irodori_request.json')).get('irodori_before',''))")
+          if [ -n "$BEFORE" ]; then (cd ~/irodori && git checkout -q $(git rev-list -n1 --before="$BEFORE" HEAD) && git log -1 --format='Irodori-TTS %h %ci %s'); fi
           cd ~/irodori && uv sync --extra cpu
           python -m pip install -q -r $GITHUB_WORKSPACE/requirements.txt pillow
       - name: Cache model
