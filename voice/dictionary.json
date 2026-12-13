@@ -312,6 +312,83 @@
  ],
  "rules": [
   {
+   "re": "社長",
+   "to": "シャチョウ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "収支",
+   "to": "シュウシ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "縛れる",
+   "to": "シバレル",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "自主ルール",
+   "to": "ジシュルール",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "年末年始",
+   "to": "ネンマツネンシ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "隣の台",
+   "to": "トナリノダイ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "来店",
+   "to": "ライテン",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "勝率",
+   "to": "ショウリツ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "出玉率",
+   "to": "デダマリツ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "差枚",
+   "to": "サマイ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "差玉",
+   "to": "サダマ",
+   "why": "ニュース第9回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
    "re": "第1版",
    "to": "ダイイッパン",
    "why": "ニュース第8回（予防）",
@@ -2782,6 +2859,72 @@
    "yomi": "ダイイッパン",
    "cat": "用語",
    "status": "ok"
+  },
+  {
+   "surface": "差玉",
+   "yomi": "サダマ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "差枚",
+   "yomi": "サマイ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "出玉率",
+   "yomi": "デダマリツ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "勝率",
+   "yomi": "ショウリツ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "来店",
+   "yomi": "ライテン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "隣の台",
+   "yomi": "トナリノダイ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "年末年始",
+   "yomi": "ネンマツネンシ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "自主ルール",
+   "yomi": "ジシュルール",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "縛れる",
+   "yomi": "シバレル",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "収支",
+   "yomi": "シュウシ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "社長",
+   "yomi": "シャチョウ",
+   "cat": "用語",
+   "status": "ok"
   }
  ],
  "history": [
@@ -3601,6 +3744,126 @@
    "for": "both",
    "action": "ナギ：ユーザー辞書 第1版 → ダイイッパン（アクセント 3） / バク：送る前に 第1版 → ダイイッパン",
    "note": "ニュース第8回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "差玉",
+   "yomi": "サダマ",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 差玉 → サダマ（アクセント 0） / バク：送る前に 差玉 → サダマ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "差枚",
+   "yomi": "サマイ",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 差枚 → サマイ（アクセント 0） / バク：送る前に 差枚 → サマイ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "出玉率",
+   "yomi": "デダマリツ",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 出玉率 → デダマリツ（アクセント 3） / バク：送る前に 出玉率 → デダマリツ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "勝率",
+   "yomi": "ショウリツ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 勝率 → ショウリツ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "来店",
+   "yomi": "ライテン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 来店 → ライテン",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "隣の台",
+   "yomi": "トナリノダイ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 隣の台 → トナリノダイ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "年末年始",
+   "yomi": "ネンマツネンシ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 年末年始 → ネンマツネンシ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "自主ルール",
+   "yomi": "ジシュルール",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 自主ルール → ジシュルール",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "縛れる",
+   "yomi": "シバレル",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 縛れる → シバレル",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "収支",
+   "yomi": "シュウシ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 収支 → シュウシ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "社長",
+   "yomi": "シャチョウ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 社長 → シャチョウ",
+   "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-14",
+   "surface": "第4版",
+   "yomi": "ダイヨンハン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 第4版 → ダイヨンハン",
+   "note": "ニュース第9回（予防）"
   }
  ],
  "aivis_words": [
@@ -3904,6 +4167,33 @@
   {
    "surface": "第1版",
    "pronunciation": "ダイイッパン",
+   "accent_type": 3,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "差玉",
+   "pronunciation": "サダマ",
+   "accent_type": 0,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "差枚",
+   "pronunciation": "サマイ",
+   "accent_type": 0,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "出玉率",
+   "pronunciation": "デダマリツ",
    "accent_type": 3,
    "word_type": "COMMON_NOUN",
    "priority": 8,
