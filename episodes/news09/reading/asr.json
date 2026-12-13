@@ -1,0 +1,322 @@
+{
+ "01_hairi-001": {
+  "sha1": "ec0e943bbf9beadcda891da895a2b4b879d6bc71",
+  "model": "large-v3-turbo",
+  "text": "視聴者の皆さん、こんばんは。"
+ },
+ "01_hairi-002": {
+  "sha1": "b022188eb06c35cf09484720bd4f323c6974c4b0",
+  "model": "large-v3-turbo",
+  "text": "店の外のデータの話ついに中身が出たで"
+ },
+ "01_hairi-003": {
+  "sha1": "d4818bdd716b566e94d7ab124938cc7535ab8ae1",
+  "model": "large-v3-turbo",
+  "text": "2026年12月11日、コールの協会団体4つが広告宣伝ガイドラインの大洋版を出した。"
+ },
+ "01_hairi-004": {
+  "sha1": "7256082e5b8b57bde20eeabbd803bc66cc065ced",
+  "model": "large-v3-turbo",
+  "text": "さまやスランプグラフみたいな遊戯の結果を店の建物の外で表示するのが禁止になった"
+ },
+ "01_hairi-005": {
+  "sha1": "f958a1a57b80024394d74f01f2efc11894248fb3",
+  "model": "large-v3-turbo",
+  "text": "前の回でまだ何も決まってないって言うてたやつやん"
+ },
+ "01_hairi-006": {
+  "sha1": "6beb9269e5e0f3921dd902d0c8ed0bb7850530a4",
+  "model": "large-v3-turbo",
+  "text": "そう、前の回で数えたまだわからないこと3つ、どんな制限か、どのデータか、いつからか、全部に答えが出た。"
+ },
+ "01_hairi-007": {
+  "sha1": "f6a1919d93c6ea2fec7a0ca7b70e7e0bfa2e5b5d",
+  "model": "large-v3-turbo",
+  "text": "問いは2つ店の団体が決めたルールやのになんで店の外のデータのサイトまで止まるんか"
+ },
+ "01_hairi-008": {
+  "sha1": "b8fbd79cb35956a03ec79e098976b830202b54c5",
+  "model": "large-v3-turbo",
+  "text": "ほんでいつからうちら撃つ方の何が変わるんか"
+ },
+ "01_hairi-009": {
+  "sha1": "9560469a7412fe07c86433e8578d8326a5e4c4f7",
+  "model": "large-v3-turbo",
+  "text": "教会誌の報道とガイドラインの中身を伝えた記事を元に整理していく"
+ },
+ "02_keii-001": {
+  "sha1": "006ce4e9cdb1f34ce37271b691b33d25bc92fb5d",
+  "model": "large-v3-turbo",
+  "text": "広告宣伝ガイドラインはホールの協会団体4つが作った広告の自主ルール2023年の第一版から数えてこれが4つ目の版"
+ },
+ "02_keii-002": {
+  "sha1": "3d24e87ac4d4c5fa1ee84e5f28a415dfe3887742",
+  "model": "large-v3-turbo",
+  "text": "ほぼ毎年変わってるやん"
+ },
+ "02_keii-003": {
+  "sha1": "16787644e7a0023c339924686aed52676129a5a1",
+  "model": "large-v3-turbo",
+  "text": "まず一つ目どんな制限か有利の結果を店の建物の外で表示するのが禁止"
+ },
+ "02_keii-004": {
+  "sha1": "5b3bccd6f499ec851dc69f9aa440ec41b019dc77",
+  "model": "large-v3-turbo",
+  "text": "店の自分のSNSやホームページ、店が頼んだ取材、データを公開する事業者、この3つの道が全部入る。"
+ },
+ "02_keii-005": {
+  "sha1": "823e72744c6119925ac6786fce06e231d6ce5147",
+  "model": "large-v3-turbo",
+  "text": "データのサイト、もうちゃんと入ってるんか?"
+ },
+ "02_keii-006": {
+  "sha1": "42d90ac46a79d3d3cc1d4ae7d066a1529d4fa6a7",
+  "model": "large-v3-turbo",
+  "text": "2つ目、どのデータか、さだまやさまい、スランプグラフ、他にもランキングや出玉率、勝率まで並んでる。"
+ },
+ "02_keii-007": {
+  "sha1": "d818277f794bed78efce658f8a0959d8838f2931",
+  "model": "large-v3-turbo",
+  "text": "勝率までアウトなんか家で見てたやつほぼ全部やん"
+ },
+ "02_keii-008": {
+  "sha1": "14a37fe4fc97bb3d4886860cd3b84b2bc075a7d6",
+  "model": "large-v3-turbo",
+  "text": "願いは一つだけ取材できた人が自分で打った分の結果"
+ },
+ "02_keii-009": {
+  "sha1": "4fbfcda0f513e59074b63eca1377095c060a4a58",
+  "model": "large-v3-turbo",
+  "text": "来店した人でも隣の台のグラフを載せたらアウトってことか"
+ },
+ "02_keii-010": {
+  "sha1": "351b89f993c8d3d9eaebced2176b74beb6c4a3d9",
+  "model": "large-v3-turbo",
+  "text": "そう、他のお客さんのダイヤ、前に売ってた人の分が入ると願いにならない。"
+ },
+ "02_keii-011": {
+  "sha1": "f998ac3ce70f37a5645b72237c042092feb659dd",
+  "model": "large-v3-turbo",
+  "text": "店の中は話が別店内でランキングを出す時はさだまかさまいか記事を書くことになった"
+ },
+ "02_keii-012": {
+  "sha1": "25ebacf585856b383ed6ec557cd901197ddfe972",
+  "model": "large-v3-turbo",
+  "text": "ほな、打ってる最中にダイのデータを見るのは関係ないやな。"
+ },
+ "02_keii-013": {
+  "sha1": "70fb9beee412253c73cf571bd9404d611944c251",
+  "model": "large-v3-turbo",
+  "text": "禁止されたのは建物の外での表示前の回の読み通り"
+ },
+ "02_keii-014": {
+  "sha1": "e7a7876d025eda1e2708f216a0d850b6b81dfcca",
+  "model": "large-v3-turbo",
+  "text": "ナギ、そこはドヤ顔してええとこやで"
+ },
+ "02_keii-015": {
+  "sha1": "0b634c5b8e9fed7ea546f616575dc2c3b4a91c88",
+  "model": "large-v3-turbo",
+  "text": "言葉通りに読んだだけ"
+ },
+ "03_naze-001": {
+  "sha1": "b6d09a2800cf8b05e0eaf19accc2c15c0568471c",
+  "model": "large-v3-turbo",
+  "text": "でも、これってホールの団体の自主ルールやろ?データのサイトは別の会社やのに、なんとまるん?"
+ },
+ "03_naze-002": {
+  "sha1": "5d70d76f1015cf3391acc54030655cacad8a9613",
+  "model": "large-v3-turbo",
+  "text": "書き方を見るとわかる禁止の中に店が取材を頼んで載せることや事業者にデータを渡して載せることも入ってる"
+ },
+ "03_naze-003": {
+  "sha1": "5aeda76b260ab49ab1bfe47a75c2460d7514fa05",
+  "model": "large-v3-turbo",
+  "text": "サイトや取材の表示は元をたどると店から出たデータだから店の側で止めれば外も止まるっていう作りだと思う"
+ },
+ "03_naze-004": {
+  "sha1": "19616741197dbe0acecf530c8033e6a0360e05aa",
+  "model": "large-v3-turbo",
+  "text": "ルールで縛れるのは店だけやから、店から出るところで止めたんか!"
+ },
+ "03_naze-005": {
+  "sha1": "c34620b78442ab13c41e13c9969b90cbc83f679b",
+  "model": "large-v3-turbo",
+  "text": "第三者の媒体も同じ考え方。店が頼んだり、情報を渡したり、お金を払ったり、中身を確かめたりしてたら、店の広告として扱う。"
+ },
+ "03_naze-006": {
+  "sha1": "564d4a9d41cf3f5b5661843610617e1d492d3144",
+  "model": "large-v3-turbo",
+  "text": "店の外の人が勝手に帰ったことにしても通らへんのやな"
+ },
+ "03_naze-007": {
+  "sha1": "8ec5e6d3ade7cda9267b889fa8bee2cc6346d85a",
+  "model": "large-v3-turbo",
+  "text": "設定の匂わせが第三者の媒体にだけ載ってた時は経営者に文書で説明を求める仕組みもできた"
+ },
+ "03_naze-008": {
+  "sha1": "942cbe48e43d4f229bafadbe3d4c7746dcbc3ec9",
+  "model": "large-v3-turbo",
+  "text": "社長のとこにこれなんなんって聞きに来るんか"
+ },
+ "03_naze-009": {
+  "sha1": "97f0635ac221d77e7f044645877321c4fd9f371b",
+  "model": "large-v3-turbo",
+  "text": "ここまでやる理由はサマイアグラフが第三者に集められて設定の匂わせに使われてるからって説明されてるらしい"
+ },
+ "03_naze-010": {
+  "sha1": "dff24be0cf159476d00f0b9e32e844ae0734eca3",
+  "model": "large-v3-turbo",
+  "text": "是正韓国は年に1030件を超えてた前の回で見た626件と404件を足したクズ"
+ },
+ "03_naze-011": {
+  "sha1": "0f1176fe026b94b4f93576c20064e93ee19f2267",
+  "model": "large-v3-turbo",
+  "text": "それを一件ずつ注意してたら追いつかへんもんな"
+ },
+ "04_kawaru-001": {
+  "sha1": "764ce57c7f571cae13fb268dbb129086fc0e991d",
+  "model": "large-v3-turbo",
+  "text": "で、いつからの?年末年始も普通に打つつもりやねんけど"
+ },
+ "04_kawaru-002": {
+  "sha1": "8e2468c4613eeecdb8ec316ebcbea03d887d4634",
+  "model": "large-v3-turbo",
+  "text": "日付は4つある"
+ },
+ "04_kawaru-003": {
+  "sha1": "c3d7297cc72278815e1f136a625e089b7a7419a9",
+  "model": "large-v3-turbo",
+  "text": "1つ目、2026年12月26日、店や取材の表示が新しい基準の対象になる。"
+ },
+ "04_kawaru-004": {
+  "sha1": "a998122544dc1bf546c0ee101fcee446157397e9",
+  "model": "large-v3-turbo",
+  "text": "2つ目、2027年1月11日、この日からの違反は原則是正勧告になる。"
+ },
+ "04_kawaru-005": {
+  "sha1": "15b24525a295fd43f2d1552e70e8d60d42e92978",
+  "model": "large-v3-turbo",
+  "text": "3つ目、2027年2月1日、データを公開する事業者を通した表示も、ここから対象。"
+ },
+ "04_kawaru-006": {
+  "sha1": "47186f27f2374580b60dbb21faf5bd9d625b14cc",
+  "model": "large-v3-turbo",
+  "text": "サイトの方は一月ぐらい後なんやな"
+ },
+ "04_kawaru-007": {
+  "sha1": "4c0f3623a3ba1d49b7ac907a8e2ea6810a543f4a",
+  "model": "large-v3-turbo",
+  "text": "4つ目が、2027年3月31日、年末年始も含めて取材などのやり方と効果を確かめる区切り。"
+ },
+ "04_kawaru-008": {
+  "sha1": "e2da31ede596dc3a7155646c3714b6b580f81c6f",
+  "model": "large-v3-turbo",
+  "text": "治りきってなかったら、取材の回数をもっと絞るとか、第三者の取材の禁止も含めて追加の制限を考えるって書いてある。"
+ },
+ "04_kawaru-009": {
+  "sha1": "65ada44c79c2dd9eac7bf52e7583e0439a978fcc",
+  "model": "large-v3-turbo",
+  "text": "取材そのものがなくなるかもしれへんのか"
+ },
+ "04_kawaru-010": {
+  "sha1": "0949e86c6119138e96717058605d6b74fd5516ef",
+  "model": "large-v3-turbo",
+  "text": "まだ決まってはいない。3月末までの様子次第。"
+ },
+ "04_kawaru-011": {
+  "sha1": "47e6e44db7e1b0b2a2de30024ba24b70f6709052",
+  "model": "large-v3-turbo",
+  "text": "ほんで、撃つ方としては結局何が変わるん?"
+ },
+ "04_kawaru-012": {
+  "sha1": "b612a0da2823f7f418fb0b68696e99a7e9424c40",
+  "model": "large-v3-turbo",
+  "text": "店の中でダイナデータを見るのは今回の禁止の外変わるのは家や帰り道で見る方"
+ },
+ "04_kawaru-013": {
+  "sha1": "e74168950a397d68681bc74f67be5003a326e4c2",
+  "model": "large-v3-turbo",
+  "text": "前の日のグラフを見てから行く店を決めてた人はやり方を変えなあかんな"
+ },
+ "04_kawaru-014": {
+  "sha1": "45bac9b8705677c7ecc6ee917a83002d8eb5ef91",
+  "model": "large-v3-turbo",
+  "text": "そうなると自分で打った分を自分で記録しておく人が食えると思う"
+ },
+ "04_kawaru-015": {
+  "sha1": "406af90297ccc819f781f8cf87f963623bdd586e",
+  "model": "large-v3-turbo",
+  "text": "うち自分の収支つけるの3日で飽きたんやけど"
+ },
+ "04_kawaru-016": {
+  "sha1": "14bbc57b311053493a5709812742078da0abb337",
+  "model": "large-v3-turbo",
+  "text": "研究所の点検表も三日目から白い"
+ },
+ "05_matome-001": {
+  "sha1": "edefe697d58ecc15cc9e73f2c2719426fbf6261a",
+  "model": "large-v3-turbo",
+  "text": "まとめ、2026年12月11日、コールの協会団体4つが広告専念ガイドラインの第4版を出した。"
+ },
+ "05_matome-002": {
+  "sha1": "4f85e0e260f06ddb46c54c05415c34c80160aeb8",
+  "model": "large-v3-turbo",
+  "text": "一つ目の答えルールで縛れるのは店だけせやから店が出すところ渡すところ頼むところを全部止めた"
+ },
+ "05_matome-003": {
+  "sha1": "2f28287c0ec8fb0fab916b5b8b5ce51d7a071aad",
+  "model": "large-v3-turbo",
+  "text": "2つ目の答え家で見るデータは店と取材の分が先にサイトの分が後から変わる店の中の台の表示は関係ない"
+ },
+ "05_matome-004": {
+  "sha1": "333c4ed4da8d675bbfa8a87baeba1c3aa8cc42a5",
+  "model": "large-v3-turbo",
+  "text": "日付は4つ、2026年12月26日、2027年1月11日、2月1日、そして3月31日。"
+ },
+ "05_matome-005": {
+  "sha1": "68e10ed639b9005ecc3c27659a056021d293fa17",
+  "model": "large-v3-turbo",
+  "text": "3月31日の見直しでは取材の禁止も選択肢に入ってる"
+ },
+ "05_matome-006": {
+  "sha1": "cc8ef6000d00496339aa1017fcf2c9c169a9c12e",
+  "model": "large-v3-turbo",
+  "text": "前の回のまだわからないこと3つは、これで全部答えが出た。"
+ },
+ "05_matome-007": {
+  "sha1": "713c693dc564db58d6a1e3828d727704304f1326",
+  "model": "large-v3-turbo",
+  "text": "ほな研究所のレポートも外に出さんでええなもう書かんでええやん"
+ },
+ "05_matome-008": {
+  "sha1": "07318826aabf24778d0258f5eb9c8ec06d2759da",
+  "model": "large-v3-turbo",
+  "text": "あれは広告じゃないから出して締め切りは昨日"
+ },
+ "99_ed-001": {
+  "sha1": "77b5c23bc5bc0164fef893569ce9d72f9d5ca280",
+  "model": "large-v3-turbo",
+  "text": "ここまで見てくれてありがとう"
+ },
+ "99_ed-002": {
+  "sha1": "a92cecbac5395e492943908fc93f562365344bab",
+  "model": "large-v3-turbo",
+  "text": "店の外のデータ無くなったら困る?コメントで教えてな!"
+ },
+ "99_ed-003": {
+  "sha1": "396462421c403a7a7b63dc08cd30522731affedd",
+  "model": "large-v3-turbo",
+  "text": "よかったら高評価とチャンネル登録お願いします。"
+ },
+ "99_ed-004": {
+  "sha1": "979ce8e1ad3f7983437b1783d09fb7401ef10e3a",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ },
+ "99_ed-005": {
+  "sha1": "3d11bcba5ee256e4c461be90497fdd75aaad8e65",
+  "model": "large-v3-turbo",
+  "text": "また次回。おやすみ。"
+ }
+}
