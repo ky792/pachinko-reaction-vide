@@ -27,6 +27,9 @@
    ]
   }
  ],
- "_try": 2,
- "irodori_before": "2026-12-06T23:40:00Z"
+ "_try": 3,
+ "irodori_before": "2026-12-06T23:40:00Z",
+ "only": [
+  "04_kawaru-001"
+ ]
 }
