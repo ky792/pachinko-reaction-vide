@@ -1,6 +1,13 @@
 {
  "episode": "episodes/news09",
  "model": "large-v3-turbo",
- "_run": "news09-all-1",
- "_try": 1
+ "_run": "news09-fix-1",
+ "_try": 2,
+ "only": [
+  "03_naze-010",
+  "03_naze-001",
+  "03_naze-006",
+  "04_kawaru-001",
+  "02_keii-012"
+ ]
 }
