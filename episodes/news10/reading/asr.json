@@ -1,0 +1,297 @@
+{
+ "01_hairi-001": {
+  "sha1": "155c5071cf4dacbfc7dd954226abc15b141fd42f",
+  "model": "large-v3-turbo",
+  "text": "視聴者の皆さんこんばんは"
+ },
+ "01_hairi-002": {
+  "sha1": "3170fb76df5f7540ebf7755ac40e0e649d5b1760",
+  "model": "large-v3-turbo",
+  "text": "今回はのめり込み対策の話やで"
+ },
+ "01_hairi-003": {
+  "sha1": "8c1c752ac8b0e92bbc55b8c27e8d339e5405a856",
+  "model": "large-v3-turbo",
+  "text": "2026年12月14日、大阪府警の生活安全部長がホールの組合の会合で協会に注文をつけた。"
+ },
+ "01_hairi-004": {
+  "sha1": "a01019bff8382e7645639a4c7429af2d3756f317",
+  "model": "large-v3-turbo",
+  "text": "自己申告家族申告プログラムをもっと使われるものにしてほしいって報じられてる"
+ },
+ "01_hairi-005": {
+  "sha1": "5c2480cff5f5e855fa1e4d09a05e63e70e6962ed",
+  "model": "large-v3-turbo",
+  "text": "それ自分でこの店に入れんといてって頼めるやつやろ"
+ },
+ "01_hairi-006": {
+  "sha1": "532e9246eb27f1523c2b3a22fe1178a3ce119f28",
+  "model": "large-v3-turbo",
+  "text": "そう、11月10日には警察庁も依存の対策を要請の一番目に挙げてた。"
+ },
+ "01_hairi-007": {
+  "sha1": "275de8ce88ef48433942142e3cd4af8f24325942",
+  "model": "large-v3-turbo",
+  "text": "問いは2つほとんどの店にあるのになんで使われへんのか"
+ },
+ "01_hairi-008": {
+  "sha1": "887997eaca14454d01e20549a14e2c8b1008b879",
+  "model": "large-v3-turbo",
+  "text": "ほんでこれから何が変わりそうなんか?"
+ },
+ "01_hairi-009": {
+  "sha1": "ae445999229468ae8045afb099e7a21eedd2dbec",
+  "model": "large-v3-turbo",
+  "text": "業界紙の報道とプログラムの公式の申込書をもとに整理していく"
+ },
+ "02_keii-001": {
+  "sha1": "170a8b9becda0a516f14ea51b048255504ca4b65",
+  "model": "large-v3-turbo",
+  "text": "まず中身、申し込めるのは6種類、1日に使う金額、1月に行く回数、1日に打つ時間の上限"
+ },
+ "02_keii-002": {
+  "sha1": "afff8c898f02e04032a5181ca19732dcc78e4664",
+  "model": "large-v3-turbo",
+  "text": "それと、入店制限。本人が出すものと、家族が出すもの。家族の方は、本人の同意がいるものと、いらないものがある。"
+ },
+ "02_keii-003": {
+  "sha1": "1c20dc548bf698420600a5ab9c377a9a81bfe858",
+  "model": "large-v3-turbo",
+  "text": "家族からも出せるんか本人が辞められへん時の最後の手やな"
+ },
+ "02_keii-004": {
+  "sha1": "06b0e2aa497afd4f572d1544101583518e9f255e",
+  "model": "large-v3-turbo",
+  "text": "申し込みは店に行って申し込み書を出す。3ヶ月以内の写真と顔写真付きの身分証がいる。"
+ },
+ "02_keii-005": {
+  "sha1": "7da862e92f598ad7127e3243a77ef0d8f86a853d",
+  "model": "large-v3-turbo",
+  "text": "最近撮った写真かうちゴーグルの跡がついた写真しか持ってへんわ"
+ },
+ "02_keii-006": {
+  "sha1": "08d1dbfd5dc8bba020dece13fb409726103a7c8b",
+  "model": "large-v3-turbo",
+  "text": "研究所の名札の写真もゴーグルをつけてた"
+ },
+ "02_keii-007": {
+  "sha1": "60176789239669a137c173ec1fd4780e505741d4",
+  "model": "large-v3-turbo",
+  "text": "期限は1年。帰ろうとしたらスタッフが声をかけて退店をお願いする。"
+ },
+ "02_keii-008": {
+  "sha1": "d539a5236529f2b6a71b708f5b15cba3eb1d00cc",
+  "model": "large-v3-turbo",
+  "text": "顔覚えとくんか何百人も来る店でどうやって見分けてるん?"
+ },
+ "02_keii-009": {
+  "sha1": "ed19092f6bd4b283281702affc522703fb292223",
+  "model": "large-v3-turbo",
+  "text": "スタッフの見回りと合板カメラ、顔認証がある店や会員カードを止める方法もある。"
+ },
+ "02_keii-010": {
+  "sha1": "4faf73d885260ae45cdd2d43c89038a7c5abccbd",
+  "model": "large-v3-turbo",
+  "text": "カードを止められたらジョダマはどうなるん?"
+ },
+ "02_keii-011": {
+  "sha1": "53b16141b49fb43533e2e6107343df0e0b7f2a2f",
+  "model": "large-v3-turbo",
+  "text": "止めた後の貯玉の交換は受付の時に店が案内することになってる"
+ },
+ "02_keii-012": {
+  "sha1": "077f88fe8e5da3d95e1d361c33f1df31d468a411",
+  "model": "large-v3-turbo",
+  "text": "導入している店は、2026年10月末で、自己申告が96.6%、家族申告が91.8%。"
+ },
+ "02_keii-013": {
+  "sha1": "347e657822f9e92bf73c371f45f521ff63a290dd",
+  "model": "large-v3-turbo",
+  "text": "ほぼ全部の店にあるやんほな使われてないってどういうことな?"
+ },
+ "03_naze-001": {
+  "sha1": "bceaf84c98779a3ae2f7054e29bb0c4e36f8b243",
+  "model": "large-v3-turbo",
+  "text": "少し前の数字になるけど、2024年の調査、答えた店は5,664点。"
+ },
+ "03_naze-002": {
+  "sha1": "0dd6dcdf3560bee96f5bd32e77638fd8bd811ec8",
+  "model": "large-v3-turbo",
+  "text": "自分で出す入店制限の申し込みは1393人申し込みがあった店は751点"
+ },
+ "03_naze-003": {
+  "sha1": "3130ac60ee655ea7ded7d8f325457d0ee2b9a1b0",
+  "model": "large-v3-turbo",
+  "text": "導入してる店のうち7点に1点ぐらい。他の店は入店制限の申し込みが0人だった。"
+ },
+ "03_naze-004": {
+  "sha1": "2b4e38e5821a7a865db0abfbd84c3afa25125e13",
+  "model": "large-v3-turbo",
+  "text": "店は用意してるのにほとんどの店にはまだ誰も来てへんってことか"
+ },
+ "03_naze-005": {
+  "sha1": "f6705b4ce08816ae1038212eca1a3f3d56fd7cff",
+  "model": "large-v3-turbo",
+  "text": "警察庁の講話でも勇者が伸び悩んでるって言われてる 理由は申込書を見るとだいたいわかる"
+ },
+ "03_naze-006": {
+  "sha1": "81fbe92a741a1b8281c1dc3516a354b278f3510c",
+  "model": "large-v3-turbo",
+  "text": "1つ目、自分で店に行って店員さんに写真と身分証を渡すこと。"
+ },
+ "03_naze-007": {
+  "sha1": "25f7db4f78f8b0d6f9ccc87b4043754e39d86ffa",
+  "model": "large-v3-turbo",
+  "text": "行きたくなる場所にわざわざ自分から行かなあかんのか"
+ },
+ "03_naze-008": {
+  "sha1": "c21024289817750f963056bce0af8d31c0f74413",
+  "model": "large-v3-turbo",
+  "text": "2つ目、申し込みは多分店ごと。顔認証をまとめてるチェーンもあるらしいけど、基本はそうだと思う。"
+ },
+ "03_naze-009": {
+  "sha1": "81b0dc0d6ee84f2f0d13cb54496c4b04199fb789",
+  "model": "large-v3-turbo",
+  "text": "駅前に何軒もあったら全部回らなあかんのか"
+ },
+ "03_naze-010": {
+  "sha1": "d2e9dee0a3acf0a312d7b975a7872b150dc8bab2",
+  "model": "large-v3-turbo",
+  "text": "3つ目、記念は1年。切れたらまた申し込む。"
+ },
+ "03_naze-011": {
+  "sha1": "d83c1867d01e856f548217e6b81c8f1f31637ca6",
+  "model": "large-v3-turbo",
+  "text": "それと依存症だと思われたくないっていう声も記事になってる"
+ },
+ "03_naze-012": {
+  "sha1": "a7321a7ce665064a54a6b215b89e82495530f46a",
+  "model": "large-v3-turbo",
+  "text": "入り口で名前を書くのは勇気がいるもんな打つ方の気持ちはうちもわかるわ"
+ },
+ "04_kawaru-001": {
+  "sha1": "c895a5474ba2b6672bf480442c6fed846b6b7d54",
+  "model": "large-v3-turbo",
+  "text": "で、警察は同棲って言うてるん?"
+ },
+ "04_kawaru-002": {
+  "sha1": "e09d72963abdaf7d682a11d6ec9afdf5cca42b21",
+  "model": "large-v3-turbo",
+  "text": "警察庁が挙げたのは2つ。まとめて申告できる仕組みと、デジタルで本人を確かめる仕組み。"
+ },
+ "04_kawaru-003": {
+  "sha1": "32688ba74a816df14b6114381ffb7a439e31e490",
+  "model": "large-v3-turbo",
+  "text": "今は店ごとに紙で申し込む、それを一回の申し込みでまとめて届くようにするっていう考え方。"
+ },
+ "04_kawaru-004": {
+  "sha1": "3e2cf2c093628e864b50695b75ce821d2e314247",
+  "model": "large-v3-turbo",
+  "text": "一回出したら駅前の店も隣町の店も全部入れんようになるんか"
+ },
+ "04_kawaru-005": {
+  "sha1": "fdbc8fe3d05fb75f0872f14c2f6a7e27da737c64",
+  "model": "large-v3-turbo",
+  "text": "その検討を急いでほしいって報じられてる1年前の講話ではネットで申し込む方法の検討も上がってた"
+ },
+ "04_kawaru-006": {
+  "sha1": "63ba9dd3740caa2e63214f760f3e2aafb6055e76",
+  "model": "large-v3-turbo",
+  "text": "ほな、家からスマホで出金を頼めるようになるかもしれへんのか。"
+ },
+ "04_kawaru-007": {
+  "sha1": "bc05cd70f490253b4da93b4c7ce5db3dc29efcfa",
+  "model": "large-v3-turbo",
+  "text": "まだ決まってはいない。目安は1年半ぐらい先にある政府の基本計画の見直し。"
+ },
+ "04_kawaru-008": {
+  "sha1": "3c38c3a7073b3fbf2728f75177ca78feca57c543",
+  "model": "large-v3-turbo",
+  "text": "ほんで、撃つ方としては今何が変わるん?"
+ },
+ "04_kawaru-009": {
+  "sha1": "faa8d67396d3ae30906f9abc628dc44716fe2bcd",
+  "model": "large-v3-turbo",
+  "text": "今すぐ変わることはない仕組みはもうほとんどの店にある"
+ },
+ "04_kawaru-010": {
+  "sha1": "59fe47e396c4c5802fe7a874f88bfb9e9718d2aa",
+  "model": "large-v3-turbo",
+  "text": "使うかどうかは自分で決められる家族が心配してたら家族からも出せる"
+ },
+ "04_kawaru-011": {
+  "sha1": "dd1b32b6b4f59c49d812ff6c955440777aa2f79d",
+  "model": "large-v3-turbo",
+  "text": "困った時は店の入り口のポスターに相談の窓口も載ってるで!"
+ },
+ "04_kawaru-012": {
+  "sha1": "c2f8247cd7085b3f0613c5ef53fd69f3887f4d75",
+  "model": "large-v3-turbo",
+  "text": "リカバリーサポートネットワーク、概要欄にも相談先を載せておく。"
+ },
+ "05_matome-001": {
+  "sha1": "58aaaca1eb3567e99dfa960a01e144d42621a443",
+  "model": "large-v3-turbo",
+  "text": "まとめ。2026年12月14日、大阪府警は自己申告家族申告プログラムをもっと使われるものにするよう求めた。"
+ },
+ "05_matome-002": {
+  "sha1": "c83d176dfabadde092b0aaeb2e2db88796203ba9",
+  "model": "large-v3-turbo",
+  "text": "1つ目の答え店はほぼ全部用意してる今も店に行って写真と身分証を出して1年ごとそこが重い"
+ },
+ "05_matome-003": {
+  "sha1": "5566315180a5f3e99492ef914d7015b31ecec7b0",
+  "model": "large-v3-turbo",
+  "text": "2つ目の答えまとめて申告とデジタルの本人確認を検討中まだ決まってはいない"
+ },
+ "05_matome-004": {
+  "sha1": "160818a7649ccf42b6c67fc5531debed06ce649d",
+  "model": "large-v3-turbo",
+  "text": "導入は96.6%。2024年の調査で入店制限の申し込みがあった店は7.21点。"
+ },
+ "05_matome-005": {
+  "sha1": "17f23eef556deb34b254822ddcfb9c1158afcc60",
+  "model": "large-v3-turbo",
+  "text": "仕組みはあるだけだと役に立たない使える形にするのが次の宿題"
+ },
+ "05_matome-006": {
+  "sha1": "5227f39ec20a5752ac24edf01bf22880419d21e7",
+  "model": "large-v3-turbo",
+  "text": "宿題言うたらなぎうちの部品代に上限とか申告してへんやろな"
+ },
+ "05_matome-007": {
+  "sha1": "af5ee2958b49f7f754eef2c7077f9984f05443b2",
+  "model": "large-v3-turbo",
+  "text": "家族申告で出しておいたひと月3万円まで"
+ },
+ "99_ed-001": {
+  "sha1": "507244bfc35dd089a150dd51a55da7d33e275bb8",
+  "model": "large-v3-turbo",
+  "text": "ここまで見てくれてありがとう"
+ },
+ "99_ed-002": {
+  "sha1": "83d6557aa5023ad5a9caf4eb605fedc7f6ab7b33",
+  "model": "large-v3-turbo",
+  "text": "自分や家族のことで困ったら概要欄の相談先を見てね"
+ },
+ "99_ed-003": {
+  "sha1": "3e34c951b2632c8531f71cbfcd2605183151cf72",
+  "model": "large-v3-turbo",
+  "text": "この仕組み知ってた?コメントで教えてな"
+ },
+ "99_ed-004": {
+  "sha1": "39afa053f0ee8274f4abfdb37209de6577777aef",
+  "model": "large-v3-turbo",
+  "text": "よかったら高評価とチャンネル登録お願いします"
+ },
+ "99_ed-005": {
+  "sha1": "4e7b9001d3bcb0ce32e5470238b25d8b33883e3d",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ },
+ "99_ed-006": {
+  "sha1": "7e4575ddc9b173e5a2bd4ce132f339850f89a8d1",
+  "model": "large-v3-turbo",
+  "text": "また次回おやすみ"
+ }
+}
