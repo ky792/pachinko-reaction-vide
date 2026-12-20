@@ -4114,6 +4114,16 @@
    "for": "baku",
    "action": "バク：送る前に 本人確認 → ホンニンカクニン",
    "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "入店制限",
+   "yomi": "ニュウテンセイゲン",
+   "heard": "イレテンセエゲン",
+   "line": "news10:02_keii-002",
+   "for": "nagi",
+   "action": "ナギ：ユーザー辞書 入店制限 → ニュウテンセイゲン（アクセント 5）",
+   "note": "ニュース第10回"
   }
  ],
  "aivis_words": [
@@ -4454,6 +4464,15 @@
    "surface": "貯玉",
    "pronunciation": "チョダマ",
    "accent_type": 0,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "入店制限",
+   "pronunciation": "ニュウテンセイゲン",
+   "accent_type": 5,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",
