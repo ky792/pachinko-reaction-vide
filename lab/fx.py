@@ -119,8 +119,14 @@ FX = {
                                      "k3": ["お金を払ったり"], "k4": ["確かめたり"], "kokoku": ["店の広告"], "keiei": ["経営者"], "bunsho": ["文書で"]}},
     "hizuke": {"span": 8, "marks": {"d1": ["12月26日"], "d2": ["1月11日"], "d3": ["2月1日"], "saito": ["ひと月"], "d4": ["3月31日"], "nenmatsu": ["年末年始"],
                                     "kinshi": ["禁止も"], "nakunaru": ["無くなる"], "mada": ["決まってはいない"]}},
+    # ニュース第10回（自己申告・家族申告プログラム：申し込みの流れ・7店に1店・まとめて申告の検討）
+    "shinkoku": {"span": 6, "marks": {"mise": ["店に行って"], "shashin": ["写真と"], "mibun": ["身分証"], "goggle": ["ゴーグル"], "kigen": ["期限は1年"],
+                                      "koe": ["声をかけて"], "taiten": ["退店"], "mimawari": ["見回り"], "camera": ["防犯カメラ"], "kao": ["顔認証"], "card": ["会員カード"]}},
+    "nanaten": {"span": 4, "marks": {"kaito": ["5664店"], "ninzu": ["1393人"], "mise751": ["751店"], "nana": ["7店に1店"], "zero": ["0人"], "hoka": ["ほとんどの店"]}},
+    "ikkatsu": {"span": 5, "marks": {"ima": ["店ごとに"], "kami": ["紙で"], "matome": ["まとめて届く"], "tonari": ["隣町"], "kento": ["検討を急いで"],
+                                     "net": ["ネットで"], "sumaho": ["スマホ"], "mada": ["決まってはいない"], "keikaku": ["基本計画"]}},
 }
-NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba", "kensu", "kentou3", "renmark", "soto", "kinshi", "deguchi", "hizuke"}
+NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba", "kensu", "kentou3", "renmark", "soto", "kinshi", "deguchi", "hizuke", "shinkoku", "nanaten", "ikkatsu"}
 
 
 # ---------------------------------------------------------------- 台本 → 時刻
@@ -407,6 +413,24 @@ def finish(fx, end, scene):
         for nm in ("d1", "d2", "d3", "d4"):
             add(_m(fx, nm), "pon", 0.17)
         add(_m(fx, "saito"), "piko", 0.14); add(_m(fx, "kinshi"), "don", 0.22); add(_m(fx, "nakunaru"), "impact", 0.22); add(_m(fx, "mada"), "pon", 0.16)
+    elif k == "shinkoku":
+        add(_m(fx, "mise"), "pon", 0.15)
+        for nm in ("shashin", "mibun"):
+            add(_m(fx, nm), "pon", 0.15)
+        add(_m(fx, "goggle"), "piko", 0.16); add(_m(fx, "kigen"), "shu", 0.14)
+        add(_m(fx, "koe"), "pon", 0.14); add(_m(fx, "taiten"), "shu", 0.12)
+        for nm in ("mimawari", "camera", "kao", "card"):
+            add(_m(fx, nm), "tick", 0.15)
+    elif k == "nanaten":
+        for nm in ("kaito", "ninzu", "mise751"):
+            add(_m(fx, nm), "pon", 0.16)
+        add(_m(fx, "nana"), "impact", 0.2)
+        z = _m(fx, "zero")
+        for i in range(6):
+            add(z + 0.06 * i if z is not None else None, "tick", 0.1)
+    elif k == "ikkatsu":
+        add(_m(fx, "ima"), "shu", 0.12); add(_m(fx, "matome"), "don", 0.2); add(_m(fx, "tonari"), "pon", 0.15)
+        add(_m(fx, "net"), "piko", 0.15); add(_m(fx, "sumaho"), "impact", 0.2); add(_m(fx, "mada"), "pon", 0.16); add(_m(fx, "keikaku"), "shu", 0.12)
     elif k == "keisan":
         g = _m(fx, "dai20", default=s0 + 0.2)
         for i in range(10):
@@ -5208,6 +5232,342 @@ def _hizuke(cv, t, fx):
             cv.alpha_composite(fade(_edge(OUT_C), 0.25 * a * math.exp(-tl / 0.35)))
 
 
+# ---------------------------------------------------------------- ニュース第10回：自己申告・家族申告プログラム（図解のアニメ）
+CARE_C = (150, 200, 255)     # 申告プログラム（落ち着いた青）
+WARM_C = (255, 200, 120)     # 人・家族
+GRAY_C = (120, 128, 145)
+
+
+def _mini_shop(w, col, lit=1.0, label=None):
+    """小さい店のアイコン（屋根と入口だけ。実在の店・看板は描かない）"""
+    key = ("minishop10", w, col, round(lit, 2), label)
+    if key not in _C:
+        h = int(w * 0.95)
+        c = tuple(int(v * lit) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.polygon([(4, h * 0.36), (w / 2, 4), (w - 5, h * 0.36)], fill=(28, 34, 50, 240), outline=c + (255,))
+        d.rectangle((w * 0.12, h * 0.36, w * 0.88, h - 4), fill=(20, 24, 36, 240), outline=c + (255,), width=max(3, w // 30))
+        d.rectangle((w * 0.38, h * 0.6, w * 0.62, h - 4), fill=c + (150,))
+        for i in range(2):
+            x = w * (0.18 + 0.48 * i)
+            d.rectangle((x, h * 0.46, x + w * 0.16, h * 0.56), fill=c + (110,))
+        if label:
+            d.text((w / 2, h * 0.24), label, font=ui.font("black", max(14, w // 6)), fill=c + (255,), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _step(n, title, sub, kind, col, lit=1.0, goggle=0.0):
+    """手続きの札（番号＋絵＋見出し）。kind: shop 店に行く／photo 写真／id 身分証／form 申込書"""
+    key = ("step10", n, title, sub, kind, col, round(lit, 2), round(goggle, 2))
+    if key not in _C:
+        w, h = 330, 380
+        c = tuple(int(v * lit) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 26, fill=(16, 20, 30, 240), outline=c + (255,), width=5)
+        d.ellipse((22, 18, 82, 78), fill=c + (255,))
+        d.text((52, 48), str(n), font=ui.font("black", 40), fill=(20, 22, 30, 255), anchor="mm")
+        cx, cy = w / 2, 160
+        if kind == "shop":
+            im.alpha_composite(_mini_shop(150, c), (int(cx - 75), int(cy - 70)))
+        elif kind == "photo":
+            d.rounded_rectangle((cx - 62, cy - 78, cx + 62, cy + 78), 8, fill=(235, 238, 246, 255), outline=c + (255,), width=5)
+            d.ellipse((cx - 28, cy - 52, cx + 28, cy + 4), fill=(120, 130, 150, 255))
+            d.rounded_rectangle((cx - 46, cy + 10, cx + 46, cy + 76), 24, fill=(120, 130, 150, 255))
+            if goggle > 0:
+                ga = int(255 * goggle)
+                d.rounded_rectangle((cx - 34, cy - 36, cx + 34, cy - 14), 10, fill=(255, 160, 70, ga), outline=(60, 40, 20, ga), width=3)
+                d.ellipse((cx - 28, cy - 33, cx - 6, cy - 17), fill=(140, 220, 255, ga))
+                d.ellipse((cx + 6, cy - 33, cx + 28, cy - 17), fill=(140, 220, 255, ga))
+        elif kind == "id":
+            d.rounded_rectangle((cx - 100, cy - 62, cx + 100, cy + 62), 14, fill=(235, 238, 246, 255), outline=c + (255,), width=5)
+            d.rectangle((cx - 84, cy - 42, cx - 24, cy + 38), fill=(150, 160, 180, 255))
+            d.ellipse((cx - 68, cy - 34, cx - 40, cy - 6), fill=(235, 238, 246, 255))
+            for i in range(4):
+                d.line((cx - 8, cy - 32 + i * 22, cx + 82, cy - 32 + i * 22), fill=(150, 160, 180, 255), width=6)
+        else:
+            im.alpha_composite(_doc(c, 120), (int(cx - 60), int(cy - 80)))
+            d.line((cx - 40, cy + 60, cx + 10, cy + 48, cx + 40, cy + 64), fill=(60, 70, 100, 255), width=4)
+        f = ui.font("black", 38)
+        d.text((w / 2, 288), title, font=f, fill=(240, 242, 250, int(255 * min(1, lit))), anchor="mm")
+        d.text((w / 2, 338), sub, font=ui.font("bold", 25), fill=c + (235,), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _shinkoku(cv, t, fx):
+    """申し込みの流れ：①店に行く ②写真（3か月以内）③身分証（顔写真付き）④申込書（本人が署名）を左から順に。
+    「ゴーグル」で写真の札にゴーグルの落書き。「期限は1年」で輪のメーターが一周（受付から1年）。
+    「声をかけて」で入口の場面（人→スタッフの吹き出し）、「退店」で人が入口から外へ戻る矢印。
+    「見回り・防犯カメラ・顔認証・会員カード」で確かめ方の札が1つずつ光る。中身は公式の申込書の説明にあるものだけ"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "自己申告・家族申告プログラム　申し込みの流れ（公式の申込書の説明から）", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    m_mi = _m(fx, "mise", default=s0 + 0.3)
+    m_sh = _m(fx, "shashin")
+    m_id = _m(fx, "mibun")
+    m_go = _m(fx, "goggle")
+    m_ki = _m(fx, "kigen")
+    m_ko = _m(fx, "koe")
+    m_ta = _m(fx, "taiten")
+    phase2 = m_ki is not None and t >= m_ki - 0.2
+    p2 = ease_in_out(prog(t, m_ki - 0.2, 0.6)) if m_ki is not None else 0.0
+    # 手続きの札（第2段階で上に小さく寄る）
+    steps = [(1, "店に行く", "その店の受付へ", "shop", m_mi),
+             (2, "写真", "3か月以内", "photo", m_sh),
+             (3, "身分証", "顔写真付き", "id", m_id),
+             (4, "申込書", "名前は本人が書く", "form", m_id + 0.9 if m_id is not None else None)]
+    for i, (n, ti, su, kd, tt) in enumerate(steps):
+        if tt is None or t < tt - 0.15:
+            continue
+        k = ease_out_back(min(1, (t - tt + 0.15) / 0.4))
+        al = a * min(1, (t - tt + 0.15) / 0.25)
+        gg = 0.0
+        if kd == "photo" and m_go is not None and t >= m_go:
+            gg = min(1, (t - m_go) / 0.3)
+        sc = (0.8 + 0.2 * k) * (1 - 0.42 * p2)
+        x = 300 + i * 440 - p2 * (i * 440 - i * 250 + 120)
+        y = 470 - p2 * 220
+        _pput(cv, _step(n, ti, su, kd, CARE_C, 1.0, gg), x, y, al, sc)
+        if i < 3 and t >= tt + 0.3 and p2 < 0.5:
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            ax = x + 190
+            d.polygon([(ax, y - 22), (ax + 40, y), (ax, y + 22)], fill=CARE_C + (220,))
+            cv.alpha_composite(fade(lay, al * (1 - 2 * p2)))
+        if kd == "photo" and m_go is not None and 0 <= t - m_go < 0.7:
+            _sparks(cv, x, y - 60 * sc, t - m_go, al, n=24, seed=101, color=(255, 200, 120), grav=200, dur=0.7)
+    # 期限 1年 の輪
+    if phase2:
+        k = ease_out(prog(t, m_ki, 0.4))
+        cx, cy, r = 1640, 250, 92
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(50, 60, 80, 255), width=16)
+        sweep = 360 * ease_in_out(prog(t, m_ki + 0.1, 1.4))
+        d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + sweep, fill=OUT_C + (255,), width=16)
+        cv.alpha_composite(fade(lay, a * k))
+        _put(cv, "1年", 56, cx, cy - 8, a * k, color=(250, 250, 255), glow=OUT_C, glow_a=0.35)
+        _put(cv, "受付から", 24, cx, cy + 38, a * k, color=OUT_C, glow=OUT_C, glow_a=0.1, weight="bold")
+    # 入口の場面
+    if m_ko is not None and t >= m_ko - 0.2:
+        k = ease_out(prog(t, m_ko - 0.2, 0.45))
+        al = a * k
+        ex0, ey0, ex1, ey1 = 260, 470, 1120, 850
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((ex0, ey0, ex1, ey1), 26, fill=(14, 18, 28, 235), outline=CARE_C + (180,), width=4)
+        d.rectangle((640, 560, 760, 830), fill=(30, 40, 60, 255), outline=CARE_C + (255,), width=5)
+        d.line((700, 560, 700, 830), fill=CARE_C + (200,), width=3)
+        cv.alpha_composite(fade(lay, al))
+        _put(cv, "入口", 28, 700, 528, al, color=CARE_C, glow=CARE_C, glow_a=0.2, weight="bold")
+        # 申し込んだ人（左から入口へ → 退店で戻る）
+        px = 380 + 180 * ease_out(prog(t, m_ko - 0.2, 0.8))
+        if m_ta is not None and t >= m_ta:
+            px -= 160 * ease_in_out(prog(t, m_ta + 0.2, 0.9))
+        _pput(cv, _person(WARM_C, 1.0, 84), px, 740, al)
+        # スタッフと吹き出し
+        _pput(cv, _person((150, 220, 200), 1.0, 84), 860, 740, al)
+        _put(cv, "スタッフ", 24, 860, 815, al, color=(180, 235, 220), glow=OK_C, glow_a=0.1, weight="bold")
+        bk = ease_out_back(min(1, max(0, (t - m_ko) / 0.35)))
+        if t >= m_ko:
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((800, 600, 1100, 680), 22, fill=(240, 244, 252, 245))
+            d.polygon([(850, 678), (880, 678), (862, 708)], fill=(240, 244, 252, 245))
+            msg = "申し込みが出ています" if (m_ta is None or t < m_ta) else "ご退店をお願いします"
+            d.text((950, 640), msg, font=ui.font("black", 26), fill=(30, 36, 50, 255), anchor="mm")
+            cv.alpha_composite(fade(lay, al * min(1, (t - m_ko) / 0.2) * (0.85 + 0.15 * bk)))
+        if m_ta is not None and t >= m_ta:
+            k2 = ease_out(prog(t, m_ta, 0.4))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.line((600, 640, 360, 640), fill=OUT_C + (255,), width=10)
+            d.polygon([(360, 620), (320, 640), (360, 660)], fill=OUT_C + (255,))
+            cv.alpha_composite(fade(lay, al * k2))
+            _put(cv, "退店をお願い", 30, 470, 600, al * k2, color=OUT_C, glow=OUT_C, glow_a=0.2)
+    # 確かめ方の札
+    checks = [("mimawari", "スタッフの見回り"), ("camera", "防犯カメラ"), ("kao", "顔認証（ある店だけ）"), ("card", "会員カードを止める")]
+    for i, (nm, lb) in enumerate(checks):
+        tt = _m(fx, nm)
+        if tt is None or t < tt - 0.1:
+            continue
+        k = ease_out_back(min(1, (t - tt + 0.1) / 0.35))
+        al = a * min(1, (t - tt + 0.1) / 0.2)
+        y = 500 + i * 90
+        lit = 1.0 + 0.6 * math.exp(-(t - tt) / 0.5) if t >= tt else 1.0
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((1200, y - 38, 1760, y + 38), 18, fill=(16, 24, 36, 240), outline=tuple(min(255, int(v * lit)) for v in OK_C) + (255,), width=4)
+        d.ellipse((1222, y - 16, 1254, y + 16), fill=OK_C + (255,))
+        cv.alpha_composite(fade(lay, al))
+        _put(cv, lb, 32, 1500, y, al, 0.85 + 0.15 * k, color=(235, 245, 240), glow=OK_C, glow_a=0.15 * lit, weight="bold")
+
+
+def _nanaten(cv, t, fx):
+    """2024年の調査：答えた店 5,664店 → 自己申告の入店制限の申し込み 1,393人 → 申し込みがあった店 751店。
+    店のアイコン7つのうち1つだけが光り（751÷5,327＝約14%）、残り6つに「0人」。棒で 14% を見せる。数字は報道（グリーンべると）のとおり"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_ka = _m(fx, "kaito", default=s0 + 0.5)
+    m_ni = _m(fx, "ninzu")
+    m_75 = _m(fx, "mise751")
+    m_na = _m(fx, "nana")
+    m_ze = _m(fx, "zero")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "2024年の依存対策実施状況調査（全日遊連）　自己申告プログラムの「入店制限」", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    # 上の数字の札
+    nums = [(m_ka, "答えた店", 5664, "店", CARE_C, 360), (m_ni, "入店制限の申し込み", 1393, "人", WARM_C, 960), (m_75, "申し込みがあった店", 751, "店", OK_C, 1560)]
+    for tt, lb, v, unit, col, x in nums:
+        if tt is None or t < tt - 0.15:
+            continue
+        k = ease_out_back(min(1, (t - tt + 0.15) / 0.4))
+        al = a * min(1, (t - tt + 0.15) / 0.25)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((x - 260, 180, x + 260, 360), 26, fill=(16, 20, 30, 240), outline=col + (255,), width=5)
+        cv.alpha_composite(fade(lay, al))
+        _put(cv, lb, 30, x, 222, al, color=col, glow=col, glow_a=0.15, weight="bold")
+        cnt = int(round(v * ease_out(prog(t, tt, 0.9))))
+        _put(cv, f"{cnt:,}{unit}", 80, x, 300, al, 0.85 + 0.15 * k, color=(250, 250, 255), glow=col, glow_a=0.35)
+    # 店7つ
+    if m_75 is not None and t >= m_75 - 0.3:
+        k0 = ease_out(prog(t, m_75 - 0.3, 0.5))
+        lit_t = m_na if m_na is not None else m_75 + 1.5
+        for i in range(7):
+            x = 300 + i * 220
+            appear = m_75 - 0.3 + 0.08 * i
+            if t < appear:
+                continue
+            kk = ease_out_back(min(1, (t - appear) / 0.35))
+            al = a * min(1, (t - appear) / 0.2)
+            on = (i == 3)
+            if t >= lit_t:
+                dim = 1.0 if on else max(0.45, 1 - 0.55 * ease_out(prog(t, lit_t, 0.5)))
+            else:
+                dim = 1.0
+            col = OK_C if (on and t >= lit_t) else (CARE_C if t < lit_t else GRAY_C)
+            _pput(cv, _mini_shop(150, col, dim), x, 520, al, (0.8 + 0.2 * kk) * (1.12 if on and t >= lit_t else 1.0))
+            if on and t >= lit_t and t - lit_t < 0.8:
+                _sparks(cv, x, 480, t - lit_t, al, n=26, seed=77, color=(190, 255, 220), grav=150, dur=0.8)
+            if not on and m_ze is not None and t >= m_ze + 0.06 * i:
+                kz = ease_out(prog(t, m_ze + 0.06 * i, 0.3))
+                _put(cv, "0人", 34, x, 630, al * kz, color=(200, 205, 220), glow=GRAY_C, glow_a=0.15)
+        if t >= lit_t:
+            kl = ease_out(prog(t, lit_t, 0.45))
+            _put(cv, "7店に1店ぐらい", 48, 960, 700, a * kl, color=OK_C, glow=OK_C, glow_a=0.35)
+            # 14% の棒
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            bx0, bx1, by = 460, 1460, 775
+            d.rounded_rectangle((bx0, by - 20, bx1, by + 20), 20, fill=(40, 46, 60, 255))
+            fr = 751 / 5327 * ease_out(prog(t, lit_t + 0.2, 0.8))
+            d.rounded_rectangle((bx0, by - 20, bx0 + (bx1 - bx0) * max(fr, 0.02), by + 20), 20, fill=OK_C + (255,))
+            cv.alpha_composite(fade(lay, a * kl))
+            _put(cv, "751店 ÷ 導入5,327店 ＝ 約14%", 28, 960, 830, a * kl, color=(220, 230, 240), glow=OK_C, glow_a=0.1, weight="bold")
+        _ = k0
+
+
+def _ikkatsu(cv, t, fx):
+    """今：人が紙を1枚ずつ、店ごとに持っていく（3つの店へ別々の矢印）。
+    「まとめて届く」で紙が1枚にまとまり、真ん中の「まとめて申告（検討）」の箱から6つの店へ同時に線がのびて光る。「隣町」で遠くの店が足される。
+    「ネットで」で左の家のスマホが光り、紙の代わりにスマホから箱へ。「決まってはいない」で「まだ決まっていない」のはんこ、下に「目安：約1年半後 国の基本計画の変更」"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_im = _m(fx, "ima", default=s0 + 0.3)
+    m_ma = _m(fx, "matome")
+    m_to = _m(fx, "tonari")
+    m_ne = _m(fx, "net")
+    m_sm = _m(fx, "sumaho")
+    m_da = _m(fx, "mada")
+    m_kk = _m(fx, "keikaku")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "警察庁が検討を求めたこと：まとめて申告・デジタルの本人確認", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    pm = ease_in_out(prog(t, m_ma, 0.7)) if m_ma is not None else 0.0
+    # 左：申し込む人（家）
+    _pput(cv, _person(WARM_C, 1.0, 96), 240, 520, a * ease_out(prog(t, s0, 0.4)))
+    _put(cv, "申し込む人", 28, 240, 620, a * hd, color=WARM_C, glow=WARM_C, glow_a=0.15, weight="bold")
+    # ラベル（今／検討）
+    tag = "今：店ごとに、紙で" if pm < 0.5 else "検討：1回で、まとめて届く"
+    tagc = (220, 225, 235) if pm < 0.5 else OUT_C
+    _put(cv, tag, 40, 1100, 200, a * hd, color=tagc, glow=tagc, glow_a=0.25)
+    shops = [(1180, 330), (1300, 540), (1180, 750)]
+    extra = [(1560, 300), (1700, 520), (1560, 740)]
+    hub = (760, 545)
+    # 店
+    for i, (x, y) in enumerate(shops):
+        k = ease_out_back(min(1, max(0, (t - m_im - 0.1 * i) / 0.35)))
+        lit = 1.0
+        col = CARE_C
+        if pm > 0:
+            col = OK_C
+        _pput(cv, _mini_shop(140, col, lit), x, y, a * min(1, max(0, (t - m_im - 0.1 * i) / 0.2)), 0.8 + 0.2 * k)
+    if m_to is not None:
+        for i, (x, y) in enumerate(extra):
+            tt = m_to + 0.12 * i
+            if t < tt:
+                continue
+            k = ease_out_back(min(1, (t - tt) / 0.35))
+            _pput(cv, _mini_shop(120, OK_C, 1.0), x, y, a * min(1, (t - tt) / 0.2), 0.8 + 0.2 * k)
+        if t >= m_to:
+            _put(cv, "隣町の店も", 30, 1640, 840, a * ease_out(prog(t, m_to, 0.4)), color=OK_C, glow=OK_C, glow_a=0.2, weight="bold")
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    # 今：3本の別々の道（紙が1枚ずつ動く）
+    if pm < 1:
+        for i, (x, y) in enumerate(shops):
+            d.line((300, 520, x - 80, y), fill=(200, 205, 220, int(200 * (1 - pm))), width=4)
+        cv.alpha_composite(fade(lay, a))
+        for i, (x, y) in enumerate(shops):
+            ph = ((t - m_im) * 0.5 + i / 3) % 1.0
+            if t < m_im:
+                break
+            px = 300 + (x - 80 - 300) * ph; py = 520 + (y - 520) * ph
+            _pput(cv, _doc((200, 205, 220), 46), px, py, a * (1 - pm) * min(1, ph * 6, (1 - ph) * 6))
+    # 検討：箱から全部の店へ
+    if pm > 0:
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        targets = list(shops) + (extra if (m_to is not None and t >= m_to) else [])
+        for (x, y) in targets:
+            d.line((hub[0] + 120, hub[1], x - 70, y), fill=OK_C + (220,), width=5)
+        d.line((300, 520, hub[0] - 130, hub[1]), fill=OUT_C + (230,), width=7)
+        cv.alpha_composite(fade(lay, a * pm))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((hub[0] - 130, hub[1] - 70, hub[0] + 130, hub[1] + 70), 24, fill=(36, 30, 18, 245), outline=OUT_C + (255,), width=5)
+        cv.alpha_composite(fade(lay, a * pm))
+        _put(cv, "まとめて申告", 34, hub[0], hub[1] - 16, a * pm, color=(255, 240, 210), glow=OUT_C, glow_a=0.3)
+        _put(cv, "（検討）", 26, hub[0], hub[1] + 30, a * pm, color=OUT_C, glow=OUT_C, glow_a=0.1, weight="bold")
+        # 光の粒
+        for j, (x, y) in enumerate(targets):
+            ph = ((t - m_ma) * 0.8 + j * 0.13) % 1.0
+            px = hub[0] + 120 + (x - 70 - hub[0] - 120) * ph; py = hub[1] + (y - hub[1]) * ph
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=(220, 255, 235, 255))
+            cv.alpha_composite(fade(lay, a * pm))
+    # ネット・スマホ
+    if m_ne is not None and t >= m_ne - 0.1:
+        k = ease_out_back(min(1, (t - m_ne + 0.1) / 0.4))
+        lit = 1.0 + (0.7 * math.exp(-(t - m_sm) / 0.6) if (m_sm is not None and t >= m_sm) else 0.0)
+        _pput(cv, _phone(120, 200, OUT_C, min(1.0, lit)), 240, 740, a * min(1, (t - m_ne + 0.1) / 0.25), 0.8 + 0.2 * k)
+        _put(cv, "ネットで申し込み？（1年前の講話で検討に）", 26, 640, 800, a * min(1, (t - m_ne) / 0.3) if t >= m_ne else 0, color=OUT_C, glow=OUT_C, glow_a=0.15, weight="bold")
+        if m_sm is not None and t >= m_sm and t - m_sm < 0.8:
+            _sparks(cv, 240, 710, t - m_sm, a, n=30, seed=55, color=(255, 220, 150), grav=150, dur=0.8)
+    # まだ決まっていない
+    if m_da is not None and t >= m_da:
+        tl = t - m_da
+        kb = ease_out_back(min(1, tl / 0.3))
+        _pput(cv, _stamp("まだ決まっていない", (255, 210, 90), 52).rotate(-7, resample=Image.BICUBIC, expand=True), 760, 330, a * min(1, tl / 0.15), 1.35 - 0.35 * kb)
+        if tl < 0.6:
+            cv.alpha_composite(fade(_edge(OUT_C), 0.22 * a * math.exp(-tl / 0.35)))
+    if m_kk is not None and t >= m_kk:
+        k = ease_out(prog(t, m_kk, 0.4))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((380, 620, 1140, 680), 20, fill=(20, 26, 40, 240), outline=CARE_C + (255,), width=4)
+        cv.alpha_composite(fade(lay, a * k))
+        _put(cv, "目安：約1年半後　国の基本計画の変更", 30, 760, 650, a * k, color=(230, 238, 250), glow=CARE_C, glow_a=0.15, weight="bold")
+
+
 DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _inazuma3, "door": _door3,
         "bousou": _bousou, "flame": _flame, "knife": _knife, "yari": _yari, "kourin": _kourin, "omedetou": _omedetou,
         "lever": _lever, "rebabu": _rebabu, "honeycomb": _honeycomb, "emergency": _emergency, "spiral": _spiral,
@@ -5221,7 +5581,8 @@ DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _
         "tesuryo": _tesuryo, "kentei": _kentei, "nyukae": _nyukae, "keisan": _keisan,
         "youbou3": _youbou3, "kotowari": _kotowari, "haba": _haba,
         "kensu": _kensu, "kentou3": _kentou3, "renmark": _renmark, "soto": _soto,
-        "kinshi": _kinshi, "deguchi": _deguchi, "hizuke": _hizuke}
+        "kinshi": _kinshi, "deguchi": _deguchi, "hizuke": _hizuke,
+        "shinkoku": _shinkoku, "nanaten": _nanaten, "ikkatsu": _ikkatsu}
 
 
 NOTE = "※演出はイメージです。実機の演出ではありません"
