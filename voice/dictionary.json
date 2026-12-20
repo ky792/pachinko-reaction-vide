@@ -312,6 +312,76 @@
  ],
  "rules": [
   {
+   "re": "本人確認",
+   "to": "ホンニンカクニン",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "窓口",
+   "to": "マドグチ",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "隣町",
+   "to": "トナリマチ",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "家族申告",
+   "to": "カゾクシンコク",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "自己申告",
+   "to": "ジコシンコク",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "申告",
+   "to": "シンコク",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "身分証",
+   "to": "ミブンショウ",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "出禁",
+   "to": "デキン",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "入店制限",
+   "to": "ニュウテンセイゲン",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "貯玉",
+   "to": "チョダマ",
+   "why": "ニュース第10回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
    "re": "社長",
    "to": "シャチョウ",
    "why": "ニュース第9回（予防）",
@@ -732,7 +802,7 @@
   },
   {
    "re": "部品代",
-   "to": "ぶひんだい",
+   "to": "ブヒンダイ",
    "why": "ニュース第4回",
    "status": "ok",
    "engine": "irodori"
@@ -2925,6 +2995,66 @@
    "yomi": "シャチョウ",
    "cat": "用語",
    "status": "ok"
+  },
+  {
+   "surface": "貯玉",
+   "yomi": "チョダマ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "入店制限",
+   "yomi": "ニュウテンセイゲン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "出禁",
+   "yomi": "デキン",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "身分証",
+   "yomi": "ミブンショウ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "自己申告",
+   "yomi": "ジコシンコク",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "家族申告",
+   "yomi": "カゾクシンコク",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "隣町",
+   "yomi": "トナリマチ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "窓口",
+   "yomi": "マドグチ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "申告",
+   "yomi": "シンコク",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "本人確認",
+   "yomi": "ホンニンカクニン",
+   "cat": "用語",
+   "status": "ok"
   }
  ],
  "history": [
@@ -3864,6 +3994,126 @@
    "for": "baku",
    "action": "バク：送る前に 第4版 → ダイヨンハン",
    "note": "ニュース第9回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "貯玉",
+   "yomi": "チョダマ",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 貯玉 → チョダマ（アクセント 0） / バク：送る前に 貯玉 → チョダマ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "入店制限",
+   "yomi": "ニュウテンセイゲン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 入店制限 → ニュウテンセイゲン",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "出禁",
+   "yomi": "デキン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 出禁 → デキン",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "部品代",
+   "yomi": "ブヒンダイ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 部品代 → ブヒンダイ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "身分証",
+   "yomi": "ミブンショウ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 身分証 → ミブンショウ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "自己申告",
+   "yomi": "ジコシンコク",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 自己申告 → ジコシンコク",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "家族申告",
+   "yomi": "カゾクシンコク",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 家族申告 → カゾクシンコク",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "隣町",
+   "yomi": "トナリマチ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 隣町 → トナリマチ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "窓口",
+   "yomi": "マドグチ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 窓口 → マドグチ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "研究所",
+   "yomi": "ケンキュウジョ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 研究所 → ケンキュウジョ",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "申告",
+   "yomi": "シンコク",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 申告 → シンコク",
+   "note": "ニュース第10回（予防）"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "本人確認",
+   "yomi": "ホンニンカクニン",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 本人確認 → ホンニンカクニン",
+   "note": "ニュース第10回（予防）"
   }
  ],
  "aivis_words": [
@@ -4195,6 +4445,15 @@
    "surface": "出玉率",
    "pronunciation": "デダマリツ",
    "accent_type": 3,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "貯玉",
+   "pronunciation": "チョダマ",
+   "accent_type": 0,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",

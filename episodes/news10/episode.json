@@ -1,0 +1,8 @@
+{
+ "data": "../ken_full/data.json",
+ "data_patch": "data_patch.json",
+ "bgm": "bright_pop.wav",
+ "bgm_gain": 0.14,
+ "gap": 0.22,
+ "_note": "ニュース解説 第10回：警察が業界に自己申告・家族申告プログラムの実効性の向上を要請（2026年12月14日 大阪府警、11月10日 警察庁）。導入率96.6%・91.8%なのに、2024年の調査で入店制限の申し込みがあった店は7店に1店。理由（店に行く・写真と身分証・店ごと・1年）と、検討中のまとめて申告・デジタルの本人確認。ネタ帳 docs/research/weekly/2026-12-21.md、提案 docs/proposals/news10_script.md。声は garo_history と同じ設定。画像は使わない（図解カードと演出のみ）"
+}

@@ -1,11 +1,11 @@
 {
  "action": "lines",
- "episode": "episodes/news09",
+ "episode": "episodes/news10",
  "who": "baku",
  "checkpoint": "Aratako/Irodori-TTS-v4.1-Small-MF",
  "variants": [
   {
-   "name": "news09_s53",
+   "name": "news10_s53",
    "ref": "voice_ab/vc_out/ref__からかい.m4a",
    "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
    "extra": [
@@ -16,7 +16,7 @@
    ]
   },
   {
-   "name": "news09_s71",
+   "name": "news10_s71",
    "ref": "voice_ab/vc_out/ref__からかい.m4a",
    "caption": "元気でノリのいい、関西弁の女の子。友達とパチンコの話で盛り上がっていて、ツッコミは勢いよく大げさ。",
    "extra": [
@@ -27,9 +27,6 @@
    ]
   }
  ],
- "_try": 3,
- "irodori_before": "2026-12-06T23:40:00Z",
- "only": [
-  "04_kawaru-001"
- ]
+ "_try": 1,
+ "irodori_before": "2026-12-06T23:40:00Z"
 }
