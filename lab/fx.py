@@ -5306,7 +5306,7 @@ def _shinkoku(cv, t, fx):
     _black(cv, 0.66 * a)
     s0 = fx["start"]
     hd = ease_out(prog(t, s0, 0.4))
-    _put(cv, "自己申告・家族申告プログラム　申し込みの流れ（公式の申込書の説明から）", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    _put(cv, "自己申告・家族申告プログラム　申し込みの流れ（公式の申込書の説明から）", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
     m_mi = _m(fx, "mise", default=s0 + 0.3)
     m_sh = _m(fx, "shashin")
     m_id = _m(fx, "mibun")
@@ -5331,7 +5331,7 @@ def _shinkoku(cv, t, fx):
             gg = min(1, (t - m_go) / 0.3)
         sc = (0.8 + 0.2 * k) * (1 - 0.42 * p2)
         x = 300 + i * 440 - p2 * (i * 440 - i * 250 + 120)
-        y = 470 - p2 * 220
+        y = 470 - p2 * 190
         _pput(cv, _step(n, ti, su, kd, CARE_C, 1.0, gg), x, y, al, sc)
         if i < 3 and t >= tt + 0.3 and p2 < 0.5:
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
@@ -5343,7 +5343,7 @@ def _shinkoku(cv, t, fx):
     # 期限 1年 の輪
     if phase2:
         k = ease_out(prog(t, m_ki, 0.4))
-        cx, cy, r = 1640, 250, 92
+        cx, cy, r = 1640, 285, 92
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(50, 60, 80, 255), width=16)
         sweep = 360 * ease_in_out(prog(t, m_ki + 0.1, 1.4))
@@ -5416,7 +5416,7 @@ def _nanaten(cv, t, fx):
     m_na = _m(fx, "nana")
     m_ze = _m(fx, "zero")
     hd = ease_out(prog(t, s0, 0.4))
-    _put(cv, "2024年の依存対策実施状況調査（全日遊連）　自己申告プログラムの「入店制限」", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    _put(cv, "2024年の依存対策実施状況調査（全日遊連）　自己申告プログラムの「入店制限」", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
     # 上の数字の札
     nums = [(m_ka, "答えた店", 5664, "店", CARE_C, 360), (m_ni, "入店制限の申し込み", 1393, "人", WARM_C, 960), (m_75, "申し込みがあった店", 751, "店", OK_C, 1560)]
     for tt, lb, v, unit, col, x in nums:
@@ -5425,11 +5425,11 @@ def _nanaten(cv, t, fx):
         k = ease_out_back(min(1, (t - tt + 0.15) / 0.4))
         al = a * min(1, (t - tt + 0.15) / 0.25)
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        d.rounded_rectangle((x - 260, 180, x + 260, 360), 26, fill=(16, 20, 30, 240), outline=col + (255,), width=5)
+        d.rounded_rectangle((x - 260, 200, x + 260, 380), 26, fill=(16, 20, 30, 240), outline=col + (255,), width=5)
         cv.alpha_composite(fade(lay, al))
-        _put(cv, lb, 30, x, 222, al, color=col, glow=col, glow_a=0.15, weight="bold")
+        _put(cv, lb, 30, x, 242, al, color=col, glow=col, glow_a=0.15, weight="bold")
         cnt = int(round(v * ease_out(prog(t, tt, 0.9))))
-        _put(cv, f"{cnt:,}{unit}", 80, x, 300, al, 0.85 + 0.15 * k, color=(250, 250, 255), glow=col, glow_a=0.35)
+        _put(cv, f"{cnt:,}{unit}", 80, x, 320, al, 0.85 + 0.15 * k, color=(250, 250, 255), glow=col, glow_a=0.35)
     # 店7つ
     if m_75 is not None and t >= m_75 - 0.3:
         k0 = ease_out(prog(t, m_75 - 0.3, 0.5))
@@ -5484,7 +5484,7 @@ def _ikkatsu(cv, t, fx):
     m_da = _m(fx, "mada")
     m_kk = _m(fx, "keikaku")
     hd = ease_out(prog(t, s0, 0.4))
-    _put(cv, "警察庁が検討を求めたこと：まとめて申告・デジタルの本人確認", 32, W / 2, 118, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
+    _put(cv, "警察庁が検討を求めたこと：まとめて申告・デジタルの本人確認", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=CARE_C, glow_a=0.1, weight="bold")
     pm = ease_in_out(prog(t, m_ma, 0.7)) if m_ma is not None else 0.0
     # 左：申し込む人（家）
     _pput(cv, _person(WARM_C, 1.0, 96), 240, 520, a * ease_out(prog(t, s0, 0.4)))
@@ -5512,7 +5512,7 @@ def _ikkatsu(cv, t, fx):
             k = ease_out_back(min(1, (t - tt) / 0.35))
             _pput(cv, _mini_shop(120, OK_C, 1.0), x, y, a * min(1, (t - tt) / 0.2), 0.8 + 0.2 * k)
         if t >= m_to:
-            _put(cv, "隣町の店も", 30, 1640, 840, a * ease_out(prog(t, m_to, 0.4)), color=OK_C, glow=OK_C, glow_a=0.2, weight="bold")
+            _put(cv, "隣町の店も", 30, 1460, 860, a * ease_out(prog(t, m_to, 0.4)), color=OK_C, glow=OK_C, glow_a=0.2, weight="bold")
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     # 今：3本の別々の道（紙が1枚ずつ動く）
     if pm < 1:
