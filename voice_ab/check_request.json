@@ -1,6 +1,10 @@
 {
  "episode": "episodes/news10",
  "model": "large-v3-turbo",
- "_run": "news10-all-1",
- "_try": 1
+ "_run": "news10-fix-1",
+ "_try": 2,
+ "only": [
+  "02_keii-007",
+  "05_matome-002"
+ ]
 }
