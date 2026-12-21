@@ -1,6 +1,7 @@
-"""縦のショート（news09 で使用。見出しの文言は回ごとに書き換える）（1080×1920）：本編の区間をつなぎ、上に見出し・下に注記の板を重ねる
-python short.py <本編.mp4> <出力.mp4> <開始-終了,開始-終了,...>"""
-import sys, subprocess
+"""縦のショート（1080×1920）：本編の区間をつなぎ、上に見出し・下に注記の板を重ねる
+python short_vertical.py <本編.mp4> <出力.mp4> <開始-終了,開始-終了,...> [見出し.json]
+見出し.json：{"top1": 上の見出し1行目, "top2": 2行目, "top3": 小さい説明, "bottom": 本編への誘導}（省くと news09 の文言）"""
+import sys, subprocess, json
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'lab'))
 import ui
@@ -9,10 +10,14 @@ src, out, segs = sys.argv[1], sys.argv[2], [tuple(map(float, s.split('-'))) for 
 W, H = 1080, 1920
 ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
 d.rectangle((0, 0, W, 640), fill=(10, 14, 24, 255)); d.rectangle((0, 1248, W, H), fill=(10, 14, 24, 255))
-d.text((W / 2, 250), "パチ屋の外のデータ", font=ui.font("black", 96), fill=(255, 210, 90, 255), anchor="mm")
-d.text((W / 2, 380), "いつから禁止？", font=ui.font("black", 110), fill=(255, 255, 255, 255), anchor="mm")
-d.text((W / 2, 520), "広告宣伝ガイドライン 第4版（2026年12月11日）", font=ui.font("bold", 40), fill=(170, 200, 255, 255), anchor="mm")
-d.text((W / 2, 1400), "日付4つと「なぜサイトまで止まる？」は本編で", font=ui.font("bold", 42), fill=(235, 238, 248, 255), anchor="mm")
+T = {"top1": "パチ屋の外のデータ", "top2": "いつから禁止？", "top3": "広告宣伝ガイドライン 第4版（2026年12月11日）",
+     "bottom": "日付4つと「なぜサイトまで止まる？」は本編で"}
+if len(sys.argv) > 4:
+    T.update(json.load(open(sys.argv[4], encoding="utf-8")))
+d.text((W / 2, 250), T["top1"], font=ui.font("black", 96), fill=(255, 210, 90, 255), anchor="mm")
+d.text((W / 2, 380), T["top2"], font=ui.font("black", 110), fill=(255, 255, 255, 255), anchor="mm")
+d.text((W / 2, 520), T["top3"], font=ui.font("bold", 40), fill=(170, 200, 255, 255), anchor="mm")
+d.text((W / 2, 1400), T["bottom"], font=ui.font("bold", 42), fill=(235, 238, 248, 255), anchor="mm")
 d.text((W / 2, 1480), "ナギとバクのパチンコニュース", font=ui.font("black", 48), fill=(255, 210, 90, 255), anchor="mm")
 d.text((W / 2, 1800), "音声は合成音声です　演出はイメージです", font=ui.font("medium", 34), fill=(190, 195, 210, 255), anchor="mm")
 ovp = out + '.ov.png'; ov.save(ovp)

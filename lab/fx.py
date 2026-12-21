@@ -5512,7 +5512,7 @@ def _ikkatsu(cv, t, fx):
             k = ease_out_back(min(1, (t - tt) / 0.35))
             _pput(cv, _mini_shop(120, OK_C, 1.0), x, y, a * min(1, (t - tt) / 0.2), 0.8 + 0.2 * k)
         if t >= m_to:
-            _put(cv, "隣町の店も", 30, 1460, 860, a * ease_out(prog(t, m_to, 0.4)), color=OK_C, glow=OK_C, glow_a=0.2, weight="bold")
+            _put(cv, "隣町の店も", 30, 1690, 640, a * ease_out(prog(t, m_to, 0.4)), color=OK_C, glow=OK_C, glow_a=0.2, weight="bold")
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     # 今：3本の別々の道（紙が1枚ずつ動く）
     if pm < 1:
