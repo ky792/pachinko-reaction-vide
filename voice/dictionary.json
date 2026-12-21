@@ -3055,6 +3055,12 @@
    "yomi": "ホンニンカクニン",
    "cat": "用語",
    "status": "ok"
+  },
+  {
+   "surface": "入店",
+   "yomi": "ニュウテン",
+   "cat": "用語",
+   "status": "ok"
   }
  ],
  "history": [
@@ -4124,6 +4130,16 @@
    "for": "nagi",
    "action": "ナギ：ユーザー辞書 入店制限 → ニュウテンセイゲン（アクセント 5）",
    "note": "ニュース第10回"
+  },
+  {
+   "date": "2026-12-21",
+   "surface": "入店",
+   "yomi": "ニュウテン",
+   "heard": "イレテン",
+   "line": "news10:02_keii-007",
+   "for": "nagi",
+   "action": "ナギ：ユーザー辞書 入店 → ニュウテン（アクセント 0）",
+   "note": "ニュース第10回"
   }
  ],
  "aivis_words": [
@@ -4473,6 +4489,15 @@
    "surface": "入店制限",
    "pronunciation": "ニュウテンセイゲン",
    "accent_type": 5,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "入店",
+   "pronunciation": "ニュウテン",
+   "accent_type": 0,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",
