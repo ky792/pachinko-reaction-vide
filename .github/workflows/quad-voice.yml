@@ -28,8 +28,9 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          git clone --depth 1 https://github.com/Aratako/Irodori-TTS.git ~/irodori
-          cd ~/irodori && uv sync --extra cpu
+          # 4人の声を確定した 2026-12-01 時点の版に固定（以降の版は引数が変わり、声も変わるおそれがある）
+          git clone -q --filter=blob:none https://github.com/Aratako/Irodori-TTS.git ~/irodori
+          cd ~/irodori && git checkout -q f01c08cd40c0afa62a862439a5de12f6dcf62054 && uv sync --extra cpu
       - name: Cache model
         uses: actions/cache@v4
         with:
