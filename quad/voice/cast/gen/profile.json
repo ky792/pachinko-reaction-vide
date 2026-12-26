@@ -1,0 +1,14 @@
+{
+ "name": "一般の生徒",
+ "adopted": "2026-12-26",
+ "status": "仮（第1話で使用・きょうじの確認待ち）",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "普通の男子高校生。明るめで軽い中音の声。友達と話すような気の抜けた自然な口調。",
+ "seed": 31,
+ "duration_scale": 0.92,
+ "extra": [
+  "--duration-scale",
+  "0.92"
+ ],
+ "ref": "quad/voice/cast/gen/ref.m4a"
+}

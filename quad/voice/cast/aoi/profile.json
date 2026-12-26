@@ -1,0 +1,14 @@
+{
+ "name": "氷室アオイ",
+ "adopted": "2026-12-26",
+ "status": "仮（第1話で使用・きょうじの確認待ち）",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "育ちのいい落ち着いた若い女性。明るく透きとおった高めの声。司会者のように滑らかで丁寧。常に微笑んでいる。",
+ "seed": 47,
+ "duration_scale": 0.9,
+ "extra": [
+  "--duration-scale",
+  "0.9"
+ ],
+ "ref": "quad/voice/cast/aoi/ref.m4a"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "特進の生徒",
+ "adopted": "2026-12-26",
+ "status": "仮（第1話で使用・きょうじの確認待ち）",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "17歳の優等生の男子。冷めた口調で、理屈っぽく早口に話す。中音の声。",
+ "seed": 74,
+ "duration_scale": 0.92,
+ "extra": [
+  "--duration-scale",
+  "0.92"
+ ],
+ "ref": "quad/voice/cast/toku/ref.m4a"
+}
