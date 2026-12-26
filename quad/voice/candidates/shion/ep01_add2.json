@@ -1,0 +1,15 @@
+{
+ "file": "ep01_add2.m4a",
+ "name": "ep01_add2",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "ref": "quad/voice/cast/shion/ref.m4a",
+ "caption": "知的で爽やかな若い男性。中音で澄んだ柔らかい声。話し方は穏やかだが、知識を話すときは生き生きと少し早口になる。",
+ "extra": [
+  "--seed",
+  "19"
+ ],
+ "lines": [
+  "でも、それって、みんなをだますことにならない？"
+ ],
+ "sec": 82
+}
