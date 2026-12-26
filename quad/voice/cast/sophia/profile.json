@@ -1,0 +1,15 @@
+{
+ "name": "SOPHIA",
+ "adopted": "2026-12-26",
+ "status": "確定（2026-12-26）",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "60代の落ち着いた男性。低く深みのある声で、上品な執事のように丁寧に話す。何が起きても慌てず、礼儀正しい。歯切れよく、少し早口。",
+ "seed": 11,
+ "duration_scale": 0.88,
+ "extra": [
+  "--duration-scale",
+  "0.88"
+ ],
+ "ref": "quad/voice/cast/sophia/ref.m4a",
+ "note": "老執事の声。候補m1の1本目をお手本に固定。少し早口（0.88）"
+}
