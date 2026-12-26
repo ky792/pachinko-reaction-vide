@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        character: [ren_1, ren_2, ren_3, rei_1, rei_2, shion_1, shion_2, mio_1, mio_2, mio_3, mio_4, sophia, aoi, aoi_2, gen, toku]
+        character: [ren_1, ren_2, ren_3, rei_1, rei_2, shion_1, shion_2, mio_1, mio_2, mio_3, mio_4, mio_5, sophia, aoi, aoi_2, gen, toku]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,4 +51,4 @@ jobs:
           git add "$D"
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -m "quad voice: ${{ matrix.character }} candidates"
-          for i in 1 2 3 4 5; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 10 + 5)); done; echo "push失敗"; exit 1
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 10 + 5)); done; echo "push失敗"; exit 1
