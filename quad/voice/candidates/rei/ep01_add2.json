@@ -1,0 +1,19 @@
+{
+ "file": "ep01_add2.m4a",
+ "name": "ep01_add2",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "ref": "quad/voice/cast/rei/ref.m4a",
+ "caption": "凛とした大人の女性。芯のある低めの声で、ハキハキと力強く話している。自信に満ちた頼もしい口調で、キレのある明瞭な話し方。",
+ "extra": [
+  "--seed",
+  "301",
+  "--duration-scale",
+  "0.82"
+ ],
+ "lines": [
+  "両方よ。",
+  "正しいわね。いやな言い方だけど。",
+  "……読んでいないわ。"
+ ],
+ "sec": 173
+}
