@@ -1,0 +1,20 @@
+{
+ "file": "pud.m4a",
+ "name": "pud",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "ref": "quad/voice/cast/gen/ref.m4a",
+ "caption": "普通の男子高校生。明るめで軽い中音の声。友達と話すような気の抜けた自然な口調。",
+ "extra": [
+  "--seed",
+  "31",
+  "--duration-scale",
+  "0.92"
+ ],
+ "lines": [
+  "えっと……じゃんけんで決めるんだっけ？",
+  "うわ、最低だな。",
+  "あ、俺もそれ書いた。アンケートに。",
+  "……まあ、そうだけど。"
+ ],
+ "sec": 153
+}
