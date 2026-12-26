@@ -1,0 +1,14 @@
+{
+ "file": "c1.m4a",
+ "name": "c1",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "普通の男子高校生。明るめで軽い中音の声。友達と話すような気の抜けた自然な口調。",
+ "extra": [
+  "--seed",
+  "31"
+ ],
+ "lines": [
+  "えっと……じゃんけんで決めるんだっけ？うわ、最低だな。"
+ ],
+ "sec": 71
+}

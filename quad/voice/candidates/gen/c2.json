@@ -1,0 +1,14 @@
+{
+ "file": "c2.m4a",
+ "name": "c2",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "17歳の男子高校生。少し高めで親しみやすい声。のんびりした話し方。",
+ "extra": [
+  "--seed",
+  "62"
+ ],
+ "lines": [
+  "えっと……じゃんけんで決めるんだっけ？うわ、最低だな。"
+ ],
+ "sec": 67
+}
