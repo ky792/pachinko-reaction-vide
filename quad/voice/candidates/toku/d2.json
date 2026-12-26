@@ -1,0 +1,16 @@
+{
+ "file": "d2.m4a",
+ "name": "d2",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "caption": "真面目で神経質な若い男性。やや高めの硬い声で、きびきびと話す。響きのないクリアな音声。",
+ "extra": [
+  "--seed",
+  "16",
+  "--duration-scale",
+  "0.9"
+ ],
+ "lines": [
+  "自分たちの部屋を、守りたいだけだろ。あそこ、俺たちが受験勉強してる場所なんだけど。"
+ ],
+ "sec": 59
+}
