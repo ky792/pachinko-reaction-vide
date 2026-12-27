@@ -312,6 +312,62 @@
  ],
  "rules": [
   {
+   "re": "補償",
+   "to": "ホショウ",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "預金",
+   "to": "ヨキン",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "貼り紙",
+   "to": "ハリガミ",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "端数",
+   "to": "ハスウ",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "引き出物",
+   "to": "ヒキデモノ",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "基金",
+   "to": "キキン",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "清算",
+   "to": "セイサン",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
+   "re": "貯メダル",
+   "to": "チョメダル",
+   "why": "ニュース第11回（予防）",
+   "status": "ok",
+   "engine": "irodori"
+  },
+  {
    "re": "本人確認",
    "to": "ホンニンカクニン",
    "why": "ニュース第10回（予防）",
@@ -3061,6 +3117,54 @@
    "yomi": "ニュウテン",
    "cat": "用語",
    "status": "ok"
+  },
+  {
+   "surface": "貯メダル",
+   "yomi": "チョメダル",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "清算",
+   "yomi": "せいさん",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "基金",
+   "yomi": "ききん",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "引き出物",
+   "yomi": "ひきでもの",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "端数",
+   "yomi": "はすう",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "貼り紙",
+   "yomi": "はりがみ",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "預金",
+   "yomi": "よきん",
+   "cat": "用語",
+   "status": "ok"
+  },
+  {
+   "surface": "補償",
+   "yomi": "ほしょう",
+   "cat": "用語",
+   "status": "ok"
   }
  ],
  "history": [
@@ -4140,6 +4244,86 @@
    "for": "nagi",
    "action": "ナギ：ユーザー辞書 入店 → ニュウテン（アクセント 0）",
    "note": "ニュース第10回"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "貯メダル",
+   "yomi": "チョメダル",
+   "heard": "",
+   "line": "",
+   "for": "both",
+   "action": "ナギ：ユーザー辞書 貯メダル → チョメダル（アクセント 2） / バク：送る前に 貯メダル → チョメダル",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "清算",
+   "yomi": "せいさん",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 清算 → せいさん",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "基金",
+   "yomi": "ききん",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 基金 → ききん",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "引き出物",
+   "yomi": "ひきでもの",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 引き出物 → ひきでもの",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "端数",
+   "yomi": "はすう",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 端数 → はすう",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "貼り紙",
+   "yomi": "はりがみ",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 貼り紙 → はりがみ",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "預金",
+   "yomi": "よきん",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 預金 → よきん",
+   "note": "ニュース第11回（予防）"
+  },
+  {
+   "date": "2026-12-28",
+   "surface": "補償",
+   "yomi": "ほしょう",
+   "heard": "",
+   "line": "",
+   "for": "baku",
+   "action": "バク：送る前に 補償 → ほしょう",
+   "note": "ニュース第11回（予防）"
   }
  ],
  "aivis_words": [
@@ -4498,6 +4682,15 @@
    "surface": "入店",
    "pronunciation": "ニュウテン",
    "accent_type": 0,
+   "word_type": "COMMON_NOUN",
+   "priority": 8,
+   "status": "ok",
+   "accent_status": "確認済み"
+  },
+  {
+   "surface": "貯メダル",
+   "pronunciation": "チョメダル",
+   "accent_type": 2,
    "word_type": "COMMON_NOUN",
    "priority": 8,
    "status": "ok",

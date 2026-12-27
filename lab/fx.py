@@ -125,8 +125,18 @@ FX = {
     "nanaten": {"span": 4, "marks": {"kaito": ["5664店"], "ninzu": ["1393人"], "mise751": ["751店"], "nana": ["7店に1店"], "zero": ["0人"], "hoka": ["ほとんどの店"]}},
     "ikkatsu": {"span": 5, "marks": {"ima": ["店ごとに"], "kami": ["紙で"], "matome": ["まとめて届く"], "tonari": ["隣町"], "kento": ["検討を急いで"],
                                      "net": ["ネットで"], "sumaho": ["スマホ"], "mada": ["決まってはいない"], "keikaku": ["基本計画"]}},
+    # ニュース第11回（貯玉補償：分かれ道・賞品と上限・変わった5つ・確かめる3つ）
+    "wakaremichi": {"span": 5, "marks": {"harau": ["払う力があれば"], "seisan": ["清算"], "annai": ["案内"], "harigami": ["貼り紙"], "kikin": ["基金が出てくる"],
+                                         "harae": ["払えなく"], "riji": ["理事会"], "kimeta": ["決めたとき"], "futsu": ["ふつうに閉める"], "ugokanai": ["動かない"], "miotosu": ["見落とさない"]}},
+    "hosho100": {"span": 6, "marks": {"genkin": ["現金じゃなくて"], "shohin": ["賞品"], "catalog": ["カタログ"], "yuso": ["郵送"], "kinken": ["金券"], "hikide": ["引き出物"],
+                                      "jogen": ["上限は"], "tama": ["25万個"], "medal": ["5万枚"], "man100": ["100万円"], "enq": ["2018年"], "p95": ["95%"], "tsuzuku": ["店が続く"]}},
+    "kawatta5": {"span": 10, "marks": {"c1": ["1つ目"], "c2": ["2つ目"], "c3": ["3つ目"], "c4": ["4つ目"], "c5": ["5つ目"], "system": ["システム"], "hottara": ["ほったらかし"],
+                                       "bunsho": ["文章に"], "hagaki": ["はがき"], "chigau": ["違う。"], "site": ["サイトには載る"], "yen1000": ["1000円"], "saigai": ["災害"],
+                                       "yuzu": ["譲られて"], "hikitsugi": ["引き継がれなかったら"], "kanban": ["看板"]}},
+    "check3": {"span": 4, "marks": {"k1": ["基金に入ってるか"], "search": ["加盟店を調べられる"], "n5420": ["5420店"], "k2": ["長く行ってない"], "zan": ["残り"],
+                                    "k3": ["譲られる"], "hiki": ["引き継がれるか"]}},
 }
-NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba", "kensu", "kentou3", "renmark", "soto", "kinshi", "deguchi", "hizuke", "shinkoku", "nanaten", "ikkatsu"}
+NO_NOTE = {"tenraku", "fukkatsu", "lvmeter", "santen", "jikagai", "count19", "okane", "wari", "busoku", "nana", "wakaru", "youbou", "tesuryo", "kentei", "nyukae", "keisan", "youbou3", "kotowari", "haba", "kensu", "kentou3", "renmark", "soto", "kinshi", "deguchi", "hizuke", "shinkoku", "nanaten", "ikkatsu", "wakaremichi", "hosho100", "kawatta5", "check3"}
 
 
 # ---------------------------------------------------------------- 台本 → 時刻
@@ -431,6 +441,28 @@ def finish(fx, end, scene):
     elif k == "ikkatsu":
         add(_m(fx, "ima"), "shu", 0.12); add(_m(fx, "matome"), "don", 0.2); add(_m(fx, "tonari"), "pon", 0.15)
         add(_m(fx, "net"), "piko", 0.15); add(_m(fx, "sumaho"), "impact", 0.2); add(_m(fx, "mada"), "pon", 0.16); add(_m(fx, "keikaku"), "shu", 0.12)
+    elif k == "wakaremichi":
+        add(_m(fx, "harau"), "shu", 0.13); add(_m(fx, "seisan"), "pon", 0.15); add(_m(fx, "annai"), "piko", 0.13)
+        add(_m(fx, "kikin"), "shu", 0.13); add(_m(fx, "riji"), "pon", 0.14); add(_m(fx, "kimeta"), "don", 0.2)
+        add(_m(fx, "futsu"), "piko", 0.14); add(_m(fx, "ugokanai"), "pon", 0.17); add(_m(fx, "miotosu"), "tick", 0.13)
+    elif k == "hosho100":
+        add(_m(fx, "genkin"), "tick", 0.14); add(_m(fx, "kinken"), "tick", 0.14); add(_m(fx, "shohin"), "pon", 0.15); add(_m(fx, "yuso"), "shu", 0.12)
+        add(_m(fx, "tama"), "pon", 0.15); add(_m(fx, "medal"), "pon", 0.15); add(_m(fx, "man100"), "impact", 0.22)
+        p = _m(fx, "p95")
+        for i in range(0, 20, 4):
+            add(p + 0.03 * i if p is not None else None, "tick", 0.09)
+        add(_m(fx, "tsuzuku"), "piko", 0.14)
+    elif k == "kawatta5":
+        for i in range(1, 6):
+            add(_m(fx, "c%d" % i), "pon", 0.16)
+        add(_m(fx, "bunsho"), "piko", 0.13); add(_m(fx, "chigau"), "don", 0.18); add(_m(fx, "yen1000"), "impact", 0.18)
+        add(_m(fx, "saigai"), "shu", 0.13); add(_m(fx, "hikitsugi"), "pon", 0.15)
+    elif k == "check3":
+        for nm in ("k1", "k2", "k3"):
+            add(_m(fx, nm), "pon", 0.15)
+        for nm in ("search", "zan", "hiki"):
+            add(_m(fx, nm), "tick", 0.15)
+        add(_m(fx, "n5420"), "impact", 0.18)
     elif k == "keisan":
         g = _m(fx, "dai20", default=s0 + 0.2)
         for i in range(10):
@@ -5568,6 +5600,586 @@ def _ikkatsu(cv, t, fx):
         _put(cv, "目安：約1年半後　国の基本計画の変更", 30, 760, 650, a * k, color=(230, 238, 250), glow=CARE_C, glow_a=0.15, weight="bold")
 
 
+# ---------------------------------------------------------------- ニュース第11回：貯玉補償（分かれ道・賞品と上限・変わった5つ・確かめる3つ。図解のアニメ。実在の店・カード・カタログは描かない）
+TAMA_C = (120, 200, 255)     # 貯玉・カード（青）
+KIKIN_C = (255, 190, 90)     # 補償基金（橙）
+SHOP_C = (130, 225, 170)     # 店が清算（緑）
+
+
+def _ccard(w, col, lit=1.0, label="会員カード"):
+    """会員カードのアイコン（角丸の板＋玉の模様だけ。実在のカードの絵柄は描かない）"""
+    key = ("ccard11", w, col, round(lit, 2), label)
+    if key not in _C:
+        h = int(w * 0.62)
+        c = tuple(int(v * lit) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), int(h * 0.14), fill=(22, 30, 48, 245), outline=c + (255,), width=max(3, w // 40))
+        d.rectangle((w * 0.1, h * 0.22, w * 0.34, h * 0.42), fill=(230, 200, 110, 255))
+        for i in range(5):
+            r = h * 0.07
+            x = w * (0.18 + 0.14 * i); y = h * 0.7
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(215, 225, 240, 255), outline=c + (255,), width=2)
+        if label:
+            d.text((w * 0.66, h * 0.32), label, font=ui.font("bold", max(14, w // 10)), fill=c + (255,), anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _box11(w, h, col, title, sub=None, lit=1.0, fill=(16, 20, 30, 242), tsize=34, ssize=24):
+    key = ("box11", w, h, col, title, sub, round(lit, 2), fill, tsize, ssize)
+    if key not in _C:
+        c = tuple(min(255, int(v * lit)) for v in col)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((3, 3, w - 4, h - 4), 22, fill=fill, outline=c + (255,), width=5)
+        tc = (30, 34, 44, 255) if sum(fill[:3]) > 500 else (245, 245, 250, 255)
+        if sub:
+            d.text((w / 2, h * 0.38), title, font=ui.font("black", tsize), fill=tc, anchor="mm")
+            d.text((w / 2, h * 0.72), sub, font=ui.font("bold", ssize), fill=c + (255,), anchor="mm")
+        else:
+            d.text((w / 2, h / 2), title, font=ui.font("black", tsize), fill=tc, anchor="mm")
+        _C[key] = im
+    return _C[key]
+
+
+def _notice(w=260, lit=1.0):
+    """閉店の貼り紙のイメージ（見出しの帯と線だけ。実在の告知は描かない）"""
+    key = ("notice11", w, round(lit, 2))
+    if key not in _C:
+        h = int(w * 1.25)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rectangle((4, 4, w - 5, h - 5), fill=(246, 244, 236, 255), outline=(200, 190, 170, 255), width=3)
+        d.rectangle((18, 18, w - 19, 70), fill=(60, 70, 96, 255))
+        d.text((w / 2, 44), "閉店のお知らせ", font=ui.font("black", int(w * 0.11)), fill=(250, 250, 255, 255), anchor="mm")
+        for i in range(3):
+            d.line((26, 96 + i * 26, w - 26, 96 + i * 26), fill=(150, 150, 160, 255), width=5)
+        c = tuple(min(255, int(v * lit)) for v in (220, 120, 40))
+        d.rounded_rectangle((18, h - 120, w - 19, h - 36), 10, outline=c + (255,), width=5)
+        d.text((w / 2, h - 96), "貯玉の交換", font=ui.font("black", int(w * 0.1)), fill=(40, 40, 50, 255), anchor="mm")
+        d.text((w / 2, h - 58), "この日まで", font=ui.font("black", int(w * 0.1)), fill=c + (255,), anchor="mm")
+        # 留めテープ
+        d.rectangle((w / 2 - 34, 0, w / 2 + 34, 14), fill=(255, 230, 160, 200))
+        _C[key] = im
+    return _C[key]
+
+
+def _catalog(w=170, col=KIKIN_C):
+    key = ("catalog11", w, col)
+    if key not in _C:
+        h = int(w * 1.3)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((8, 4, w - 4, h - 4), 10, fill=(250, 246, 236, 255), outline=col + (255,), width=5)
+        d.rectangle((4, 4, 22, h - 4), fill=col + (255,))
+        d.text((w / 2 + 8, 34), "CATALOG", font=ui.font("black", int(w * 0.13)), fill=(80, 70, 60, 255), anchor="mm")
+        for i, (x, y) in enumerate([(0.35, 0.42), (0.7, 0.42), (0.35, 0.72), (0.7, 0.72)]):
+            cx, cy = w * x + 6, h * y
+            r = w * 0.12
+            shape = [(cx - r, cy - r, cx + r, cy + r)]
+            if i % 2 == 0:
+                d.ellipse(shape[0], fill=(170, 200, 230, 255))
+            else:
+                d.rounded_rectangle(shape[0], 6, fill=(240, 190, 150, 255))
+        _C[key] = im
+    return _C[key]
+
+
+def _parcel(w=150, col=KIKIN_C):
+    key = ("parcel11", w, col)
+    if key not in _C:
+        h = int(w * 0.8)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rectangle((4, h * 0.2, w - 5, h - 5), fill=(200, 160, 110, 255), outline=(120, 90, 60, 255), width=4)
+        d.polygon([(4, h * 0.2), (w * 0.2, 4), (w * 0.8, 4), (w - 5, h * 0.2)], fill=(220, 180, 130, 255), outline=(120, 90, 60, 255))
+        d.rectangle((w * 0.44, h * 0.2, w * 0.56, h - 5), fill=col + (255,))
+        d.rectangle((w * 0.12, h * 0.5, w * 0.38, h * 0.72), fill=(250, 250, 250, 255))
+        _C[key] = im
+    return _C[key]
+
+
+def _cash(w=170):
+    key = ("cash11", w)
+    if key not in _C:
+        h = int(w * 0.5)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        for k in range(3):
+            o = k * 8
+            d.rounded_rectangle((4 + o, 4 + o, w - 30 + o, h - 22 + o), 8, fill=(200, 226, 196, 255), outline=(90, 130, 90, 255), width=3)
+        d.ellipse((w / 2 - 14, h / 2 - 12, w / 2 + 14, h / 2 + 16), outline=(90, 130, 90, 255), width=3)
+        _C[key] = im
+    return _C[key]
+
+
+def _wakaremichi(cv, t, fx):
+    """店が潰れたら：左に会員カード（預けた玉）→「店に払う力は？」の分かれ道。
+    上の道（緑）＝払える → 店が清算（交換・引き継ぎの案内、閉店の貼り紙）。下の道（橙）＝払えない → 基金の理事会が判断 → 補償。
+    「ふつうに閉める」で上の道が光って下が暗くなり、「動かない」で下の道に「基金は動かない」。「見落とさない」で貼り紙が脈打つ。中身は基金の説明にあるものだけ"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_ha = _m(fx, "harau", default=s0 + 0.2)
+    m_se = _m(fx, "seisan")
+    m_an = _m(fx, "annai")
+    m_hg = _m(fx, "harigami")
+    m_ki = _m(fx, "kikin")
+    m_hr = _m(fx, "harae")
+    m_rj = _m(fx, "riji")
+    m_km = _m(fx, "kimeta")
+    m_fu = _m(fx, "futsu")
+    m_ug = _m(fx, "ugokanai")
+    m_mi = _m(fx, "miotosu")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "店が閉まるとき、預けた玉は？（貯玉補償基金の説明から）", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=TAMA_C, glow_a=0.1, weight="bold")
+    # 左：カード → 分かれ目
+    _pput(cv, _ccard(250, TAMA_C), 250, 450, a * hd, 0.9 + 0.1 * hd)
+    _put(cv, "預けた玉", 30, 250, 560, a * hd, color=TAMA_C, glow=TAMA_C, glow_a=0.15, weight="bold")
+    fork = (560, 450)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.line((380, 450, fork[0] - 120, 450), fill=(200, 210, 230, 230), width=8)
+    cv.alpha_composite(fade(lay, a * hd))
+    _pput(cv, _box11(250, 130, (220, 225, 240), "店に", "払う力は？", 1.0, tsize=34, ssize=32), fork[0], fork[1], a * hd)
+    dim_low = 1.0
+    if m_fu is not None and t >= m_fu:
+        dim_low = 1 - 0.55 * ease_out(prog(t, m_fu, 0.5))
+    lit_up = 1.0 + (0.5 * math.exp(-(t - m_fu) / 0.8) if (m_fu is not None and t >= m_fu) else 0.0)
+    # 上の道：払える
+    if t >= m_ha - 0.1:
+        k = ease_out(prog(t, m_ha - 0.1, 0.6))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0, y0, x1, y1 = fork[0] + 125, fork[1] - 30, 880, 290
+        d.line((x0, y0, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k), fill=tuple(min(255, int(v * lit_up)) for v in SHOP_C) + (255,), width=9)
+        cv.alpha_composite(fade(lay, a))
+        _put(cv, "払える", 30, 690, 330, a * k, color=SHOP_C, glow=SHOP_C, glow_a=0.2)
+        if m_se is not None and t >= m_se - 0.1:
+            kb = ease_out_back(min(1, (t - m_se + 0.1) / 0.4))
+            _pput(cv, _box11(420, 130, SHOP_C, "店が清算する", "交換・引き継ぎの案内", lit_up), 1100, 290, a * min(1, (t - m_se + 0.1) / 0.25), 0.85 + 0.15 * kb)
+        if m_fu is not None and t >= m_fu:
+            kf = ease_out(prog(t, m_fu, 0.4))
+            _put(cv, "ふつうの閉店は、こっち", 30, 1100, 200, a * kf, color=SHOP_C, glow=SHOP_C, glow_a=0.3)
+    # 貼り紙
+    tn = m_an if m_an is not None else m_hg
+    if tn is not None and t >= tn - 0.1:
+        k = ease_out_back(min(1, (t - tn + 0.1) / 0.45))
+        pulse = 1.0
+        if m_mi is not None and t >= m_mi:
+            pulse = 1.0 + 0.06 * math.sin((t - m_mi) * 7) * math.exp(-(t - m_mi) / 1.5)
+        lit = 1.0 + (0.4 if (m_hg is not None and t >= m_hg) else 0.0)
+        _pput(cv, _notice(230, min(1.4, lit)).rotate(4, resample=Image.BICUBIC, expand=True), 1560, 330, a * min(1, (t - tn + 0.1) / 0.25), (0.7 + 0.15 * k) * pulse)
+        if m_mi is not None and t >= m_mi:
+            km = ease_out(prog(t, m_mi, 0.4))
+            _put(cv, "見落とさない", 34, 1560, 520, a * km, color=(255, 200, 120), glow=(255, 160, 60), glow_a=0.35)
+    # 下の道：払えない
+    tk = m_ki if m_ki is not None else m_hr
+    if tk is not None and t >= tk - 0.1:
+        k = ease_out(prog(t, tk - 0.1, 0.6))
+        col = tuple(int(v * dim_low) for v in KIKIN_C)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        x0, y0, x1, y1 = fork[0] + 125, fork[1] + 30, 880, 630
+        d.line((x0, y0, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k), fill=col + (255,), width=9)
+        cv.alpha_composite(fade(lay, a))
+        th = m_hr if m_hr is not None else tk
+        if t >= th:
+            _put(cv, "払えない", 30, 690, 590, a * ease_out(prog(t, th, 0.4)), color=col, glow=col, glow_a=0.2)
+        # 理事会
+        if m_rj is not None and t >= m_rj - 0.1:
+            kr = ease_out_back(min(1, (t - m_rj + 0.1) / 0.4))
+            al = a * min(1, (t - m_rj + 0.1) / 0.25) * dim_low
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((900, 560, 1260, 710), 22, fill=(30, 26, 18, 240), outline=col + (255,), width=5)
+            d.ellipse((990, 630, 1170, 680), fill=(70, 60, 40, 255))
+            cv.alpha_composite(fade(lay, al))
+            for i, x in enumerate((980, 1040, 1120, 1180)):
+                _pput(cv, _person(col, 1.0, 40), x, 620 - (8 if i in (1, 2) else 0), al, 0.9 + 0.1 * kr)
+            _put(cv, "基金の理事会", 28, 1080, 585, al, color=col, glow=col, glow_a=0.2, weight="bold")
+        if m_km is not None and t >= m_km - 0.1:
+            kb = ease_out_back(min(1, (t - m_km + 0.1) / 0.4))
+            al = a * min(1, (t - m_km + 0.1) / 0.25) * dim_low
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.line((1270, 635, 1330, 635), fill=col + (255,), width=8)
+            d.polygon([(1330, 615), (1362, 635), (1330, 655)], fill=col + (255,))
+            cv.alpha_composite(fade(lay, al))
+            _pput(cv, _box11(400, 130, KIKIN_C, "基金が補償", "「自分では返せない」と決めたら", dim_low, ssize=22), 1570, 635, al, 0.85 + 0.15 * kb)
+            if t - m_km < 0.6:
+                _sparks(cv, 1570, 610, t - m_km, al, n=22, seed=111, color=(255, 220, 150), grav=200, dur=0.6)
+        if m_ug is not None and t >= m_ug:
+            ku = ease_out(prog(t, m_ug, 0.35))
+            _pput(cv, _stamp("ふつうの閉店では動かない", (255, 150, 90), 40).rotate(-5, resample=Image.BICUBIC, expand=True), 1330, 640, a * ku, 1.25 - 0.25 * ease_out_back(min(1, (t - m_ug) / 0.3)))
+
+
+def _hosho100(cv, t, fx):
+    """補償の中身：現金・商品券・金券に ✕、カタログと小包（郵送）。
+    上限の目盛り：貯玉25万個×4円、貯メダル5万枚×20円 ＝ どちらも100万円。「95%」で、100人のうち95人ぶんの人型が「10万円以下」の低いところに集まる（2018年のアンケート、報道）"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_ge = _m(fx, "genkin", default=s0 + 0.2)
+    m_sh = _m(fx, "shohin")
+    m_ca = _m(fx, "catalog")
+    m_yu = _m(fx, "yuso")
+    m_kk = _m(fx, "kinken")
+    m_hk = _m(fx, "hikide")
+    m_jo = _m(fx, "jogen")
+    m_ta = _m(fx, "tama")
+    m_me = _m(fx, "medal")
+    m_10 = _m(fx, "man100")
+    m_en = _m(fx, "enq")
+    m_95 = _m(fx, "p95")
+    m_ts = _m(fx, "tsuzuku")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "基金の補償：何で、いくらまで？", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=KIKIN_C, glow_a=0.1, weight="bold")
+    p2 = ease_in_out(prog(t, m_jo - 0.3, 0.6)) if m_jo is not None else 0.0
+    # 第1段：何で（上限の話になったら左上に縮む）
+    a1 = a * (1 - 0.55 * p2)
+    sc1 = 1 - 0.4 * p2
+    ox = -330 * p2; oy = -205 * p2
+    if t >= m_ge - 0.1:
+        k = ease_out_back(min(1, (t - m_ge + 0.1) / 0.4))
+        for i, (lb, x) in enumerate((("現金", 420), ("商品券", 640), ("金券", 860))):
+            tt = m_ge if i == 0 else (m_kk if m_kk is not None else m_ge + 0.4)
+            if t < tt - 0.1:
+                continue
+            al = a1 * min(1, (t - tt + 0.1) / 0.25)
+            px = 960 + (x - 960) * sc1 + ox; py = 430 * sc1 + 540 * (1 - sc1) + oy
+            if i == 0:
+                _pput(cv, _cash(170), px, py, al, sc1 * (0.85 + 0.15 * k))
+            else:
+                _pput(cv, _box11(170, 90, (210, 215, 225), lb, None, 1.0, fill=(236, 238, 244, 255), tsize=30), px, py, al, sc1)
+            _put(cv, lb, 28, px, py + 75 * sc1, al, sc1, color=(220, 225, 235), glow=GRAY_C, glow_a=0.1, weight="bold")
+            _cross(cv, px, py, int(56 * sc1), al * ease_out(prog(t, tt + 0.15, 0.25)))
+    if m_sh is not None and t >= m_sh - 0.1:
+        k = ease_out_back(min(1, (t - m_sh + 0.1) / 0.4))
+        al = a1 * min(1, (t - m_sh + 0.1) / 0.25)
+        px = 960 + (1240 - 960) * sc1 + ox; py = 430 * sc1 + 540 * (1 - sc1) + oy
+        _put(cv, "賞品で", 44, px, py - 150 * sc1, al, sc1 * (0.85 + 0.15 * k), color=KIKIN_C, glow=KIKIN_C, glow_a=0.35)
+        tc = m_ca if m_ca is not None else m_sh + 0.3
+        if t >= tc - 0.1:
+            _pput(cv, _catalog(150), px, py, a1 * min(1, (t - tc + 0.1) / 0.25), sc1 * ease_out_back(min(1, (t - tc + 0.1) / 0.4)))
+        if m_yu is not None and t >= m_yu - 0.1:
+            kp = ease_in_out(prog(t, m_yu, 0.9))
+            qx = px + (220 + 120 * kp) * sc1
+            _pput(cv, _parcel(140), qx, py + 20 * sc1, a1 * min(1, (t - m_yu + 0.1) / 0.25), sc1)
+            _put(cv, "郵送で届く", 28, px + 300 * sc1, py + 110 * sc1, a1 * min(1, (t - m_yu) / 0.3) if t >= m_yu else 0, sc1, color=KIKIN_C, glow=KIKIN_C, glow_a=0.15, weight="bold")
+    if m_hk is not None and t >= m_hk and p2 < 0.5:
+        kh = ease_out(prog(t, m_hk, 0.3))
+        _put(cv, "（引き出物ではありません）", 26, 1240, 660, a * kh * (1 - 2 * p2), color=(200, 205, 220), glow=GRAY_C, glow_a=0.1, weight="bold")
+    # 第2段：上限
+    if p2 > 0:
+        bx, by0, by1 = 960, 700, 290   # 目盛り（下＝0、上＝100万円）
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((bx - 40, by1 - 10, bx + 40, by0 + 10), 30, fill=(30, 34, 46, 245), outline=(120, 130, 150, 255), width=3)
+        for j in range(11):
+            y = by0 - (by0 - by1) * j / 10
+            d.line((bx + 44, y, bx + (70 if j % 5 == 0 else 58), y), fill=(150, 160, 180, 255), width=3)
+        cv.alpha_composite(fade(lay, a * p2))
+        _put(cv, "0円", 24, bx + 120, by0, a * p2, color=(190, 195, 210), glow=GRAY_C, glow_a=0.1, weight="bold")
+        _put(cv, "50万", 24, bx + 125, (by0 + by1) / 2, a * p2, color=(190, 195, 210), glow=GRAY_C, glow_a=0.1, weight="bold")
+        fill = 0.0
+        if m_10 is not None and t >= m_10 - 0.2:
+            fill = ease_out(prog(t, m_10 - 0.2, 0.9))
+        elif m_ta is not None and t >= m_ta:
+            fill = 0.35 * ease_out(prog(t, m_ta, 0.8))
+        if fill > 0:
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            yt = by0 - (by0 - by1) * fill
+            d.rounded_rectangle((bx - 30, yt, bx + 30, by0), 26, fill=KIKIN_C + (255,))
+            cv.alpha_composite(fade(lay, a * p2))
+        if m_10 is not None and t >= m_10:
+            k = ease_out_back(min(1, (t - m_10) / 0.4))
+            _yen(cv, 1000000, 64, bx + 270, by1 + 30, a * min(1, (t - m_10) / 0.25), base=(255, 236, 200), scale=0.85 + 0.15 * k)
+            _put(cv, "上限（4円で換算）", 26, bx + 270, by1 + 88, a * min(1, (t - m_10) / 0.3), color=KIKIN_C, glow=KIKIN_C, glow_a=0.15, weight="bold")
+            if t - m_10 < 0.7:
+                _sparks(cv, bx, by1, t - m_10, a, n=30, seed=121, color=(255, 230, 160), grav=250, dur=0.7)
+        # 式（左）
+        rows = [(m_ta, "貯玉", "25万個 × 4円"), (m_me, "貯メダル", "5万枚 × 20円")]
+        for i, (tt, lb, ex) in enumerate(rows):
+            if tt is None or t < tt - 0.1:
+                continue
+            k = ease_out_back(min(1, (t - tt + 0.1) / 0.4))
+            al = a * min(1, (t - tt + 0.1) / 0.25)
+            y = 400 + i * 175
+            _pput(cv, _box11(560, 120, TAMA_C, ex, lb + "（1人・1店ごと）", 1.0, tsize=40, ssize=24), 480, y, al, 0.85 + 0.15 * k)
+            if m_10 is not None and t >= m_10:
+                _put(cv, "＝ 100万円", 34, 480, y + 88, a * ease_out(prog(t, m_10 + 0.1 * i, 0.3)), color=(255, 236, 200), glow=KIKIN_C, glow_a=0.25)
+        # 95%（右）
+        if m_95 is not None and t >= m_95 - 0.2:
+            k95 = ease_out(prog(t, m_95 - 0.2, 0.6))
+            y10 = by0 - (by0 - by1) * 0.1
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.line((bx - 60, y10, 1800, y10), fill=(140, 230, 180, 230), width=4)
+            cv.alpha_composite(fade(lay, a * k95))
+            _put(cv, "10万円", 24, bx - 120, y10, a * k95, color=(160, 235, 190), glow=SHOP_C, glow_a=0.15, weight="bold")
+            for j in range(20):
+                row, col_ = divmod(j, 10)
+                on = j < 19
+                tt = m_95 + 0.03 * j
+                if t < tt:
+                    continue
+                x = 1300 + col_ * 50
+                ytarget = y10 - 40 - row * 60 if on else by1 + 100
+                yy = ytarget - 60 * (1 - ease_out(prog(t, tt, 0.4)))
+                _pput(cv, _person(SHOP_C if on else (200, 205, 220), 1.0, 34), x, yy, a * min(1, (t - tt) / 0.2))
+            _put(cv, "95%以上が10万円以下", 38, 1525, 450, a * k95, color=(170, 240, 200), glow=SHOP_C, glow_a=0.3)
+            tl = m_en if m_en is not None else m_95
+            _put(cv, "2018年のアンケート（報道）", 24, 1525, 497, a * k95, color=(190, 200, 215), glow=GRAY_C, glow_a=0.1, weight="bold")
+            _ = tl
+        if m_ts is not None and t >= m_ts:
+            kt = ease_out(prog(t, m_ts, 0.4))
+            _put(cv, "まず、店が続くかどうか", 40, 1250, 765, a * kt, color=(255, 220, 150), glow=(255, 170, 60), glow_a=0.3)
+
+
+def _cal5(cv, t, t0, a, cx, cy):
+    """5年の物差し：右端が最後の営業日、左へ5年。中のカード（使った）は緑、外のカードは灰色"""
+    k = ease_out(prog(t, t0, 0.6))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    x0, x1 = cx - 380, cx + 380
+    d.line((x0 - 80, cy, x1, cy), fill=(150, 160, 180, 255), width=6)
+    for i in range(6):
+        x = x1 - (x1 - x0) * i / 5
+        d.line((x, cy - 16, x, cy + 16), fill=(180, 190, 210, 255), width=4)
+    xs = x1 - (x1 - x0) * k
+    d.rounded_rectangle((xs, cy - 34, x1, cy + 34), 12, fill=SHOP_C + (70,), outline=SHOP_C + (255,), width=3)
+    d.line((x1, cy - 70, x1, cy + 50), fill=(255, 140, 110, 255), width=6)
+    cv.alpha_composite(fade(lay, a))
+    _put(cv, "最後の営業日", 24, x1, cy - 92, a, color=(255, 170, 140), glow=(255, 120, 90), glow_a=0.15, weight="bold")
+    _put(cv, "5年以内に使ったカード", 28, cx, cy + 70, a * k, color=SHOP_C, glow=SHOP_C, glow_a=0.2, weight="bold")
+    for i, (fr, ok) in enumerate(((0.25, True), (0.7, True), (1.18, False))):
+        x = x1 - (x1 - x0) * fr
+        al = a * ease_out(prog(t, t0 + 0.4 + 0.2 * i, 0.3))
+        _pput(cv, _ccard(110, SHOP_C if ok else GRAY_C, 1.0 if ok else 0.8, None), x, cy - 80 + (0 if ok else 10), al)
+        if not ok:
+            _put(cv, "対象外", 24, x, cy - 20, al, color=(200, 205, 215), glow=GRAY_C, glow_a=0.1, weight="bold")
+
+
+def _kawatta5(cv, t, fx):
+    """2026年11月から変わった5つ：左に番号の札が1つずつ並び、今の番号だけ光る。右に絵で中身。
+    1 基金に加盟した貯玉システム（カード→システムの箱にチェック）／2 5年の物差し／3 はがき（250個・50枚以上）とサイトの掲載、250個×4円＝1,000円／
+    4 上限の目盛りに点線「変えることがある（大きな災害など）」／5 店の譲渡：会社Aから会社Bへ看板はそのまま、会員が引き継がれないと「補償の対象外」"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    cs = [_m(fx, "c%d" % i) for i in range(1, 6)]
+    if cs[0] is None:
+        cs[0] = s0 + 0.3
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "2026年11月から　補償のルールで変わった5つ（貯玉補償基金）", 32, W / 2, 150, a * hd, color=(225, 230, 240), glow=KIKIN_C, glow_a=0.1, weight="bold")
+    labels = ["加盟した貯玉システム", "5年以内に使ったカード", "はがきは250個・50枚以上", "災害なら上限が変わることも", "譲渡で引き継がれないと対象外"]
+    cur = -1
+    for i, tt in enumerate(cs):
+        if tt is not None and t >= tt - 0.1:
+            cur = i
+    for i, tt in enumerate(cs):
+        if tt is None or t < tt - 0.1:
+            continue
+        k = ease_out_back(min(1, (t - tt + 0.1) / 0.4))
+        al = a * min(1, (t - tt + 0.1) / 0.25)
+        on = (i == cur)
+        y = 262 + i * 104
+        col = KIKIN_C if on else (150, 156, 172)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((90, y - 44, 640, y + 44), 20, fill=(36, 30, 20, 245) if on else (18, 22, 32, 235), outline=col + (255,), width=5 if on else 3)
+        d.ellipse((110, y - 30, 170, y + 30), fill=col + (255,))
+        cv.alpha_composite(fade(lay, al))
+        _put(cv, str(i + 1), 40, 140, y, al, color=(20, 20, 30), glow=col, glow_a=0.0)
+        _put(cv, labels[i], 30, 405, y, al, (0.9 + 0.1 * k) * (1.0 if on else 0.96), color=(250, 245, 235) if on else (200, 205, 220), glow=col, glow_a=0.2 if on else 0.0, weight="black" if on else "bold")
+    if cur < 0:
+        return
+    tt = cs[cur]
+    ka = a * min(1, (t - tt + 0.1) / 0.3)
+    cx, cy = 1260, 560
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((720, 220, 1820, 770), 30, fill=(14, 18, 28, 235), outline=KIKIN_C + (150,), width=4)
+    cv.alpha_composite(fade(lay, ka))
+    if cur == 0:
+        m_sy = _m(fx, "system", default=tt + 0.8)
+        _pput(cv, _ccard(220, TAMA_C), 930, 480, ka)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.line((1050, 480, 1260, 480), fill=TAMA_C + (230,), width=7)
+        d.polygon([(1260, 460), (1292, 480), (1260, 500)], fill=TAMA_C + (230,))
+        cv.alpha_composite(fade(lay, ka))
+        ks = ease_out_back(min(1, max(0, (t - m_sy) / 0.4)))
+        _pput(cv, _box11(400, 220, KIKIN_C, "貯玉のシステム", "基金に加盟", 1.0, tsize=36, ssize=28), 1520, 480, ka * min(1, max(0, (t - m_sy + 0.2) / 0.3)), 0.85 + 0.15 * ks)
+        if t >= m_sy + 0.3:
+            kc = ease_out(prog(t, m_sy + 0.3, 0.3))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.line((1620, 360, 1650, 390, 1710, 320), fill=SHOP_C + (255,), width=12)
+            cv.alpha_composite(fade(lay, ka * kc))
+        _put(cv, "補償の相手は「システム」ごと", 32, 1270, 690, ka, color=(235, 230, 220), glow=KIKIN_C, glow_a=0.15, weight="bold")
+    elif cur == 1:
+        _cal5(cv, t, tt + 0.2, ka, 1270, 500)
+        m_ho = _m(fx, "hottara")
+        m_bu = _m(fx, "bunsho")
+        if m_ho is not None and t >= m_ho:
+            kh = ease_out_back(min(1, (t - m_ho) / 0.4))
+            _put(cv, "財布の奥のカード？", 30, 1000, 300, ka * min(1, (t - m_ho) / 0.3), 0.9 + 0.1 * kh, color=(210, 215, 225), glow=GRAY_C, glow_a=0.1, weight="bold")
+        if m_bu is not None and t >= m_bu:
+            kb = ease_out_back(min(1, (t - m_bu) / 0.3))
+            _pput(cv, _stamp("前からの運用を文章に", (140, 220, 255), 36).rotate(-4, resample=Image.BICUBIC, expand=True), 1500, 690, ka * min(1, (t - m_bu) / 0.15), 1.2 - 0.2 * kb)
+    elif cur == 2:
+        m_hg = _m(fx, "hagaki", default=tt + 0.5)
+        m_ch = _m(fx, "chigau")
+        m_si = _m(fx, "site")
+        m_ye = _m(fx, "yen1000")
+        kh = ease_out_back(min(1, max(0, (t - m_hg) / 0.4)))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        px, py = 1000, 400
+        d.rounded_rectangle((px - 150, py - 100, px + 150, py + 100), 10, fill=(250, 248, 240, 255), outline=(180, 170, 150, 255), width=3)
+        d.rectangle((px + 90, py - 85, px + 135, py - 35), outline=(220, 90, 80, 255), width=4)
+        for i in range(3):
+            d.line((px - 120, py - 30 + i * 34, px + 60, py - 30 + i * 34), fill=(160, 160, 170, 255), width=5)
+        cv.alpha_composite(fade(lay, ka * min(1, max(0, (t - m_hg + 0.2) / 0.3))))
+        _put(cv, "はがきで案内", 30, px, py + 135, ka * kh, color=KIKIN_C, glow=KIKIN_C, glow_a=0.15, weight="bold")
+        _put(cv, "貯玉250個以上", 38, 1480, 360, ka * kh, color=(250, 240, 220), glow=KIKIN_C, glow_a=0.2)
+        _put(cv, "貯メダル50枚以上", 38, 1480, 420, ka * kh, color=(250, 240, 220), glow=KIKIN_C, glow_a=0.2)
+        if m_ch is not None and t >= m_ch:
+            kc = ease_out(prog(t, m_ch, 0.4))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((830, 580, 1710, 660), 20, fill=(18, 30, 24, 245), outline=SHOP_C + (255,), width=4)
+            cv.alpha_composite(fade(lay, ka * kc))
+            _put(cv, "それより少なくても、補償の対象（基金のサイトに載る）", 30, 1270, 620, ka * kc, color=(200, 245, 215), glow=SHOP_C, glow_a=0.2, weight="bold")
+            if m_si is not None and t >= m_si and t - m_si < 0.6:
+                _sparks(cv, 1270, 600, t - m_si, ka, n=24, seed=131, color=(190, 255, 220), grav=150, dur=0.6)
+        if m_ye is not None and t >= m_ye:
+            ky = ease_out_back(min(1, (t - m_ye) / 0.4))
+            _put(cv, "250個 × 4円 ＝ 1,000円ぶん", 40, 1270, 715, ka * min(1, (t - m_ye) / 0.25), 0.85 + 0.15 * ky, color=(255, 236, 200), glow=KIKIN_C, glow_a=0.3)
+    elif cur == 3:
+        m_sa = _m(fx, "saigai", default=tt + 0.5)
+        bx, by0, by1 = 1000, 730, 320
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((bx - 40, by1 - 10, bx + 40, by0 + 10), 30, fill=(30, 34, 46, 245), outline=(120, 130, 150, 255), width=3)
+        d.rounded_rectangle((bx - 30, by1 + 20, bx + 30, by0), 26, fill=KIKIN_C + (230,))
+        cv.alpha_composite(fade(lay, ka))
+        _put(cv, "上限 100万円ぶん", 32, bx, by1 - 40, ka, color=(255, 236, 200), glow=KIKIN_C, glow_a=0.2)
+        if t >= m_sa:
+            ks = ease_out(prog(t, m_sa, 0.5))
+            yy = by1 + 20 + 180 * ks
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            for x in range(int(bx - 80), int(bx + 520), 34):
+                d.line((x, yy, x + 18, yy), fill=(255, 140, 110, 255), width=6)
+            cv.alpha_composite(fade(lay, ka * ks))
+            _put(cv, "変えることがある", 40, 1400, 470, ka * ks, color=(255, 190, 160), glow=(255, 120, 90), glow_a=0.3)
+            _put(cv, "大きな災害などで、基金のお金が足りなくなりそうなとき", 26, 1400, 540, ka * ks, color=(220, 210, 205), glow=GRAY_C, glow_a=0.1, weight="bold")
+    elif cur == 4:
+        m_yz = _m(fx, "yuzu", default=tt + 0.4)
+        m_hk = _m(fx, "hikitsugi")
+        m_kb = _m(fx, "kanban")
+        ky = ease_in_out(prog(t, m_yz, 0.9))
+        _pput(cv, _mini_shop(220, SHOP_C, 1.0, "店"), 1270, 390, ka)
+        _pput(cv, _box11(260, 90, (200, 205, 220), "A社", None, 1.0, tsize=36), 920, 580, ka * (1 - 0.5 * ky))
+        _pput(cv, _box11(260, 90, KIKIN_C, "B社", None, 1.0, tsize=36), 1620, 580, ka * min(1, max(0, (t - m_yz) / 0.3)))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.line((1060, 580, 1060 + 400 * ky, 580), fill=KIKIN_C + (255,), width=8)
+        if ky > 0.95:
+            d.polygon([(1460, 560), (1490, 580), (1460, 600)], fill=KIKIN_C + (255,))
+        cv.alpha_composite(fade(lay, ka))
+        _put(cv, "店を譲る", 28, 1270, 540, ka * ky, color=KIKIN_C, glow=KIKIN_C, glow_a=0.15, weight="bold")
+        # 会員（引き継がれない）
+        if m_hk is not None and t >= m_hk:
+            kh = ease_out(prog(t, m_hk, 0.5))
+            for i in range(4):
+                _pput(cv, _person(TAMA_C, 1.0 - 0.4 * kh, 46), 830 + i * 60, 670, ka)
+            _cross(cv, 1150, 670, 34, ka * kh)
+            _put(cv, "会員が引き継がれない → 補償の対象外", 32, 1270, 735, ka * kh, color=(255, 180, 160), glow=(255, 100, 80), glow_a=0.25)
+        if m_kb is not None and t >= m_kb:
+            kk = ease_out(prog(t, m_kb, 0.4))
+            _put(cv, "看板はそのまま", 30, 1270, 262, ka * kk, color=(210, 245, 225), glow=SHOP_C, glow_a=0.2, weight="bold")
+
+
+def _check3(cv, t, fx):
+    """打つ側が確かめる3つ：チェックの欄が3つ。1つ目で虫めがねが店のリストをなぞり、「5420店」がカウントアップ（2026年1月末、J-NET通信）。
+    2つ目でカードに「？」、3つ目で店の譲渡の矢印。言った順にチェックが入る"""
+    a = _env(t, fx["start"], fx["end"], 0.3, 0.5)
+    if a <= 0:
+        return
+    _black(cv, 0.66 * a)
+    s0 = fx["start"]
+    m_k1 = _m(fx, "k1", default=s0 + 0.5)
+    m_se = _m(fx, "search")
+    m_54 = _m(fx, "n5420")
+    m_k2 = _m(fx, "k2")
+    m_za = _m(fx, "zan")
+    m_k3 = _m(fx, "k3")
+    m_hi = _m(fx, "hiki")
+    hd = ease_out(prog(t, s0, 0.4))
+    _put(cv, "打つ側が確かめるのは3つ", 40, W / 2, 160, a * hd, color=(250, 245, 235), glow=KIKIN_C, glow_a=0.3)
+    items = [(m_k1, "通っている店は、基金に入っている？", "基金のサイトで加盟店を調べられる", m_se),
+             (m_k2, "長く行っていない店のカードの残りは？", "残りがどうなっているか、店で確かめる", m_za),
+             (m_k3, "店が譲られるときは？", "会員が引き継がれるかを見る", m_hi)]
+    for i, (tt, ti, su, tc) in enumerate(items):
+        if tt is None or t < tt - 0.15:
+            continue
+        k = ease_out_back(min(1, (t - tt + 0.15) / 0.4))
+        al = a * min(1, (t - tt + 0.15) / 0.25)
+        y = 330 + i * 190
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((140, y - 75, 1140, y + 75), 24, fill=(16, 20, 30, 242), outline=KIKIN_C + (220,), width=4)
+        d.rounded_rectangle((170, y - 40, 250, y + 40), 12, outline=(230, 235, 245, 255), width=6)
+        cv.alpha_composite(fade(lay, al))
+        _put(cv, ti, 34, 690, y - 22, al, 0.9 + 0.1 * k, color=(250, 248, 240), glow=KIKIN_C, glow_a=0.15)
+        _put(cv, su, 26, 690, y + 30, al, color=KIKIN_C, glow=KIKIN_C, glow_a=0.1, weight="bold")
+        tch = tc if tc is not None else tt + 1.2
+        if t >= tch:
+            kc = ease_out(prog(t, tch, 0.3))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            pts = [(184, y), (184 + 22 * min(1, kc * 2), y + 22 * min(1, kc * 2))]
+            if kc > 0.5:
+                f2 = (kc - 0.5) * 2
+                pts.append((206 + 44 * f2, y + 22 - 66 * f2))
+            d.line(pts, fill=SHOP_C + (255,), width=12)
+            cv.alpha_composite(fade(lay, al))
+            if t - tch < 0.5:
+                _sparks(cv, 210, y, t - tch, al, n=16, seed=140 + i, color=(190, 255, 220), grav=150, dur=0.5)
+    # 右の絵（今の項目）
+    cur = -1
+    for i, (tt, _, _, _) in enumerate(items):
+        if tt is not None and t >= tt - 0.1:
+            cur = i
+    if cur < 0:
+        return
+    tt = items[cur][0]
+    ka = a * min(1, (t - tt + 0.1) / 0.3)
+    if cur == 0:
+        for j in range(4):
+            y = 300 + j * 86
+            _pput(cv, _box11(420, 70, SHOP_C if j != 2 else (150, 156, 172), "加盟店" if j != 2 else "―", None, 1.0, tsize=28), 1500, y, ka * ease_out(prog(t, tt + 0.1 * j, 0.3)))
+        if m_se is not None and t >= m_se - 0.2:
+            ph = ease_in_out(prog(t, m_se - 0.2, 1.6))
+            ly = 300 + 258 * ph
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.ellipse((1640 - 50, ly - 50, 1640 + 50, ly + 50), outline=(250, 250, 255, 255), width=8, fill=(255, 255, 255, 40))
+            d.line((1675, ly + 35, 1730, ly + 90), fill=(250, 250, 255, 255), width=12)
+            cv.alpha_composite(fade(lay, ka))
+        if m_54 is not None and t >= m_54 - 0.1:
+            k5 = ease_out(prog(t, m_54 - 0.1, 0.9))
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((1240, 630, 1760, 760), 22, fill=(36, 30, 18, 245), outline=KIKIN_C + (255,), width=4)
+            cv.alpha_composite(fade(lay, ka * min(1, k5 * 3)))
+            _put(cv, f"加盟店 {int(5420 * k5):,}店", 46, 1500, 678, ka * min(1, k5 * 3), color=(255, 240, 210), glow=KIKIN_C, glow_a=0.3)
+            _put(cv, "2026年1月末（J-NET通信）", 22, 1500, 733, ka * min(1, k5 * 3), color=KIKIN_C, glow=KIKIN_C, glow_a=0.1, weight="bold")
+    elif cur == 1:
+        _pput(cv, _ccard(320, GRAY_C, 0.9, None), 1500, 480, ka)
+        tz = m_za if m_za is not None else tt + 0.8
+        if t >= tz:
+            kz = ease_out_back(min(1, (t - tz) / 0.4))
+            _put(cv, "？", 150, 1500, 480, ka * min(1, (t - tz) / 0.2), 0.7 + 0.3 * kz, color=(255, 236, 200), glow=KIKIN_C, glow_a=0.4)
+    elif cur == 2:
+        ky = ease_in_out(prog(t, tt + 0.3, 0.9))
+        _pput(cv, _mini_shop(200, SHOP_C, 1.0, "店"), 1500, 370, ka)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.line((1320, 530, 1320 + 360 * ky, 530), fill=KIKIN_C + (255,), width=8)
+        cv.alpha_composite(fade(lay, ka))
+        _put(cv, "A社 → B社", 36, 1500, 575, ka * ky, color=KIKIN_C, glow=KIKIN_C, glow_a=0.2)
+        if m_hi is not None and t >= m_hi:
+            kh = ease_out(prog(t, m_hi, 0.5))
+            for i in range(4):
+                x = 1360 + i * 90 + 0 * kh
+                _pput(cv, _person(TAMA_C, 1.0, 48), x, 670, ka * kh)
+            _put(cv, "会員は引き継がれる？", 30, 1500, 740, ka * kh, color=(200, 230, 255), glow=TAMA_C, glow_a=0.2, weight="bold")
+
+
 DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _inazuma3, "door": _door3,
         "bousou": _bousou, "flame": _flame, "knife": _knife, "yari": _yari, "kourin": _kourin, "omedetou": _omedetou,
         "lever": _lever, "rebabu": _rebabu, "honeycomb": _honeycomb, "emergency": _emergency, "spiral": _spiral,
@@ -5582,7 +6194,8 @@ DRAW = {"garo_ken": _garo_ken2, "fog": _fog2, "konjiki": _konjiki3, "inazuma": _
         "youbou3": _youbou3, "kotowari": _kotowari, "haba": _haba,
         "kensu": _kensu, "kentou3": _kentou3, "renmark": _renmark, "soto": _soto,
         "kinshi": _kinshi, "deguchi": _deguchi, "hizuke": _hizuke,
-        "shinkoku": _shinkoku, "nanaten": _nanaten, "ikkatsu": _ikkatsu}
+        "shinkoku": _shinkoku, "nanaten": _nanaten, "ikkatsu": _ikkatsu,
+        "wakaremichi": _wakaremichi, "hosho100": _hosho100, "kawatta5": _kawatta5, "check3": _check3}
 
 
 NOTE = "※演出はイメージです。実機の演出ではありません"

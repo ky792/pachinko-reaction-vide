@@ -1,0 +1,8 @@
+{
+ "data": "../ken_full/data.json",
+ "data_patch": "data_patch.json",
+ "bgm": "bright_pop.wav",
+ "bgm_gain": 0.14,
+ "gap": 0.22,
+ "_note": "ニュース解説 第11回：貯玉補償基金が2026年11月から補償のルールを変更・追加。店が潰れたら貯玉はどうなる？（払う力があれば店が清算、払えないときだけ基金が賞品で補償・上限25万個/5万枚＝100万円）と、変わった5つ・打つ側が確かめる3つ。背景に年末のホール会社の破産・事業停止の報道（会社名は出さない）。ネタ帳 docs/research/weekly/2026-12-28.md、提案 docs/proposals/news11_script.md。声は garo_history と同じ設定。画像は使わない（図解カードと演出のみ）"
+}
