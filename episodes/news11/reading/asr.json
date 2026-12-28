@@ -1,0 +1,262 @@
+{
+ "01_hairi-001": {
+  "sha1": "ec0e943bbf9beadcda891da895a2b4b879d6bc71",
+  "model": "large-v3-turbo",
+  "text": "視聴者の皆さん、こんばんは。"
+ },
+ "01_hairi-002": {
+  "sha1": "5cd23bfe17c8d859d062b0005b368c5396bf5325",
+  "model": "large-v3-turbo",
+  "text": "今回は会員カードに預けてる玉、ちょだまの話やで"
+ },
+ "01_hairi-003": {
+  "sha1": "2ebcf555598b787e4368bdcae5a58aa3fa6b57e1",
+  "model": "large-v3-turbo",
+  "text": "2026年11月から、チョダマ保証基金っていう団体が、チョダマとチョメダルの保証のルールを変えて付け足した。"
+ },
+ "01_hairi-004": {
+  "sha1": "a84d593ca49ec4a495f4b1cb4caf1feaf2096f86",
+  "model": "large-v3-turbo",
+  "text": "2026年12月8日には山梨でホールを経営していた会社に破産の手続きが始まった。高知でも10月31日にコールも会社が事業を止めてる。"
+ },
+ "01_hairi-005": {
+  "sha1": "3225292d59f1421eeb4211beda643dc1bb34da82",
+  "model": "large-v3-turbo",
+  "text": "年末は閉店の張り紙もよう見かけるしなうちのカードにも玉が眠ってるで"
+ },
+ "01_hairi-006": {
+  "sha1": "7e0432d9faf25b62d4eac52ec0b3374d47160459",
+  "model": "large-v3-turbo",
+  "text": "問いは2つ店が潰れたら預けた玉はどうなるんか"
+ },
+ "01_hairi-007": {
+  "sha1": "c1c0e9338717f1ac188ddb1b9f892738e463e139",
+  "model": "large-v3-turbo",
+  "text": "ほんでルールが変わって打つ方は何が変わったんか"
+ },
+ "01_hairi-008": {
+  "sha1": "fd89bc89bced81fd4c94bc4659669258548b0ecc",
+  "model": "large-v3-turbo",
+  "text": "基金の公式の説明と教会誌の報道をもとに整理していく"
+ },
+ "02_dounaru-001": {
+  "sha1": "b1de5e8ed8ee9beb65a10e2dc22aa8c5ae16ec73",
+  "model": "large-v3-turbo",
+  "text": "で、店が潰れたら、預けた玉は全部パンになるんか?"
+ },
+ "02_dounaru-002": {
+  "sha1": "96bc94c1aa229cdac0b744cb96069e62ab6051f0",
+  "model": "large-v3-turbo",
+  "text": "別れ道は一つ、その店にまだ払う力が残ってるかどうか。"
+ },
+ "02_dounaru-003": {
+  "sha1": "94185c08698f5b57980fec2662eac48a5dd09fd3",
+  "model": "large-v3-turbo",
+  "text": "払う力があれば店が自分で生産する閉める前に交換や引きつりの案内を出すのはこっち"
+ },
+ "02_dounaru-004": {
+  "sha1": "9fa282c7d6253ef193ddc51513b72c926f824cd2",
+  "model": "large-v3-turbo",
+  "text": "閉店の張り紙にチョダマの交換はこの日までって書いてあるやつか"
+ },
+ "02_dounaru-005": {
+  "sha1": "ad7c916c7cc58f2feeb6177f24dae74bed80e9f8",
+  "model": "large-v3-turbo",
+  "text": "そう、基金が出てくるのは店が払えなくなって、基金の理事会が自分では返せないと決めた時だけ。"
+ },
+ "02_dounaru-006": {
+  "sha1": "9f80ccd1f21e4d3dd0a806193a78e65046995d3d",
+  "model": "large-v3-turbo",
+  "text": "ほな、普通に閉める店やと基金は動かへんのか。"
+ },
+ "02_dounaru-007": {
+  "sha1": "f310644796be3b4798dcc1fce6e80aab1b110e3b",
+  "model": "large-v3-turbo",
+  "text": "動かない。だから閉店の案内は見落とさない方がいい。"
+ },
+ "02_dounaru-008": {
+  "sha1": "feb897dadfe63c8099b747c63effda72e69e6815",
+  "model": "large-v3-turbo",
+  "text": "基金が動いたら玉の分を現金で返してくれるんか?"
+ },
+ "02_dounaru-009": {
+  "sha1": "19ad3158b6f00125017549490eccebf358880d83",
+  "model": "large-v3-turbo",
+  "text": "現金じゃなくて商品、カタログの商品や雑貨を選んで郵送で届く商品券や金券もダメ?"
+ },
+ "02_dounaru-010": {
+  "sha1": "9dd49f6d61b1f6cd0d304343ccb22e275dbd1a4b",
+  "model": "large-v3-turbo",
+  "text": "カタログギフトかいうち結婚式の引き出物でしかもらったことないで"
+ },
+ "02_dounaru-011": {
+  "sha1": "af03d724d9302fd7a16dea81f36185dd2b1dc414",
+  "model": "large-v3-turbo",
+  "text": "上限は1人当たり店ごとに貯玉25万個、貯メダル5万枚ゆえんのパチンコで換算すると100万円分"
+ },
+ "02_dounaru-012": {
+  "sha1": "0caa1129b401a27a308a7e0b8b63baa6a9e83e43",
+  "model": "large-v3-turbo",
+  "text": "そんなに貯めてる人、ほんまにおるんか?うちなんか、いつも歯数しか残らへんで?"
+ },
+ "02_dounaru-013": {
+  "sha1": "131f3ab94ce0da8de59e8aa53c603e08e8a6bd33",
+  "model": "large-v3-turbo",
+  "text": "2018年のアンケートでは、ちょだま会員の95%以上が10万円以下だったって報じられてる。"
+ },
+ "02_dounaru-014": {
+  "sha1": "e2167a60700baa0700fabcfd77cb9f005a741a11",
+  "model": "large-v3-turbo",
+  "text": "ほな、ほとんどの人は上限よりもまず店が続くかどうかやな"
+ },
+ "03_kawatta-001": {
+  "sha1": "39b085224fbcdfadb4a9122330ef203d45ee6a16",
+  "model": "large-v3-turbo",
+  "text": "で、ルールはどこが変わったん?"
+ },
+ "03_kawatta-002": {
+  "sha1": "0596116a704e0b7d4906eeb5b9a1cbad6ba3458e",
+  "model": "large-v3-turbo",
+  "text": "変わったのは5つ1つ目故障の相手は基金に入ってる貯玉のシステム"
+ },
+ "03_kawatta-003": {
+  "sha1": "a6a8fed3dd9dd4a5407bf093b6d2d6a871223612",
+  "model": "large-v3-turbo",
+  "text": "2つ目、故障されるのは、最後の営業日までの5年以内に会員カードを使った人。"
+ },
+ "03_kawatta-004": {
+  "sha1": "e780ab0928e1582a5394db1eea0826b83d833cf2",
+  "model": "large-v3-turbo",
+  "text": "ほったらかしのカード財布の奥に何枚も眠ってるわあれ?どうなるんや"
+ },
+ "03_kawatta-005": {
+  "sha1": "977ee91fd474d5ab1eb792894420b2571b2e6fd1",
+  "model": "large-v3-turbo",
+  "text": "ここは前からそうしてたことを文章にしただけ"
+ },
+ "03_kawatta-006": {
+  "sha1": "0e2da1bef260b7a83b3b0b4682dd6557db125ebf",
+  "model": "large-v3-turbo",
+  "text": "3つ目、はがきの案内が届くのは、ちょ玉250個以上か、ちょメダル50枚以上の人だけ。"
+ },
+ "03_kawatta-007": {
+  "sha1": "438c3620051ee947f81e412a085ee4f352a71db5",
+  "model": "large-v3-turbo",
+  "text": "ほな、ちょびっとしか残ってへん人は保証なしってことか?"
+ },
+ "03_kawatta-008": {
+  "sha1": "f3d0618ed130ae357a4a637904ea12e77f91c81d",
+  "model": "large-v3-turbo",
+  "text": "違う案内が届かないだけで基金のサイトには載る250個は4円で1000円分"
+ },
+ "03_kawatta-009": {
+  "sha1": "8279bdc8cf4b9264f641d2f5947bc8e174b47747",
+  "model": "large-v3-turbo",
+  "text": "4つ目、大きな災害で基金のお金は足りなくなりそうなら上限を変えることがある。"
+ },
+ "03_kawatta-010": {
+  "sha1": "6150043d68fff4e6795dadd8c81b6533f7d96c49",
+  "model": "large-v3-turbo",
+  "text": "5つ目、店が別の会社に譲られて、会員が引き継がれなかったら、故障の対象から外れる。"
+ },
+ "03_kawatta-011": {
+  "sha1": "a77efb6574e4efd2d450d057c8332362dd51b018",
+  "model": "large-v3-turbo",
+  "text": "看板はそのままで中の会社だけ変わるやつかそれで外れるのはきついな"
+ },
+ "03_kawatta-012": {
+  "sha1": "68354fd684c3d796710966aae7a666265786675f",
+  "model": "large-v3-turbo",
+  "text": "ほんで打つ方としては何を見とけばええねん"
+ },
+ "03_kawatta-013": {
+  "sha1": "878b713ffdf0adf8c7533cf23d3f10c8cc3ed6c7",
+  "model": "large-v3-turbo",
+  "text": "確かめるのは3つまず通ってる店が基金に入ってるか基金のサイトで加盟店を調べられる"
+ },
+ "03_kawatta-014": {
+  "sha1": "7761f6c708696c03fc2c508269ab575dd96bbd7e",
+  "model": "large-v3-turbo",
+  "text": "加盟してる店は2026年1月末で5402重点って書かれてる"
+ },
+ "03_kawatta-015": {
+  "sha1": "16312a11522f1d8d1ac304c45d1163ad78e75f8b",
+  "model": "large-v3-turbo",
+  "text": "次に長く行ってない店のカードは残りがどうなってるか確かめておく"
+ },
+ "03_kawatta-016": {
+  "sha1": "52b0c43c800e26af437917068e7efdb49dc56e6f",
+  "model": "large-v3-turbo",
+  "text": "最後に店が譲られるって知らせが出たら、会員が引き継がれるかを見る。"
+ },
+ "03_kawatta-017": {
+  "sha1": "939851c088bd6dd835ad1931c133666d21e20cb5",
+  "model": "large-v3-turbo",
+  "text": "結局チョダマは銀行の預金とはちゃうってことやな"
+ },
+ "03_kawatta-018": {
+  "sha1": "9a21b822a48363554f21cd1d48ee497fc5f44d7d",
+  "model": "large-v3-turbo",
+  "text": "そう、店に預けてるたま。サイプレーの手数料を取る店もあって、取り始めるときは3ヶ月以上前に知らせる決まりになってる。"
+ },
+ "04_matome-001": {
+  "sha1": "4ad6e766178e2732cf8a5bdbbba4427d36b7677f",
+  "model": "large-v3-turbo",
+  "text": "まとめ。2026年11月から貯玉保証基金が故障のルールを変えて付け足した。"
+ },
+ "04_matome-002": {
+  "sha1": "d423edd57258515f2aad8b206eea271fe83bd662",
+  "model": "large-v3-turbo",
+  "text": "1つ目の答え店に払う力があったら店が生産払われへん時だけ基金が商品で保証"
+ },
+ "04_matome-003": {
+  "sha1": "719f88dbfb6ec116a0e41bbf1158774bc0531ba7",
+  "model": "large-v3-turbo",
+  "text": "2つ目の答え対象は基金に入ってるシステムと最近使ったカード店が譲られたら引き継ぎ次第"
+ },
+ "04_matome-004": {
+  "sha1": "538a37a475b0e37e2f1fed38b60d35e81a4c2005",
+  "model": "large-v3-turbo",
+  "text": "上限は100万円分、案内のはがきは1000円分以上の人に届く"
+ },
+ "04_matome-005": {
+  "sha1": "90b0487f6c0a99490a3aa2d516a8184b32766877",
+  "model": "large-v3-turbo",
+  "text": "預けた玉は店が続いてこその玉閉店の案内だけは見逃さないで"
+ },
+ "04_matome-006": {
+  "sha1": "fef7fcea2befa00aaca730a4b7dbf6e07815556b",
+  "model": "large-v3-turbo",
+  "text": "ひらめいた!研究所の研究費も店に預けといたら上限までは守られるやん!"
+ },
+ "04_matome-007": {
+  "sha1": "7680a2c405c0b903d6c7e7f2a299e424d0d90625",
+  "model": "large-v3-turbo",
+  "text": "研究費ならもうパクの貯玉になってる残り37個はがきは届かない"
+ },
+ "99_ed-001": {
+  "sha1": "9574f2b0d84707e02070f9a8e0f7f8e3128cc0b0",
+  "model": "large-v3-turbo",
+  "text": "ここまで見てくれてありがとう"
+ },
+ "99_ed-002": {
+  "sha1": "649be66468315dc5ee686ce808456f3a7a3271a3",
+  "model": "large-v3-turbo",
+  "text": "カードに玉残したマママになってへん?コメントで教えてな!"
+ },
+ "99_ed-003": {
+  "sha1": "c7bf9f6ed8b632c4a30dc0887cf6a35421ab9545",
+  "model": "large-v3-turbo",
+  "text": "よかったら高評価とチャンネル登録お願いします"
+ },
+ "99_ed-004": {
+  "sha1": "979ce8e1ad3f7983437b1783d09fb7401ef10e3a",
+  "model": "large-v3-turbo",
+  "text": "ほな、またな。"
+ },
+ "99_ed-005": {
+  "sha1": "dc3ca8967e1cc9cb1702cca76a25e2c50da22a32",
+  "model": "large-v3-turbo",
+  "text": "また次回おやすみ"
+ }
+}
