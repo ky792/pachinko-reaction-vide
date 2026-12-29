@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        character: [mio_1, mio_2, mio_3, mio_4, mio_5, rei_1, rei_2, rei_3, rei_4, shion_1, shion_2, shion_3, ren_1, ren_2, ren_3, sophia_1, sophia_2, sophia_3, toku_1, toku_2]
+        character: [sophia_2, sophia_4, toku_1]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
