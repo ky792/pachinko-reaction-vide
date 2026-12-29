@@ -1,0 +1,18 @@
+{
+ "file": "zero_s77.m4a",
+ "name": "zero_s77",
+ "checkpoint": "Aratako/Irodori-TTS-v4.1-Small",
+ "ref": "quad/voice/cast/toku/ref_d3.m4a",
+ "caption": "17歳の男子高校生。少し不機嫌で、理屈っぽい。中音の乾いた声。マイクの近くで話すクリアな音声。",
+ "extra": [
+  "--seed",
+  "77",
+  "--duration-scale",
+  "0.85"
+ ],
+ "lines": [
+  "胸を張るな。",
+  "おれもだよ！"
+ ],
+ "sec": 70
+}
